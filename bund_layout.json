@@ -1,0 +1,10009 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "Shanghai The Bund 3D Scene (Puxi Historic Bund + Waterfront + Lujiazui Baseline)",
+  "dataSource": "OpenStreetMap /api/0.6/map.json (WGS-84) + Shanghai Historic Building Records",
+  "coordinateSystem": {
+    "type": "Three.js Right-Handed Y-Up Metric",
+    "unit": "meters",
+    "originWgs84": {
+      "lat": 31.2393,
+      "lon": 121.486,
+      "description": "外滩中山东一路亲水平台中段（近陈毅广场）"
+    },
+    "axes": {
+      "+X": "East (toward Pudong / Lujiazui)",
+      "-X": "West (toward Puxi inland)",
+      "+Y": "Up (elevation / building height)",
+      "-Z": "North (toward Waibaidu Bridge / Suzhou Creek)",
+      "+Z": "South (toward Bund No.1 / East Yan'an Road)"
+    },
+    "threeJsExtrudeTip": "将 footprint 点 [x, z] 传入 THREE.Shape (moveTo(x, -z), lineTo(x, -z)) 后 rotateX(-Math.PI / 2) 并沿 +Y 拉伸，可无镜像严格对齐世界 (x, z)。"
+  },
+  "puxiBundBuildings": [
+    {
+      "id": "bund_01",
+      "doorNumber": "中山东一路1号",
+      "nameCn": "亚细亚大楼",
+      "nameEn": "Asia Building",
+      "refFolder": "references/01_puxi_bund_buildings/01_亚细亚大楼_Asia_Building",
+      "osm": {
+        "type": "way",
+        "id": 178410323
+      },
+      "style": "新古典主义与巴洛克折衷主义",
+      "yearBuilt": 1916,
+      "levels": 8,
+      "eaveHeight": 31.0,
+      "totalHeight": 34.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "hero",
+      "roofFeature": "南东转角双穹顶花瓶栏杆与巴洛克山花",
+      "center": [
+        71.9,
+        426.33
+      ],
+      "footprint": [
+        [
+          85.07,
+          401.37
+        ],
+        [
+          96.72,
+          439.88
+        ],
+        [
+          58.72,
+          451.29
+        ],
+        [
+          47.08,
+          412.77
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": 47.08,
+        "maxX": 96.72,
+        "minZ": 401.37,
+        "maxZ": 451.29
+      },
+      "obb": {
+        "center": [
+          71.9,
+          426.32
+        ],
+        "width": 40.31,
+        "depth": 39.68,
+        "rotationY": 1.8643
+      }
+    },
+    {
+      "id": "bund_02",
+      "doorNumber": "中山东一路2号",
+      "nameCn": "上海总会大楼（外滩华尔道夫）",
+      "nameEn": "Shanghai Club",
+      "refFolder": "references/01_puxi_bund_buildings/02_上海总会大楼_Shanghai_Club",
+      "osm": {
+        "type": "way",
+        "id": 178410325
+      },
+      "style": "英式新古典主义",
+      "yearBuilt": 1911,
+      "levels": 5,
+      "eaveHeight": 24.5,
+      "totalHeight": 30.5,
+      "heightSource": "architectural_estimate",
+      "lodTier": "hero",
+      "roofFeature": "南北对称爱奥尼双柱廊与两座穹顶塔亭",
+      "center": [
+        51.96,
+        389.0
+      ],
+      "footprint": [
+        [
+          73.18,
+          364.65
+        ],
+        [
+          83.66,
+          399.84
+        ],
+        [
+          67.94,
+          404.48
+        ],
+        [
+          67.09,
+          401.64
+        ],
+        [
+          29.52,
+          412.74
+        ],
+        [
+          19.89,
+          380.39
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": 19.89,
+        "maxX": 83.66,
+        "minZ": 364.65,
+        "maxZ": 412.74
+      },
+      "obb": {
+        "center": [
+          51.77,
+          390.11
+        ],
+        "width": 55.65,
+        "depth": 36.72,
+        "rotationY": 0.2872
+      }
+    },
+    {
+      "id": "bund_03",
+      "doorNumber": "中山东一路3号",
+      "nameCn": "有利大楼（外滩三号）",
+      "nameEn": "Union Building",
+      "refFolder": "references/01_puxi_bund_buildings/03_有利大楼_Union_Building",
+      "osm": {
+        "type": "way",
+        "id": 178408816
+      },
+      "style": "文艺复兴与巴洛克折衷主义",
+      "yearBuilt": 1916,
+      "levels": 6,
+      "eaveHeight": 28.0,
+      "totalHeight": 36.5,
+      "heightSource": "architectural_estimate",
+      "lodTier": "hero",
+      "roofFeature": "东北角巴洛克八角钟亭穹顶",
+      "center": [
+        29.11,
+        357.43
+      ],
+      "footprint": [
+        [
+          49.44,
+          335.13
+        ],
+        [
+          56.58,
+          336.66
+        ],
+        [
+          68.82,
+          361.02
+        ],
+        [
+          -1.37,
+          379.88
+        ],
+        [
+          -9.79,
+          355.97
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -9.79,
+        "maxX": 68.82,
+        "minZ": 335.13,
+        "maxZ": 379.88
+      },
+      "obb": {
+        "center": [
+          29.52,
+          358.5
+        ],
+        "width": 72.48,
+        "depth": 30.85,
+        "rotationY": 0.3383
+      }
+    },
+    {
+      "id": "bund_05",
+      "doorNumber": "中山东一路5号",
+      "nameCn": "日清大楼",
+      "nameEn": "Nissin Building",
+      "refFolder": "references/01_puxi_bund_buildings/05_日清大楼_Nissin_Building",
+      "osm": {
+        "type": "way",
+        "id": 178408821
+      },
+      "style": "日本近代西洋风格与古典主义结合",
+      "yearBuilt": 1925,
+      "levels": 6,
+      "eaveHeight": 25.5,
+      "totalHeight": 27.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "挑檐与凹凸石雕窗框",
+      "center": [
+        11.09,
+        324.42
+      ],
+      "footprint": [
+        [
+          -15.03,
+          319.89
+        ],
+        [
+          -13.72,
+          323.3
+        ],
+        [
+          3.28,
+          316.91
+        ],
+        [
+          1.82,
+          313.5
+        ],
+        [
+          10.12,
+          310.36
+        ],
+        [
+          11.82,
+          314.31
+        ],
+        [
+          24.02,
+          309.82
+        ],
+        [
+          22.6,
+          306.12
+        ],
+        [
+          31.72,
+          303.62
+        ],
+        [
+          43.02,
+          320.23
+        ],
+        [
+          41.56,
+          323.5
+        ],
+        [
+          41.98,
+          325.15
+        ],
+        [
+          34.42,
+          328.39
+        ],
+        [
+          32.76,
+          328.42
+        ],
+        [
+          -13.2,
+          344.73
+        ],
+        [
+          -21.33,
+          322.17
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -21.33,
+        "maxX": 43.02,
+        "minZ": 303.62,
+        "maxZ": 344.73
+      },
+      "obb": {
+        "center": [
+          11.55,
+          323.18
+        ],
+        "width": 61.29,
+        "depth": 25.12,
+        "rotationY": -2.8006
+      }
+    },
+    {
+      "id": "bund_06",
+      "doorNumber": "中山东一路6号",
+      "nameCn": "中国通商银行大楼",
+      "nameEn": "Commercial Bank of China Building",
+      "refFolder": "references/01_puxi_bund_buildings/06_中国通商银行大楼_Commercial_Bank",
+      "osm": {
+        "type": "way",
+        "id": 178408827
+      },
+      "style": "哥特复兴式",
+      "yearBuilt": 1906,
+      "levels": 4,
+      "eaveHeight": 16.5,
+      "totalHeight": 20.5,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "立面三座尖顶山墙与尖券窗",
+      "center": [
+        4.26,
+        291.62
+      ],
+      "footprint": [
+        [
+          11.67,
+          267.78
+        ],
+        [
+          24.95,
+          297.02
+        ],
+        [
+          27.25,
+          295.8
+        ],
+        [
+          29.79,
+          301.34
+        ],
+        [
+          14.24,
+          308.01
+        ],
+        [
+          13.21,
+          305.2
+        ],
+        [
+          -7.22,
+          314.06
+        ],
+        [
+          -10.55,
+          306.18
+        ],
+        [
+          -14.37,
+          293.46
+        ],
+        [
+          -12.33,
+          292.19
+        ],
+        [
+          -17.93,
+          281.31
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -17.93,
+        "maxX": 29.79,
+        "minZ": 267.78,
+        "maxZ": 314.06
+      },
+      "obb": {
+        "center": [
+          4.17,
+          292.13
+        ],
+        "width": 38.95,
+        "depth": 38.06,
+        "rotationY": 0.4287
+      }
+    },
+    {
+      "id": "bund_07",
+      "doorNumber": "中山东一路7号",
+      "nameCn": "大北电报公司大楼",
+      "nameEn": "Great Northern Telegraph Building",
+      "refFolder": "references/01_puxi_bund_buildings/07_大北电报大楼_Great_Northern_Telegraph",
+      "osm": {
+        "type": "way",
+        "id": 178408810
+      },
+      "style": "文艺复兴式",
+      "yearBuilt": 1907,
+      "levels": 4,
+      "eaveHeight": 19.0,
+      "totalHeight": 23.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "屋顶两侧法式孟莎双穹顶",
+      "center": [
+        -4.67,
+        248.2
+      ],
+      "footprint": [
+        [
+          0.22,
+          229.95
+        ],
+        [
+          12.34,
+          256.55
+        ],
+        [
+          -9.56,
+          266.46
+        ],
+        [
+          -14.63,
+          255.33
+        ],
+        [
+          -21.68,
+          239.86
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -21.68,
+        "maxX": 12.34,
+        "minZ": 229.95,
+        "maxZ": 266.46
+      },
+      "obb": {
+        "center": [
+          -4.67,
+          248.21
+        ],
+        "width": 29.29,
+        "depth": 24.04,
+        "rotationY": -1.1433
+      }
+    },
+    {
+      "id": "bund_09",
+      "doorNumber": "中山东一路9号",
+      "nameCn": "轮船招商局大楼",
+      "nameEn": "China Merchants Building",
+      "refFolder": "references/01_puxi_bund_buildings/09_招商局大楼_China_Merchants_Building",
+      "osm": {
+        "type": "way",
+        "id": 178408820
+      },
+      "style": "维多利亚后期新古典主义红砖外廊式",
+      "yearBuilt": 1901,
+      "levels": 3,
+      "eaveHeight": 15.0,
+      "totalHeight": 17.5,
+      "heightSource": "measured",
+      "lodTier": "standard",
+      "roofFeature": "三层红砖拱廊与人字坡屋顶",
+      "center": [
+        -19.86,
+        214.61
+      ],
+      "footprint": [
+        [
+          -16.18,
+          199.64
+        ],
+        [
+          -9.54,
+          220.06
+        ],
+        [
+          -10.81,
+          221.58
+        ],
+        [
+          -9.79,
+          224.39
+        ],
+        [
+          -10.26,
+          225.11
+        ],
+        [
+          -10.7,
+          225.72
+        ],
+        [
+          -11.08,
+          226.12
+        ],
+        [
+          -16.18,
+          227.69
+        ],
+        [
+          -16.18,
+          229.72
+        ],
+        [
+          -21.81,
+          230.94
+        ],
+        [
+          -24.68,
+          219.02
+        ],
+        [
+          -29.11,
+          220.03
+        ],
+        [
+          -30.9,
+          214.05
+        ],
+        [
+          -26.16,
+          212.98
+        ],
+        [
+          -27.32,
+          208.88
+        ],
+        [
+          -30.7,
+          209.62
+        ],
+        [
+          -31.59,
+          206.01
+        ],
+        [
+          -28.3,
+          205.26
+        ],
+        [
+          -29.05,
+          202.62
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -31.59,
+        "maxX": -9.54,
+        "minZ": 199.64,
+        "maxZ": 230.94
+      },
+      "obb": {
+        "center": [
+          -20.78,
+          215.57
+        ],
+        "width": 29.75,
+        "depth": 18.6,
+        "rotationY": -1.2564
+      }
+    },
+    {
+      "id": "bund_12",
+      "doorNumber": "中山东一路10-12号",
+      "nameCn": "汇丰银行大楼（浦发银行）",
+      "nameEn": "HSBC Building",
+      "refFolder": "references/01_puxi_bund_buildings/12_汇丰银行大楼_HSBC_Building",
+      "osm": {
+        "type": "relation",
+        "id": 2380996
+      },
+      "style": "新古典主义穹顶建筑",
+      "yearBuilt": 1923,
+      "levels": 7,
+      "eaveHeight": 35.0,
+      "totalHeight": 52.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "hero",
+      "roofFeature": "中央罗马式钢架大穹顶与东西对称翼楼",
+      "center": [
+        -60.8,
+        148.04
+      ],
+      "footprint": [
+        [
+          -56.17,
+          105.73
+        ],
+        [
+          -56.61,
+          103.8
+        ],
+        [
+          -38.91,
+          101.76
+        ],
+        [
+          -35.8,
+          104.92
+        ],
+        [
+          -25.46,
+          187.32
+        ],
+        [
+          -47.99,
+          189.44
+        ],
+        [
+          -48.49,
+          191.92
+        ],
+        [
+          -57.95,
+          193.11
+        ],
+        [
+          -57.77,
+          191.21
+        ],
+        [
+          -80.35,
+          194.77
+        ],
+        [
+          -81.39,
+          184.04
+        ],
+        [
+          -84.95,
+          184.35
+        ],
+        [
+          -99.23,
+          111.67
+        ]
+      ],
+      "holes": [
+        [
+          [
+            -72.75,
+            124.8
+          ],
+          [
+            -66.53,
+            173.65
+          ],
+          [
+            -41.42,
+            170.48
+          ],
+          [
+            -43.17,
+            156.68
+          ],
+          [
+            -48.97,
+            157.41
+          ],
+          [
+            -51.69,
+            136.04
+          ],
+          [
+            -46.24,
+            135.35
+          ],
+          [
+            -47.98,
+            121.67
+          ]
+        ]
+      ],
+      "aabb": {
+        "minX": -99.23,
+        "maxX": -25.46,
+        "minZ": 101.76,
+        "maxZ": 194.77
+      },
+      "obb": {
+        "center": [
+          -59.52,
+          148.98
+        ],
+        "width": 88.53,
+        "depth": 63.54,
+        "rotationY": 1.7648
+      }
+    },
+    {
+      "id": "bund_13",
+      "doorNumber": "中山东一路13号",
+      "nameCn": "上海海关大楼",
+      "nameEn": "Customs House",
+      "refFolder": "references/01_puxi_bund_buildings/13_海关大楼_Customs_House",
+      "osm": {
+        "type": "way",
+        "id": 178407318
+      },
+      "style": "新古典主义与装饰艺术结合钟楼",
+      "yearBuilt": 1927,
+      "levels": 8,
+      "eaveHeight": 36.2,
+      "totalHeight": 79.2,
+      "heightSource": "measured",
+      "lodTier": "hero",
+      "roofFeature": "东侧多立克柱廊与高耸四面大钟楼（总高79.2m）",
+      "center": [
+        -53.74,
+        75.95
+      ],
+      "footprint": [
+        [
+          -61.87,
+          58.6
+        ],
+        [
+          -51.24,
+          57.38
+        ],
+        [
+          -44.19,
+          56.57
+        ],
+        [
+          -43.62,
+          61.55
+        ],
+        [
+          -40.9,
+          85.16
+        ],
+        [
+          -40.03,
+          92.66
+        ],
+        [
+          -45.89,
+          93.32
+        ],
+        [
+          -57.12,
+          94.61
+        ],
+        [
+          -63.28,
+          95.32
+        ],
+        [
+          -64.14,
+          87.87
+        ],
+        [
+          -66.78,
+          64.91
+        ],
+        [
+          -67.43,
+          59.23
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -67.43,
+        "maxX": -40.03,
+        "minZ": 56.57,
+        "maxZ": 95.32
+      },
+      "obb": {
+        "center": [
+          -53.73,
+          75.95
+        ],
+        "width": 36.34,
+        "depth": 23.41,
+        "rotationY": 1.6853
+      },
+      "parts": [
+        {
+          "osmWayId": 178407323,
+          "levels": 9,
+          "height": 36.2,
+          "footprint": [
+            [
+              -64.14,
+              87.87
+            ],
+            [
+              -57.64,
+              87.37
+            ],
+            [
+              -57.12,
+              94.61
+            ],
+            [
+              -57.03,
+              95.72
+            ],
+            [
+              -64.55,
+              96.26
+            ],
+            [
+              -65.17,
+              87.92
+            ]
+          ],
+          "center": [
+            -61.1,
+            91.82
+          ]
+        },
+        {
+          "osmWayId": 178407326,
+          "levels": 10,
+          "height": 79.2,
+          "footprint": [
+            [
+              -44.28,
+              68.99
+            ],
+            [
+              -43.35,
+              76.6
+            ],
+            [
+              -50.74,
+              77.48
+            ],
+            [
+              -51.66,
+              69.87
+            ]
+          ],
+          "center": [
+            -47.51,
+            73.24
+          ]
+        },
+        {
+          "osmWayId": 178407328,
+          "levels": 9,
+          "height": 36.2,
+          "footprint": [
+            [
+              -62.3,
+              55.39
+            ],
+            [
+              -61.87,
+              58.6
+            ],
+            [
+              -61.08,
+              64.12
+            ],
+            [
+              -66.78,
+              64.91
+            ],
+            [
+              -68.86,
+              65.2
+            ],
+            [
+              -70.09,
+              56.48
+            ]
+          ],
+          "center": [
+            -65.59,
+            60.3
+          ]
+        },
+        {
+          "osmWayId": 178407330,
+          "levels": 9,
+          "height": 36.2,
+          "footprint": [
+            [
+              -40.9,
+              85.16
+            ],
+            [
+              -39.52,
+              85.05
+            ],
+            [
+              -38.68,
+              93.48
+            ],
+            [
+              -45.82,
+              94.19
+            ],
+            [
+              -45.89,
+              93.32
+            ],
+            [
+              -46.66,
+              85.76
+            ]
+          ],
+          "center": [
+            -42.67,
+            89.61
+          ]
+        },
+        {
+          "osmWayId": 178407333,
+          "levels": 9,
+          "height": 36.2,
+          "footprint": [
+            [
+              -43.48,
+              53.74
+            ],
+            [
+              -42.73,
+              61.48
+            ],
+            [
+              -43.62,
+              61.55
+            ],
+            [
+              -50.78,
+              62.26
+            ],
+            [
+              -51.24,
+              57.38
+            ],
+            [
+              -51.53,
+              54.52
+            ]
+          ],
+          "center": [
+            -47.13,
+            58.0
+          ]
+        },
+        {
+          "osmWayId": 380340023,
+          "levels": 7,
+          "height": 29.0,
+          "footprint": [
+            [
+              -173.69,
+              91.06
+            ],
+            [
+              -171.9,
+              86.6
+            ],
+            [
+              -166.84,
+              82.9
+            ],
+            [
+              -71.97,
+              59.05
+            ],
+            [
+              -69.04,
+              70.62
+            ],
+            [
+              -162.25,
+              94.03
+            ],
+            [
+              -152.84,
+              131.2
+            ],
+            [
+              -162.9,
+              133.73
+            ]
+          ],
+          "center": [
+            -131.3,
+            86.41
+          ]
+        },
+        {
+          "osmWayId": 380339914,
+          "levels": 7,
+          "height": 29.0,
+          "footprint": [
+            [
+              -92.93,
+              89.56
+            ],
+            [
+              -68.25,
+              83.26
+            ],
+            [
+              -65.31,
+              94.66
+            ],
+            [
+              -90.04,
+              100.95
+            ]
+          ],
+          "center": [
+            -79.13,
+            92.11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bund_14",
+      "doorNumber": "中山东一路14号",
+      "nameCn": "交通银行上海分行大楼",
+      "nameEn": "Bank of Communications Building",
+      "refFolder": "references/01_puxi_bund_buildings/14_交通银行大楼_Bank_of_Communications",
+      "osm": {
+        "type": "way",
+        "id": 178405872
+      },
+      "style": "装饰艺术派（Art Deco）",
+      "yearBuilt": 1948,
+      "levels": 6,
+      "eaveHeight": 28.0,
+      "totalHeight": 32.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "中央逐级退台立面与竖向线条",
+      "center": [
+        -68.42,
+        32.3
+      ],
+      "footprint": [
+        [
+          -68.55,
+          26.85
+        ],
+        [
+          -61.15,
+          25.82
+        ],
+        [
+          -62.25,
+          19.92
+        ],
+        [
+          -65.15,
+          19.75
+        ],
+        [
+          -68.42,
+          20.97
+        ],
+        [
+          -68.62,
+          19.4
+        ],
+        [
+          -68.97,
+          14.98
+        ],
+        [
+          -44.43,
+          12.43
+        ],
+        [
+          -41.24,
+          35.29
+        ],
+        [
+          -59.07,
+          37.36
+        ],
+        [
+          -58.53,
+          41.51
+        ],
+        [
+          -67.0,
+          43.1
+        ],
+        [
+          -97.4,
+          50.66
+        ],
+        [
+          -101.23,
+          35.79
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -101.23,
+        "maxX": -41.24,
+        "minZ": 12.43,
+        "maxZ": 50.66
+      },
+      "obb": {
+        "center": [
+          -71.33,
+          30.13
+        ],
+        "width": 60.76,
+        "depth": 28.27,
+        "rotationY": -2.8979
+      }
+    },
+    {
+      "id": "bund_15",
+      "doorNumber": "中山东一路15号",
+      "nameCn": "华俄道胜银行大楼",
+      "nameEn": "Former Russo-Chinese Bank Building",
+      "refFolder": "references/01_puxi_bund_buildings/15_华俄道胜银行大楼_Russo_Chinese_Bank",
+      "osm": {
+        "type": "way",
+        "id": 178405875
+      },
+      "style": "法国文艺复兴式",
+      "yearBuilt": 1902,
+      "levels": 3,
+      "eaveHeight": 18.5,
+      "totalHeight": 20.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "立面双柱石雕人物拱窗",
+      "center": [
+        -72.82,
+        -30.41
+      ],
+      "footprint": [
+        [
+          -55.85,
+          -52.11
+        ],
+        [
+          -50.04,
+          -18.05
+        ],
+        [
+          -87.9,
+          -8.53
+        ],
+        [
+          -97.16,
+          -41.99
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -97.16,
+        "maxX": -50.04,
+        "minZ": -52.11,
+        "maxZ": -8.53
+      },
+      "obb": {
+        "center": [
+          -72.38,
+          -30.2
+        ],
+        "width": 42.53,
+        "depth": 34.7,
+        "rotationY": 0.2402
+      }
+    },
+    {
+      "id": "bund_16",
+      "doorNumber": "中山东一路16号",
+      "nameCn": "台湾银行大楼",
+      "nameEn": "Bank of Taiwan Building",
+      "refFolder": "references/01_puxi_bund_buildings/16_台湾银行大楼_Bank_of_Taiwan",
+      "osm": {
+        "type": "way",
+        "id": 1196704496
+      },
+      "style": "日本近代西洋古典柱式",
+      "yearBuilt": 1926,
+      "levels": 4,
+      "eaveHeight": 20.0,
+      "totalHeight": 21.5,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "4根通高爱奥尼石柱立面",
+      "center": [
+        -80.19,
+        -66.03
+      ],
+      "footprint": [
+        [
+          -58.05,
+          -81.66
+        ],
+        [
+          -54.82,
+          -64.03
+        ],
+        [
+          -100.79,
+          -50.41
+        ],
+        [
+          -106.58,
+          -67.85
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -106.58,
+        "maxX": -54.82,
+        "minZ": -81.66,
+        "maxZ": -50.41
+      },
+      "obb": {
+        "center": [
+          -79.8,
+          -65.93
+        ],
+        "width": 50.46,
+        "depth": 18.36,
+        "rotationY": 0.2772
+      }
+    },
+    {
+      "id": "bund_17",
+      "doorNumber": "中山东一路17号",
+      "nameCn": "字林西报大楼（友邦大厦）",
+      "nameEn": "North China Daily News Building",
+      "refFolder": "references/01_puxi_bund_buildings/17_字林大楼_North_China_Daily_News",
+      "osm": {
+        "type": "way",
+        "id": 1196704497
+      },
+      "style": "新古典主义与巴洛克塔楼",
+      "yearBuilt": 1924,
+      "levels": 9,
+      "eaveHeight": 39.0,
+      "totalHeight": 45.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "hero",
+      "roofFeature": "顶部南北对称双巴洛克塔亭",
+      "center": [
+        -84.74,
+        -87.55
+      ],
+      "footprint": [
+        [
+          -61.71,
+          -103.38
+        ],
+        [
+          -58.35,
+          -86.36
+        ],
+        [
+          -106.95,
+          -72.2
+        ],
+        [
+          -112.6,
+          -87.76
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -112.6,
+        "maxX": -58.35,
+        "minZ": -103.38,
+        "maxZ": -72.2
+      },
+      "obb": {
+        "center": [
+          -84.62,
+          -87.32
+        ],
+        "width": 53.23,
+        "depth": 17.26,
+        "rotationY": 0.2978
+      }
+    },
+    {
+      "id": "bund_18",
+      "doorNumber": "中山东一路18号",
+      "nameCn": "麦加利银行大楼（外滩十八号）",
+      "nameEn": "Chartered Bank Building",
+      "refFolder": "references/01_puxi_bund_buildings/18_麦加利银行大楼_Chartered_Bank",
+      "osm": {
+        "type": "way",
+        "id": 1196704498
+      },
+      "style": "文艺复兴重现风格",
+      "yearBuilt": 1923,
+      "levels": 5,
+      "eaveHeight": 25.0,
+      "totalHeight": 26.5,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "两根爱奥尼巨柱与铜门大门廊",
+      "center": [
+        -92.12,
+        -115.66
+      ],
+      "footprint": [
+        [
+          -76.3,
+          -134.67
+        ],
+        [
+          -76.55,
+          -136.96
+        ],
+        [
+          -66.34,
+          -138.23
+        ],
+        [
+          -63.96,
+          -108.47
+        ],
+        [
+          -114.71,
+          -93.67
+        ],
+        [
+          -123.88,
+          -121.04
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -123.88,
+        "maxX": -63.96,
+        "minZ": -138.23,
+        "maxZ": -93.67
+      },
+      "obb": {
+        "center": [
+          -91.3,
+          -116.58
+        ],
+        "width": 60.05,
+        "depth": 30.88,
+        "rotationY": -2.8578
+      }
+    },
+    {
+      "id": "bund_19",
+      "doorNumber": "中山东一路19号",
+      "nameCn": "汇中饭店（和平饭店南楼）",
+      "nameEn": "Palace Hotel",
+      "refFolder": "references/01_puxi_bund_buildings/19_汇中饭店_Palace_Hotel",
+      "osm": {
+        "type": "way",
+        "id": 177998982
+      },
+      "style": "文艺复兴式红砖砌体",
+      "yearBuilt": 1908,
+      "levels": 6,
+      "eaveHeight": 30.0,
+      "totalHeight": 34.5,
+      "heightSource": "architectural_estimate",
+      "lodTier": "hero",
+      "roofFeature": "红砖白石条带外墙与屋顶转角凉亭",
+      "center": [
+        -111.27,
+        -145.84
+      ],
+      "footprint": [
+        [
+          -148.68,
+          -147.78
+        ],
+        [
+          -148.0,
+          -148.8
+        ],
+        [
+          -146.84,
+          -149.62
+        ],
+        [
+          -145.31,
+          -150.1
+        ],
+        [
+          -143.92,
+          -149.81
+        ],
+        [
+          -142.78,
+          -149.19
+        ],
+        [
+          -141.83,
+          -148.25
+        ],
+        [
+          -73.55,
+          -163.54
+        ],
+        [
+          -73.56,
+          -164.43
+        ],
+        [
+          -72.94,
+          -165.31
+        ],
+        [
+          -72.0,
+          -165.87
+        ],
+        [
+          -70.35,
+          -166.06
+        ],
+        [
+          -68.93,
+          -165.71
+        ],
+        [
+          -67.64,
+          -164.64
+        ],
+        [
+          -66.87,
+          -163.37
+        ],
+        [
+          -66.39,
+          -161.69
+        ],
+        [
+          -66.56,
+          -160.51
+        ],
+        [
+          -67.3,
+          -159.4
+        ],
+        [
+          -67.01,
+          -147.4
+        ],
+        [
+          -103.39,
+          -139.36
+        ],
+        [
+          -123.43,
+          -134.82
+        ],
+        [
+          -122.95,
+          -132.1
+        ],
+        [
+          -124.04,
+          -129.04
+        ],
+        [
+          -126.7,
+          -126.55
+        ],
+        [
+          -129.41,
+          -125.35
+        ],
+        [
+          -132.86,
+          -125.11
+        ],
+        [
+          -136.13,
+          -126.1
+        ],
+        [
+          -138.34,
+          -128.27
+        ],
+        [
+          -139.39,
+          -131.47
+        ],
+        [
+          -145.26,
+          -130.15
+        ],
+        [
+          -146.0,
+          -132.95
+        ],
+        [
+          -152.55,
+          -131.51
+        ],
+        [
+          -155.22,
+          -143.4
+        ],
+        [
+          -155.63,
+          -145.31
+        ],
+        [
+          -148.76,
+          -146.85
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -155.63,
+        "maxX": -66.39,
+        "minZ": -166.06,
+        "maxZ": -125.11
+      },
+      "obb": {
+        "center": [
+          -108.94,
+          -143.84
+        ],
+        "width": 27.57,
+        "depth": 90.69,
+        "rotationY": 1.7822
+      }
+    },
+    {
+      "id": "bund_20",
+      "doorNumber": "中山东一路20号",
+      "nameCn": "沙逊大厦（和平饭店北楼）",
+      "nameEn": "Sassoon House (Peace Hotel)",
+      "refFolder": "references/01_puxi_bund_buildings/20_沙逊大厦_Peace_Hotel_Sassoon_House",
+      "osm": {
+        "type": "relation",
+        "id": 2376366
+      },
+      "style": "装饰艺术派芝加哥学派",
+      "yearBuilt": 1929,
+      "levels": 10,
+      "eaveHeight": 54.0,
+      "totalHeight": 77.0,
+      "heightSource": "measured",
+      "lodTier": "hero",
+      "roofFeature": "标志性19米高墨绿色紫铜金字塔尖顶",
+      "center": [
+        -143.86,
+        -200.62
+      ],
+      "footprint": [
+        [
+          -207.35,
+          -220.21
+        ],
+        [
+          -214.2,
+          -234.99
+        ],
+        [
+          -71.14,
+          -217.59
+        ],
+        [
+          -65.21,
+          -212.19
+        ],
+        [
+          -64.85,
+          -192.44
+        ],
+        [
+          -67.3,
+          -188.64
+        ],
+        [
+          -197.95,
+          -161.89
+        ],
+        [
+          -202.74,
+          -178.66
+        ],
+        [
+          -197.29,
+          -180.08
+        ],
+        [
+          -192.91,
+          -181.22
+        ],
+        [
+          -196.05,
+          -194.28
+        ]
+      ],
+      "holes": [
+        [
+          [
+            -174.55,
+            -184.92
+          ],
+          [
+            -156.23,
+            -188.63
+          ],
+          [
+            -157.23,
+            -213.07
+          ],
+          [
+            -175.85,
+            -214.97
+          ]
+        ],
+        [
+          [
+            -151.25,
+            -212.46
+          ],
+          [
+            -150.13,
+            -189.86
+          ],
+          [
+            -130.7,
+            -193.8
+          ],
+          [
+            -131.42,
+            -210.43
+          ]
+        ],
+        [
+          [
+            -122.05,
+            -209.46
+          ],
+          [
+            -121.09,
+            -195.75
+          ],
+          [
+            -100.05,
+            -200.02
+          ],
+          [
+            -101.21,
+            -207.33
+          ]
+        ]
+      ],
+      "aabb": {
+        "minX": -214.2,
+        "maxX": -64.85,
+        "minZ": -234.99,
+        "maxZ": -161.89
+      },
+      "obb": {
+        "center": [
+          -137.47,
+          -212.49
+        ],
+        "width": 141.46,
+        "depth": 74.87,
+        "rotationY": -2.9396
+      }
+    },
+    {
+      "id": "bund_23",
+      "doorNumber": "中山东一路23号",
+      "nameCn": "中国银行大楼",
+      "nameEn": "Bank of China Building",
+      "refFolder": "references/01_puxi_bund_buildings/23_中国银行大楼_Bank_of_China",
+      "osm": {
+        "type": "way",
+        "id": 177995050
+      },
+      "style": "装饰艺术派融合中国传统建筑",
+      "yearBuilt": 1937,
+      "levels": 17,
+      "eaveHeight": 65.0,
+      "totalHeight": 76.8,
+      "heightSource": "measured",
+      "lodTier": "hero",
+      "roofFeature": "退台塔楼与蓝色琉璃瓦四角攒尖顶（总高76.8m）",
+      "center": [
+        -69.8,
+        -243.63
+      ],
+      "footprint": [
+        [
+          -58.13,
+          -256.32
+        ],
+        [
+          -61.51,
+          -228.53
+        ],
+        [
+          -81.48,
+          -230.95
+        ],
+        [
+          -78.09,
+          -258.74
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -81.48,
+        "maxX": -58.13,
+        "minZ": -258.74,
+        "maxZ": -228.53
+      },
+      "obb": {
+        "center": [
+          -69.81,
+          -243.63
+        ],
+        "width": 28.0,
+        "depth": 20.12,
+        "rotationY": -1.6918
+      }
+    },
+    {
+      "id": "bund_24",
+      "doorNumber": "中山东一路24号",
+      "nameCn": "横滨正金银行大楼",
+      "nameEn": "Former Yokohama Specie Bank Building",
+      "refFolder": "references/01_puxi_bund_buildings/24_横滨正金银行大楼_Yokohama_Specie_Bank",
+      "osm": {
+        "type": "way",
+        "id": 177993356
+      },
+      "style": "日本近代西洋新古典主义",
+      "yearBuilt": 1924,
+      "levels": 6,
+      "eaveHeight": 26.0,
+      "totalHeight": 28.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "4根爱奥尼通高立柱与人物石雕檐托",
+      "center": [
+        -93.03,
+        -285.4
+      ],
+      "footprint": [
+        [
+          -81.54,
+          -308.91
+        ],
+        [
+          -84.01,
+          -292.37
+        ],
+        [
+          -52.22,
+          -287.66
+        ],
+        [
+          -54.25,
+          -274.04
+        ],
+        [
+          -56.29,
+          -260.4
+        ],
+        [
+          -127.5,
+          -270.95
+        ],
+        [
+          -120.95,
+          -314.75
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -127.5,
+        "maxX": -52.22,
+        "minZ": -314.75,
+        "maxZ": -260.4
+      },
+      "obb": {
+        "center": [
+          -88.63,
+          -287.58
+        ],
+        "width": 72.02,
+        "depth": 44.29,
+        "rotationY": -0.1471
+      }
+    },
+    {
+      "id": "bund_26",
+      "doorNumber": "中山东一路26号",
+      "nameCn": "扬子大楼",
+      "nameEn": "Yangtze Insurance Building",
+      "refFolder": "references/01_puxi_bund_buildings/26_扬子大楼_Yangtze_Insurance",
+      "osm": {
+        "type": "way",
+        "id": 177931019
+      },
+      "style": "新古典主义折衷式",
+      "yearBuilt": 1920,
+      "levels": 7,
+      "eaveHeight": 28.0,
+      "totalHeight": 30.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "顶层高檐口与山花雕饰",
+      "center": [
+        -63.6,
+        -300.81
+      ],
+      "footprint": [
+        [
+          -45.9,
+          -307.32
+        ],
+        [
+          -48.07,
+          -294.35
+        ],
+        [
+          -48.94,
+          -289.07
+        ],
+        [
+          -81.13,
+          -295.11
+        ],
+        [
+          -79.62,
+          -311.71
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -81.13,
+        "maxX": -45.9,
+        "minZ": -311.71,
+        "maxZ": -289.07
+      },
+      "obb": {
+        "center": [
+          -63.95,
+          -300.35
+        ],
+        "width": 34.0,
+        "depth": 18.49,
+        "rotationY": -0.1295
+      }
+    },
+    {
+      "id": "bund_27",
+      "doorNumber": "中山东一路27号",
+      "nameCn": "怡和洋行大楼",
+      "nameEn": "Jardine Matheson Building",
+      "refFolder": "references/01_puxi_bund_buildings/27_怡和洋行大楼_Jardine_Matheson",
+      "osm": {
+        "type": "way",
+        "id": 177930855
+      },
+      "style": "复古主义仿文艺复兴式",
+      "yearBuilt": 1922,
+      "levels": 8,
+      "eaveHeight": 32.0,
+      "totalHeight": 34.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "底层花岗岩半圆拱券与上部加建两层",
+      "center": [
+        -62.42,
+        -340.65
+      ],
+      "footprint": [
+        [
+          -82.39,
+          -367.13
+        ],
+        [
+          -45.65,
+          -365.81
+        ],
+        [
+          -38.21,
+          -358.71
+        ],
+        [
+          -43.83,
+          -311.99
+        ],
+        [
+          -88.44,
+          -318.83
+        ],
+        [
+          -88.23,
+          -321.48
+        ],
+        [
+          -91.6,
+          -321.76
+        ],
+        [
+          -90.1,
+          -336.03
+        ],
+        [
+          -63.75,
+          -332.54
+        ],
+        [
+          -62.49,
+          -347.76
+        ],
+        [
+          -83.66,
+          -348.31
+        ],
+        [
+          -85.98,
+          -350.55
+        ],
+        [
+          -86.24,
+          -353.34
+        ],
+        [
+          -87.12,
+          -366.68
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -91.6,
+        "maxX": -38.21,
+        "minZ": -367.13,
+        "maxZ": -311.99
+      },
+      "obb": {
+        "center": [
+          -65.23,
+          -341.36
+        ],
+        "width": 53.22,
+        "depth": 49.51,
+        "rotationY": -1.6905
+      }
+    },
+    {
+      "id": "bund_28",
+      "doorNumber": "中山东一路28号",
+      "nameCn": "格林邮船大楼",
+      "nameEn": "Glen Line Building",
+      "refFolder": "references/01_puxi_bund_buildings/28_格林邮船大楼_Glen_Line_Building",
+      "osm": {
+        "type": "way",
+        "id": 177930858
+      },
+      "style": "英国文艺复兴式",
+      "yearBuilt": 1922,
+      "levels": 7,
+      "eaveHeight": 27.5,
+      "totalHeight": 33.5,
+      "heightSource": "measured",
+      "lodTier": "standard",
+      "roofFeature": "东南转角圆弧塔亭与穹顶",
+      "center": [
+        -72.1,
+        -393.03
+      ],
+      "footprint": [
+        [
+          -72.96,
+          -410.56
+        ],
+        [
+          -72.94,
+          -403.99
+        ],
+        [
+          -76.29,
+          -403.95
+        ],
+        [
+          -76.29,
+          -400.13
+        ],
+        [
+          -35.18,
+          -399.62
+        ],
+        [
+          -35.16,
+          -381.62
+        ],
+        [
+          -39.52,
+          -381.57
+        ],
+        [
+          -39.78,
+          -378.77
+        ],
+        [
+          -68.16,
+          -378.78
+        ],
+        [
+          -68.12,
+          -381.57
+        ],
+        [
+          -102.81,
+          -381.62
+        ],
+        [
+          -103.15,
+          -410.83
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -103.15,
+        "maxX": -35.16,
+        "minZ": -410.83,
+        "maxZ": -378.77
+      },
+      "obb": {
+        "center": [
+          -69.17,
+          -394.66
+        ],
+        "width": 68.25,
+        "depth": 31.74,
+        "rotationY": -0.0089
+      }
+    },
+    {
+      "id": "bund_29",
+      "doorNumber": "中山东一路29号",
+      "nameCn": "东方汇理银行大楼",
+      "nameEn": "Banque de l'Indochine Building",
+      "refFolder": "references/01_puxi_bund_buildings/29_东方汇理银行大楼_Banque_de_lIndochine",
+      "osm": {
+        "type": "way",
+        "id": 177930859
+      },
+      "style": "法国巴洛克与古典主义结合",
+      "yearBuilt": 1914,
+      "levels": 3,
+      "eaveHeight": 18.0,
+      "totalHeight": 19.5,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "拱形窗与巴洛克雕饰女儿墙",
+      "center": [
+        -62.89,
+        -416.34
+      ],
+      "footprint": [
+        [
+          -34.89,
+          -425.08
+        ],
+        [
+          -35.24,
+          -403.02
+        ],
+        [
+          -68.49,
+          -403.54
+        ],
+        [
+          -68.28,
+          -417.04
+        ],
+        [
+          -76.28,
+          -417.16
+        ],
+        [
+          -76.31,
+          -414.49
+        ],
+        [
+          -102.05,
+          -414.89
+        ],
+        [
+          -101.87,
+          -426.13
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -102.05,
+        "maxX": -34.89,
+        "minZ": -426.13,
+        "maxZ": -403.02
+      },
+      "obb": {
+        "center": [
+          -68.55,
+          -414.57
+        ],
+        "width": 66.99,
+        "depth": 22.06,
+        "rotationY": -0.0157
+      }
+    },
+    {
+      "id": "bund_32",
+      "doorNumber": "中山东一路32号",
+      "nameCn": "上海半岛酒店",
+      "nameEn": "The Peninsula Shanghai",
+      "refFolder": "references/01_puxi_bund_buildings/32_上海半岛酒店_Peninsula_Shanghai",
+      "osm": {
+        "type": "way",
+        "id": 177929888
+      },
+      "style": "新装饰艺术派（风貌协调建筑）",
+      "yearBuilt": 2009,
+      "levels": 13,
+      "eaveHeight": 40.0,
+      "totalHeight": 52.0,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "U形围合内庭院与阶梯退台塔楼",
+      "center": [
+        -60.84,
+        -459.65
+      ],
+      "footprint": [
+        [
+          -70.18,
+          -490.1
+        ],
+        [
+          -70.19,
+          -491.52
+        ],
+        [
+          -52.46,
+          -491.43
+        ],
+        [
+          -52.43,
+          -489.93
+        ],
+        [
+          -48.23,
+          -489.9
+        ],
+        [
+          -47.84,
+          -469.54
+        ],
+        [
+          -54.22,
+          -469.54
+        ],
+        [
+          -54.22,
+          -453.02
+        ],
+        [
+          -46.32,
+          -452.68
+        ],
+        [
+          -46.29,
+          -451.27
+        ],
+        [
+          -42.47,
+          -451.25
+        ],
+        [
+          -42.67,
+          -432.21
+        ],
+        [
+          -46.3,
+          -432.3
+        ],
+        [
+          -46.23,
+          -430.46
+        ],
+        [
+          -70.81,
+          -431.28
+        ],
+        [
+          -70.81,
+          -432.67
+        ],
+        [
+          -74.91,
+          -432.93
+        ],
+        [
+          -74.68,
+          -458.06
+        ],
+        [
+          -74.46,
+          -482.47
+        ],
+        [
+          -74.39,
+          -490.14
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -74.91,
+        "maxX": -42.47,
+        "minZ": -491.52,
+        "maxZ": -430.46
+      },
+      "obb": {
+        "center": [
+          -58.52,
+          -461.03
+        ],
+        "width": 60.91,
+        "depth": 32.27,
+        "rotationY": 1.5617
+      },
+      "parts": [
+        {
+          "osmWayId": 177929849,
+          "levels": 13,
+          "height": 52.0,
+          "footprint": [
+            [
+              -88.96,
+              -484.13
+            ],
+            [
+              -89.0,
+              -482.57
+            ],
+            [
+              -74.46,
+              -482.47
+            ],
+            [
+              -74.68,
+              -458.06
+            ],
+            [
+              -88.6,
+              -458.16
+            ],
+            [
+              -88.39,
+              -456.27
+            ],
+            [
+              -115.23,
+              -456.37
+            ],
+            [
+              -115.66,
+              -483.92
+            ]
+          ],
+          "center": [
+            -95.56,
+            -470.24
+          ]
+        },
+        {
+          "osmWayId": 446944635,
+          "levels": 16,
+          "height": 58.0,
+          "footprint": [
+            [
+              -114.4,
+              -457.3
+            ],
+            [
+              -114.81,
+              -483.36
+            ],
+            [
+              -90.04,
+              -483.74
+            ],
+            [
+              -89.63,
+              -457.68
+            ]
+          ],
+          "center": [
+            -102.22,
+            -470.52
+          ]
+        },
+        {
+          "osmWayId": 177929846,
+          "levels": null,
+          "height": 28.0,
+          "footprint": [
+            [
+              -155.01,
+              -420.67
+            ],
+            [
+              -157.48,
+              -420.68
+            ],
+            [
+              -165.17,
+              -420.81
+            ],
+            [
+              -180.23,
+              -421.08
+            ],
+            [
+              -183.71,
+              -421.13
+            ],
+            [
+              -184.16,
+              -432.67
+            ],
+            [
+              -189.08,
+              -432.74
+            ],
+            [
+              -192.91,
+              -460.71
+            ],
+            [
+              -191.82,
+              -461.91
+            ],
+            [
+              -193.68,
+              -464.27
+            ],
+            [
+              -194.12,
+              -466.75
+            ],
+            [
+              -193.87,
+              -470.31
+            ],
+            [
+              -192.4,
+              -472.66
+            ],
+            [
+              -190.03,
+              -474.88
+            ],
+            [
+              -188.05,
+              -475.46
+            ],
+            [
+              -184.93,
+              -475.65
+            ],
+            [
+              -182.7,
+              -474.95
+            ],
+            [
+              -181.16,
+              -473.68
+            ],
+            [
+              -181.11,
+              -476.91
+            ],
+            [
+              -148.75,
+              -481.3
+            ],
+            [
+              -151.3,
+              -477.74
+            ],
+            [
+              -144.08,
+              -477.93
+            ],
+            [
+              -144.08,
+              -480.61
+            ],
+            [
+              -140.58,
+              -480.79
+            ],
+            [
+              -140.51,
+              -483.28
+            ],
+            [
+              -116.07,
+              -482.83
+            ],
+            [
+              -115.81,
+              -450.54
+            ],
+            [
+              -154.36,
+              -450.54
+            ]
+          ],
+          "center": [
+            -158.14,
+            -456.52
+          ]
+        },
+        {
+          "osmWayId": 177929845,
+          "levels": 10,
+          "height": 40.0,
+          "footprint": [
+            [
+              -157.74,
+              -391.19
+            ],
+            [
+              -165.46,
+              -391.32
+            ],
+            [
+              -181.29,
+              -391.6
+            ],
+            [
+              -187.8,
+              -391.71
+            ],
+            [
+              -187.75,
+              -394.33
+            ],
+            [
+              -192.08,
+              -394.41
+            ],
+            [
+              -191.67,
+              -417.75
+            ],
+            [
+              -187.62,
+              -417.68
+            ],
+            [
+              -187.55,
+              -421.2
+            ],
+            [
+              -183.71,
+              -421.13
+            ],
+            [
+              -180.23,
+              -421.08
+            ],
+            [
+              -165.17,
+              -420.81
+            ],
+            [
+              -157.48,
+              -420.68
+            ],
+            [
+              -157.55,
+              -417.16
+            ],
+            [
+              -152.58,
+              -417.07
+            ],
+            [
+              -152.98,
+              -393.74
+            ],
+            [
+              -157.69,
+              -393.81
+            ]
+          ],
+          "center": [
+            -172.38,
+            -406.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bund_33",
+      "doorNumber": "中山东一路33号",
+      "nameCn": "原英国驻沪总领事馆",
+      "nameEn": "Former British Consulate-General",
+      "refFolder": "references/01_puxi_bund_buildings/33_原英国总领事馆_Former_British_Consulate",
+      "osm": {
+        "type": "way",
+        "id": 160152535
+      },
+      "style": "维多利亚时期文艺复兴外廊式",
+      "yearBuilt": 1873,
+      "levels": 2,
+      "eaveHeight": 10.5,
+      "totalHeight": 13.5,
+      "heightSource": "architectural_estimate",
+      "lodTier": "standard",
+      "roofFeature": "东向双层外廊拱券与四坡屋顶、大草坪",
+      "center": [
+        -167.32,
+        -553.16
+      ],
+      "footprint": [
+        [
+          -155.86,
+          -580.72
+        ],
+        [
+          -151.63,
+          -571.34
+        ],
+        [
+          -147.53,
+          -572.94
+        ],
+        [
+          -140.01,
+          -554.23
+        ],
+        [
+          -144.17,
+          -552.57
+        ],
+        [
+          -139.62,
+          -541.62
+        ],
+        [
+          -180.91,
+          -524.62
+        ],
+        [
+          -185.04,
+          -534.56
+        ],
+        [
+          -197.14,
+          -563.72
+        ]
+      ],
+      "holes": [],
+      "aabb": {
+        "minX": -197.14,
+        "maxX": -139.62,
+        "minZ": -580.72,
+        "maxZ": -524.62
+      },
+      "obb": {
+        "center": [
+          -166.25,
+          -553.55
+        ],
+        "width": 49.38,
+        "depth": 42.34,
+        "rotationY": 0.3907
+      },
+      "compoundFootprint": [
+        [
+          -156.92,
+          -642.46
+        ],
+        [
+          -137.6,
+          -629.65
+        ],
+        [
+          -131.65,
+          -622.86
+        ],
+        [
+          -91.12,
+          -572.94
+        ],
+        [
+          -67.32,
+          -534.15
+        ],
+        [
+          -48.66,
+          -496.15
+        ],
+        [
+          -206.0,
+          -479.67
+        ],
+        [
+          -220.63,
+          -585.4
+        ],
+        [
+          -201.45,
+          -587.88
+        ],
+        [
+          -196.75,
+          -599.75
+        ],
+        [
+          -185.6,
+          -628.0
+        ],
+        [
+          -183.88,
+          -632.37
+        ]
+      ]
+    }
+  ],
+  "waterfrontPromenade": {
+    "huangpuPark": {
+      "osm": {
+        "type": "way",
+        "id": 178411796
+      },
+      "footprint": [
+        [
+          -0.55,
+          -424.54
+        ],
+        [
+          -2.2,
+          -450.53
+        ],
+        [
+          -4.24,
+          -463.5
+        ],
+        [
+          -8.84,
+          -479.76
+        ],
+        [
+          -21.35,
+          -519.43
+        ],
+        [
+          -32.32,
+          -562.65
+        ],
+        [
+          -33.86,
+          -568.76
+        ],
+        [
+          -34.88,
+          -577.91
+        ],
+        [
+          -34.44,
+          -595.42
+        ],
+        [
+          -33.94,
+          -600.15
+        ],
+        [
+          -32.48,
+          -614.1
+        ],
+        [
+          -14.72,
+          -606.11
+        ],
+        [
+          -13.48,
+          -612.01
+        ],
+        [
+          38.85,
+          -589.42
+        ],
+        [
+          43.14,
+          -587.57
+        ],
+        [
+          57.0,
+          -581.89
+        ],
+        [
+          59.77,
+          -580.84
+        ],
+        [
+          56.96,
+          -572.0
+        ],
+        [
+          55.3,
+          -566.03
+        ],
+        [
+          54.21,
+          -556.94
+        ],
+        [
+          60.72,
+          -555.99
+        ],
+        [
+          61.81,
+          -561.03
+        ],
+        [
+          64.72,
+          -566.58
+        ],
+        [
+          68.4,
+          -571.9
+        ],
+        [
+          74.76,
+          -575.98
+        ],
+        [
+          81.5,
+          -579.55
+        ],
+        [
+          88.84,
+          -580.04
+        ],
+        [
+          96.18,
+          -579.08
+        ],
+        [
+          102.35,
+          -576.76
+        ],
+        [
+          108.47,
+          -572.17
+        ],
+        [
+          113.18,
+          -566.16
+        ],
+        [
+          116.55,
+          -558.67
+        ],
+        [
+          117.32,
+          -550.92
+        ],
+        [
+          115.93,
+          -542.93
+        ],
+        [
+          113.46,
+          -536.67
+        ],
+        [
+          109.98,
+          -532.01
+        ],
+        [
+          99.95,
+          -524.61
+        ],
+        [
+          93.12,
+          -523.05
+        ],
+        [
+          84.89,
+          -523.72
+        ],
+        [
+          76.18,
+          -525.53
+        ],
+        [
+          72.66,
+          -519.31
+        ],
+        [
+          65.43,
+          -504.33
+        ],
+        [
+          79.01,
+          -494.49
+        ],
+        [
+          70.18,
+          -470.56
+        ],
+        [
+          58.59,
+          -442.63
+        ],
+        [
+          49.37,
+          -408.57
+        ],
+        [
+          45.79,
+          -410.1
+        ],
+        [
+          34.05,
+          -362.05
+        ],
+        [
+          1.88,
+          -367.13
+        ],
+        [
+          -0.49,
+          -369.43
+        ],
+        [
+          -1.26,
+          -370.57
+        ],
+        [
+          -1.77,
+          -373.11
+        ],
+        [
+          -1.03,
+          -385.85
+        ],
+        [
+          0.0,
+          -403.42
+        ]
+      ]
+    },
+    "landmarks": [
+      {
+        "id": "wf_01_signal_tower",
+        "nameCn": "外滩气象信号台（阿鹊信号台）",
+        "nameEn": "Gutzlaff Signal Tower",
+        "refFolder": "references/02_waterfront_promenade/01_外滩气象信号台_Gutzlaff_Signal_Tower",
+        "osm": {
+          "type": "way",
+          "id": 440730276
+        },
+        "center": [
+          169.74,
+          459.06
+        ],
+        "footprint": [
+          [
+            160.82,
+            453.14
+          ],
+          [
+            166.76,
+            448.81
+          ],
+          [
+            178.65,
+            464.97
+          ],
+          [
+            172.71,
+            469.31
+          ]
+        ],
+        "baseHeight": 12.0,
+        "towerHeight": 36.8,
+        "totalHeight": 48.8,
+        "heightSource": "measured",
+        "baseElevation": 0.0
+      },
+      {
+        "id": "wf_02_bund_bull",
+        "nameCn": "外滩金融牛雕塑",
+        "nameEn": "Bund Bull",
+        "refFolder": "references/02_waterfront_promenade/02_外滩金融牛_Bund_Bull",
+        "osm": {
+          "type": "node",
+          "id": 4453411051
+        },
+        "center": [
+          28.58,
+          201.54
+        ],
+        "approxDimensions": {
+          "length": 5.2,
+          "width": 2.1,
+          "height": 3.2
+        },
+        "facingAngleRad": -1.5,
+        "baseElevation": 0.2
+      },
+      {
+        "id": "wf_03_bund_promenade",
+        "nameCn": "外滩滨水观景大道（情人墙/亲水平台）",
+        "nameEn": "Bund Sightseeing Avenue / Promenade",
+        "refFolder": "references/02_waterfront_promenade/03_外滩亲水观景平台_Bund_Promenade",
+        "osm": {
+          "type": "relation",
+          "id": 2142077
+        },
+        "polygons": [
+          {
+            "footprint": [
+              [
+                0.08,
+                -474.15
+              ],
+              [
+                -6.45,
+                -470.12
+              ],
+              [
+                -8.38,
+                -468.8
+              ],
+              [
+                -10.06,
+                -475.74
+              ],
+              [
+                -8.72,
+                -476.78
+              ],
+              [
+                -2.55,
+                -481.56
+              ],
+              [
+                -13.17,
+                -515.12
+              ],
+              [
+                -17.26,
+                -513.35
+              ],
+              [
+                -18.44,
+                -516.75
+              ],
+              [
+                -19.81,
+                -520.72
+              ],
+              [
+                -15.06,
+                -523.0
+              ],
+              [
+                -31.29,
+                -584.28
+              ],
+              [
+                -35.93,
+                -583.22
+              ],
+              [
+                -36.23,
+                -593.52
+              ],
+              [
+                -35.25,
+                -600.62
+              ],
+              [
+                -33.19,
+                -609.96
+              ],
+              [
+                -28.23,
+                -611.24
+              ],
+              [
+                -14.72,
+                -606.11
+              ],
+              [
+                -13.48,
+                -612.01
+              ],
+              [
+                38.85,
+                -589.42
+              ],
+              [
+                43.14,
+                -587.57
+              ],
+              [
+                57.0,
+                -581.89
+              ],
+              [
+                59.77,
+                -580.84
+              ],
+              [
+                56.96,
+                -572.0
+              ],
+              [
+                55.3,
+                -566.03
+              ],
+              [
+                54.21,
+                -556.94
+              ],
+              [
+                60.72,
+                -555.99
+              ],
+              [
+                61.81,
+                -561.03
+              ],
+              [
+                64.72,
+                -566.58
+              ],
+              [
+                68.4,
+                -571.9
+              ],
+              [
+                74.76,
+                -575.98
+              ],
+              [
+                81.5,
+                -579.55
+              ],
+              [
+                88.84,
+                -580.04
+              ],
+              [
+                96.18,
+                -579.08
+              ],
+              [
+                102.35,
+                -576.76
+              ],
+              [
+                108.47,
+                -572.17
+              ],
+              [
+                113.18,
+                -566.16
+              ],
+              [
+                116.55,
+                -558.67
+              ],
+              [
+                117.32,
+                -550.92
+              ],
+              [
+                115.93,
+                -542.93
+              ],
+              [
+                113.46,
+                -536.67
+              ],
+              [
+                109.98,
+                -532.01
+              ],
+              [
+                99.95,
+                -524.61
+              ],
+              [
+                93.12,
+                -523.05
+              ],
+              [
+                84.89,
+                -523.72
+              ],
+              [
+                76.18,
+                -525.53
+              ],
+              [
+                72.66,
+                -519.31
+              ],
+              [
+                79.43,
+                -514.22
+              ],
+              [
+                92.96,
+                -508.57
+              ],
+              [
+                90.21,
+                -503.29
+              ],
+              [
+                86.38,
+                -495.03
+              ],
+              [
+                91.05,
+                -492.74
+              ],
+              [
+                69.66,
+                -425.09
+              ],
+              [
+                61.7,
+                -397.27
+              ],
+              [
+                57.32,
+                -376.24
+              ],
+              [
+                41.99,
+                -313.71
+              ],
+              [
+                35.15,
+                -266.86
+              ],
+              [
+                33.04,
+                -252.38
+              ],
+              [
+                29.89,
+                -214.24
+              ],
+              [
+                27.07,
+                -160.38
+              ],
+              [
+                25.53,
+                -109.2
+              ],
+              [
+                28.14,
+                -62.9
+              ],
+              [
+                30.76,
+                -16.6
+              ],
+              [
+                40.21,
+                62.43
+              ],
+              [
+                57.7,
+                135.14
+              ],
+              [
+                82.12,
+                203.91
+              ],
+              [
+                115.14,
+                281.03
+              ],
+              [
+                143.04,
+                339.92
+              ],
+              [
+                196.47,
+                435.14
+              ],
+              [
+                232.37,
+                488.84
+              ],
+              [
+                242.59,
+                502.14
+              ],
+              [
+                239.48,
+                504.86
+              ],
+              [
+                245.04,
+                511.08
+              ],
+              [
+                249.21,
+                515.71
+              ],
+              [
+                254.49,
+                521.84
+              ],
+              [
+                258.04,
+                525.76
+              ],
+              [
+                259.25,
+                527.11
+              ],
+              [
+                266.94,
+                536.64
+              ],
+              [
+                273.19,
+                543.57
+              ],
+              [
+                279.57,
+                550.63
+              ],
+              [
+                297.43,
+                572.33
+              ],
+              [
+                294.5,
+                574.66
+              ],
+              [
+                360.33,
+                646.73
+              ],
+              [
+                446.2,
+                727.94
+              ],
+              [
+                512.87,
+                786.94
+              ],
+              [
+                523.4,
+                797.07
+              ],
+              [
+                512.19,
+                808.47
+              ],
+              [
+                503.99,
+                801.46
+              ],
+              [
+                492.61,
+                811.22
+              ],
+              [
+                490.98,
+                810.02
+              ],
+              [
+                487.73,
+                807.62
+              ],
+              [
+                497.59,
+                797.46
+              ],
+              [
+                502.41,
+                793.09
+              ],
+              [
+                494.6,
+                786.75
+              ],
+              [
+                492.56,
+                788.52
+              ],
+              [
+                480.9,
+                778.52
+              ],
+              [
+                475.96,
+                774.29
+              ],
+              [
+                388.14,
+                691.9
+              ],
+              [
+                386.36,
+                692.41
+              ],
+              [
+                378.89,
+                696.53
+              ],
+              [
+                376.34,
+                694.75
+              ],
+              [
+                373.59,
+                699.81
+              ],
+              [
+                355.22,
+                678.25
+              ],
+              [
+                348.25,
+                670.08
+              ],
+              [
+                317.37,
+                632.19
+              ],
+              [
+                275.73,
+                586.33
+              ],
+              [
+                248.07,
+                556.01
+              ],
+              [
+                227.75,
+                534.05
+              ],
+              [
+                204.32,
+                516.95
+              ],
+              [
+                179.56,
+                488.48
+              ],
+              [
+                179.56,
+                483.9
+              ],
+              [
+                196.35,
+                466.66
+              ],
+              [
+                206.27,
+                482.37
+              ],
+              [
+                209.96,
+                478.81
+              ],
+              [
+                180.34,
+                435.07
+              ],
+              [
+                178.04,
+                436.09
+              ],
+              [
+                159.66,
+                408.37
+              ],
+              [
+                156.86,
+                410.16
+              ],
+              [
+                151.74,
+                398.46
+              ],
+              [
+                153.28,
+                397.44
+              ],
+              [
+                136.43,
+                364.39
+              ],
+              [
+                134.13,
+                365.4
+              ],
+              [
+                129.02,
+                355.48
+              ],
+              [
+                131.22,
+                354.21
+              ],
+              [
+                123.91,
+                338.7
+              ],
+              [
+                121.62,
+                339.72
+              ],
+              [
+                106.56,
+                308.44
+              ],
+              [
+                101.97,
+                310.48
+              ],
+              [
+                82.5,
+                265.6
+              ],
+              [
+                63.5,
+                275.2
+              ],
+              [
+                58.73,
+                277.62
+              ],
+              [
+                33.54,
+                225.3
+              ],
+              [
+                24.1,
+                205.21
+              ],
+              [
+                16.19,
+                183.6
+              ],
+              [
+                12.43,
+                169.24
+              ],
+              [
+                8.27,
+                153.34
+              ],
+              [
+                2.4,
+                122.32
+              ],
+              [
+                0.1,
+                102.23
+              ],
+              [
+                20.78,
+                96.64
+              ],
+              [
+                15.93,
+                69.68
+              ],
+              [
+                9.8,
+                30.52
+              ],
+              [
+                2.4,
+                -41.18
+              ],
+              [
+                -16.49,
+                -38.64
+              ],
+              [
+                -18.3,
+                -52.23
+              ],
+              [
+                -21.68,
+                -77.69
+              ],
+              [
+                -23.0,
+                -87.59
+              ],
+              [
+                -17.31,
+                -88.33
+              ],
+              [
+                -20.53,
+                -112.58
+              ],
+              [
+                -25.65,
+                -111.92
+              ],
+              [
+                -26.8,
+                -121.53
+              ],
+              [
+                -21.6,
+                -121.27
+              ],
+              [
+                -22.37,
+                -139.83
+              ],
+              [
+                -28.49,
+                -139.83
+              ],
+              [
+                -29.16,
+                -158.63
+              ],
+              [
+                -30.53,
+                -196.79
+              ],
+              [
+                -23.39,
+                -197.05
+              ],
+              [
+                -21.6,
+                -215.86
+              ],
+              [
+                -28.23,
+                -217.14
+              ],
+              [
+                -27.21,
+                -224.76
+              ],
+              [
+                -20.93,
+                -223.74
+              ],
+              [
+                -18.53,
+                -239.26
+              ],
+              [
+                -26.19,
+                -241.03
+              ],
+              [
+                -6.79,
+                -355.45
+              ],
+              [
+                -0.41,
+                -358.24
+              ],
+              [
+                5.1,
+                -357.48
+              ],
+              [
+                9.55,
+                -352.66
+              ],
+              [
+                11.5,
+                -360.77
+              ],
+              [
+                12.35,
+                -364.35
+              ],
+              [
+                12.81,
+                -365.91
+              ],
+              [
+                8.97,
+                -366.32
+              ],
+              [
+                1.3,
+                -367.28
+              ],
+              [
+                -1.44,
+                -369.68
+              ],
+              [
+                -2.82,
+                -373.94
+              ],
+              [
+                -2.07,
+                -384.72
+              ],
+              [
+                -1.79,
+                -390.05
+              ],
+              [
+                -0.98,
+                -389.59
+              ],
+              [
+                2.14,
+                -387.99
+              ],
+              [
+                9.29,
+                -385.45
+              ],
+              [
+                10.82,
+                -384.43
+              ],
+              [
+                13.99,
+                -397.34
+              ],
+              [
+                17.6,
+                -407.12
+              ],
+              [
+                14.13,
+                -420.4
+              ]
+            ],
+            "center": [
+              82.94,
+              -59.63
+            ],
+            "aabb": {
+              "minX": -36.23,
+              "maxX": 523.4,
+              "minZ": -612.01,
+              "maxZ": 811.22
+            }
+          },
+          {
+            "footprint": [
+              [
+                159.34,
+                426.48
+              ],
+              [
+                175.42,
+                452.93
+              ],
+              [
+                183.85,
+                464.87
+              ],
+              [
+                174.65,
+                476.78
+              ],
+              [
+                168.52,
+                477.1
+              ],
+              [
+                150.96,
+                452.62
+              ],
+              [
+                133.86,
+                423.13
+              ],
+              [
+                123.97,
+                404.18
+              ],
+              [
+                126.6,
+                402.67
+              ],
+              [
+                142.32,
+                393.6
+              ]
+            ],
+            "center": [
+              153.73,
+              435.85
+            ],
+            "aabb": {
+              "minX": 123.97,
+              "maxX": 183.85,
+              "minZ": 393.6,
+              "maxZ": 477.1
+            }
+          }
+        ],
+        "elevations": {
+          "roadLevel": 0.0,
+          "promenadeDeck": 1.8,
+          "floodWallTop": 2.8,
+          "riverWaterLevel": -2.2
+        }
+      },
+      {
+        "id": "wf_04_chen_yi_square",
+        "nameCn": "陈毅广场与陈毅市长铜像",
+        "nameEn": "Chen Yi Square",
+        "refFolder": "references/02_waterfront_promenade/04_陈毅广场_Chen_Yi_Square",
+        "osm": {
+          "type": "node",
+          "id": 476071294
+        },
+        "center": [
+          -3.46,
+          -191.62
+        ],
+        "statueHeight": 5.6,
+        "pedestalHeight": 3.5,
+        "approxPlazaSize": {
+          "width": 44.0,
+          "depth": 36.0
+        },
+        "baseElevation": 0.5
+      },
+      {
+        "id": "wf_05_monument_heroes",
+        "nameCn": "上海市人民英雄纪念塔（外滩黄浦公园）",
+        "nameEn": "Monument to the People's Heroes",
+        "refFolder": "references/02_waterfront_promenade/05_人民英雄纪念塔_Monument_Peoples_Heroes",
+        "osm": {
+          "type": "way",
+          "id": 47007059
+        },
+        "center": [
+          91.47,
+          -551.7
+        ],
+        "footprint": [
+          [
+            71.12,
+            -560.21
+          ],
+          [
+            74.03,
+            -564.78
+          ],
+          [
+            78.21,
+            -568.6
+          ],
+          [
+            84.56,
+            -571.6
+          ],
+          [
+            89.29,
+            -572.38
+          ],
+          [
+            93.08,
+            -572.23
+          ],
+          [
+            98.69,
+            -570.71
+          ],
+          [
+            104.37,
+            -567.16
+          ],
+          [
+            108.13,
+            -562.89
+          ],
+          [
+            110.19,
+            -558.93
+          ],
+          [
+            111.04,
+            -556.28
+          ],
+          [
+            111.6,
+            -552.66
+          ],
+          [
+            111.35,
+            -547.7
+          ],
+          [
+            110.27,
+            -543.7
+          ],
+          [
+            106.85,
+            -537.81
+          ],
+          [
+            101.99,
+            -533.47
+          ],
+          [
+            93.64,
+            -530.28
+          ],
+          [
+            88.93,
+            -530.08
+          ],
+          [
+            81.88,
+            -531.78
+          ],
+          [
+            78.84,
+            -533.41
+          ],
+          [
+            75.09,
+            -537.99
+          ],
+          [
+            78.15,
+            -540.99
+          ],
+          [
+            78.86,
+            -543.4
+          ],
+          [
+            78.48,
+            -546.96
+          ],
+          [
+            76.5,
+            -549.69
+          ],
+          [
+            73.81,
+            -550.64
+          ],
+          [
+            69.54,
+            -550.2
+          ],
+          [
+            69.28,
+            -552.49
+          ],
+          [
+            69.49,
+            -555.28
+          ]
+        ],
+        "towerHeight": 60.0,
+        "heightSource": "measured",
+        "baseElevation": 1.8
+      },
+      {
+        "id": "wf_06_waibaidu_bridge",
+        "nameCn": "外白渡桥",
+        "nameEn": "Waibaidu Bridge",
+        "refFolder": "references/02_waterfront_promenade/06_外白渡桥_Waibaidu_Bridge",
+        "osm": {
+          "type": "way",
+          "id": 1318370642
+        },
+        "center": [
+          -23.61,
+          -666.68
+        ],
+        "footprint": [
+          [
+            -22.45,
+            -716.29
+          ],
+          [
+            1.64,
+            -708.2
+          ],
+          [
+            -26.09,
+            -615.57
+          ],
+          [
+            -48.23,
+            -624.77
+          ]
+        ],
+        "trussCenterline": [
+          [
+            -17.31,
+            -720.92
+          ],
+          [
+            -10.75,
+            -718.98
+          ],
+          [
+            -2.82,
+            -716.65
+          ],
+          [
+            -0.25,
+            -715.89
+          ],
+          [
+            -31.38,
+            -611.17
+          ],
+          [
+            -48.45,
+            -616.2
+          ],
+          [
+            -17.31,
+            -720.92
+          ]
+        ],
+        "spanLength": 104.8,
+        "bridgeWidth": 18.3,
+        "trussMaxHeight": 12.5,
+        "heightSource": "measured",
+        "baseElevation": 1.2
+      }
+    ]
+  },
+  "roadsAndWater": {
+    "zhongshanEast1stRoad": [
+      {
+        "osmWayId": 40301368,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            137.4,
+            448.84
+          ],
+          [
+            126.4,
+            426.08
+          ],
+          [
+            113.17,
+            395.84
+          ],
+          [
+            102.27,
+            369.42
+          ],
+          [
+            91.64,
+            346.78
+          ],
+          [
+            81.58,
+            327.78
+          ],
+          [
+            74.7,
+            315.39
+          ],
+          [
+            69.97,
+            307.09
+          ],
+          [
+            65.55,
+            299.99
+          ],
+          [
+            55.4,
+            282.44
+          ],
+          [
+            38.23,
+            253.2
+          ],
+          [
+            17.89,
+            216.61
+          ],
+          [
+            10.03,
+            198.54
+          ],
+          [
+            5.05,
+            185.71
+          ],
+          [
+            0.92,
+            171.39
+          ],
+          [
+            -3.76,
+            147.85
+          ],
+          [
+            -7.71,
+            121.37
+          ],
+          [
+            -10.43,
+            95.81
+          ],
+          [
+            -15.1,
+            50.98
+          ],
+          [
+            -16.09,
+            41.11
+          ],
+          [
+            -17.25,
+            29.73
+          ],
+          [
+            -19.07,
+            11.28
+          ],
+          [
+            -26.36,
+            -50.74
+          ],
+          [
+            -27.77,
+            -64.04
+          ],
+          [
+            -28.93,
+            -76.46
+          ],
+          [
+            -36.03,
+            -131.44
+          ],
+          [
+            -38.4,
+            -157.77
+          ],
+          [
+            -39.09,
+            -179.48
+          ],
+          [
+            -38.4,
+            -196.62
+          ],
+          [
+            -37.52,
+            -210.18
+          ],
+          [
+            -36.16,
+            -223.81
+          ],
+          [
+            -30.17,
+            -259.53
+          ],
+          [
+            -26.42,
+            -279.86
+          ]
+        ]
+      },
+      {
+        "osmWayId": 177925123,
+        "name": "中山东二路",
+        "lanes": "3",
+        "points": [
+          [
+            466.18,
+            812.42
+          ],
+          [
+            446.83,
+            791.76
+          ],
+          [
+            417.46,
+            759.33
+          ],
+          [
+            367.78,
+            703.91
+          ],
+          [
+            358.37,
+            693.69
+          ],
+          [
+            349.13,
+            683.15
+          ],
+          [
+            269.33,
+            590.67
+          ],
+          [
+            257.3,
+            577.12
+          ]
+        ]
+      },
+      {
+        "osmWayId": 448931481,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -46.91,
+            -178.92
+          ],
+          [
+            -46.05,
+            -157.11
+          ],
+          [
+            -43.67,
+            -130.57
+          ],
+          [
+            -41.17,
+            -109.79
+          ],
+          [
+            -36.83,
+            -75.02
+          ],
+          [
+            -35.67,
+            -62.62
+          ]
+        ]
+      },
+      {
+        "osmWayId": 448931482,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -23.57,
+            41.68
+          ],
+          [
+            -23.16,
+            46.73
+          ],
+          [
+            -22.13,
+            56.9
+          ],
+          [
+            -16.58,
+            108.05
+          ],
+          [
+            -11.16,
+            148.96
+          ],
+          [
+            -5.95,
+            172.8
+          ],
+          [
+            -1.88,
+            187.92
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1201643770,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -1.88,
+            187.92
+          ],
+          [
+            5.95,
+            209.04
+          ],
+          [
+            12.35,
+            222.34
+          ],
+          [
+            29.31,
+            254.61
+          ],
+          [
+            62.29,
+            311.49
+          ],
+          [
+            67.2,
+            319.49
+          ],
+          [
+            74.07,
+            331.93
+          ],
+          [
+            83.64,
+            349.73
+          ],
+          [
+            91.04,
+            364.91
+          ],
+          [
+            99.01,
+            382.88
+          ],
+          [
+            107.09,
+            402.89
+          ],
+          [
+            118.48,
+            429.02
+          ],
+          [
+            121.92,
+            437.1
+          ],
+          [
+            128.18,
+            452.51
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1255099061,
+        "name": "中山东二路",
+        "lanes": "3",
+        "points": [
+          [
+            257.3,
+            577.12
+          ],
+          [
+            241.36,
+            561.64
+          ],
+          [
+            194.9,
+            517.58
+          ],
+          [
+            168.66,
+            490.22
+          ],
+          [
+            162.26,
+            483.16
+          ],
+          [
+            146.1,
+            465.56
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1298040469,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -35.67,
+            -62.62
+          ],
+          [
+            -34.24,
+            -49.27
+          ],
+          [
+            -29.53,
+            -10.22
+          ],
+          [
+            -24.63,
+            30.73
+          ],
+          [
+            -23.57,
+            41.68
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1298335699,
+        "name": "中山东二路",
+        "lanes": "3",
+        "points": [
+          [
+            136.9,
+            470.45
+          ],
+          [
+            152.85,
+            491.35
+          ],
+          [
+            176.79,
+            518.35
+          ],
+          [
+            228.12,
+            572.76
+          ],
+          [
+            242.33,
+            589.1
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1323097582,
+        "name": "中山东二路",
+        "lanes": "3",
+        "points": [
+          [
+            242.33,
+            589.1
+          ],
+          [
+            254.21,
+            602.02
+          ],
+          [
+            290.75,
+            642.43
+          ],
+          [
+            307.87,
+            662.55
+          ]
+        ]
+      },
+      {
+        "osmWayId": 11620131,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -47.63,
+            -529.9
+          ],
+          [
+            -39.48,
+            -513.98
+          ],
+          [
+            -32.42,
+            -497.45
+          ],
+          [
+            -28.25,
+            -485.89
+          ],
+          [
+            -24.06,
+            -469.57
+          ],
+          [
+            -21.66,
+            -457.95
+          ],
+          [
+            -18.89,
+            -441.16
+          ],
+          [
+            -17.39,
+            -422.72
+          ],
+          [
+            -17.07,
+            -404.79
+          ],
+          [
+            -17.71,
+            -384.89
+          ],
+          [
+            -18.49,
+            -372.57
+          ]
+        ]
+      },
+      {
+        "osmWayId": 144960887,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -44.94,
+            -586.21
+          ],
+          [
+            -39.45,
+            -614.52
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1068447135,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -43.68,
+            -224.07
+          ],
+          [
+            -45.22,
+            -209.71
+          ],
+          [
+            -46.3,
+            -197.02
+          ],
+          [
+            -46.91,
+            -178.92
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1091862741,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -44.94,
+            -586.21
+          ],
+          [
+            -50.13,
+            -572.87
+          ],
+          [
+            -52.09,
+            -562.59
+          ],
+          [
+            -53.06,
+            -552.23
+          ],
+          [
+            -52.51,
+            -541.59
+          ],
+          [
+            -47.63,
+            -529.9
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1298040464,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -18.49,
+            -372.57
+          ],
+          [
+            -21.93,
+            -348.93
+          ],
+          [
+            -27.01,
+            -318.74
+          ],
+          [
+            -31.36,
+            -293.62
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1298040465,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -26.42,
+            -279.86
+          ],
+          [
+            -23.92,
+            -292.78
+          ],
+          [
+            -20.6,
+            -311.28
+          ],
+          [
+            -14.61,
+            -347.67
+          ],
+          [
+            -10.82,
+            -371.87
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1298040466,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -10.82,
+            -371.87
+          ],
+          [
+            -10.0,
+            -384.82
+          ],
+          [
+            -9.33,
+            -396.29
+          ],
+          [
+            -9.22,
+            -408.04
+          ],
+          [
+            -9.93,
+            -422.39
+          ],
+          [
+            -11.57,
+            -442.28
+          ],
+          [
+            -14.08,
+            -457.64
+          ],
+          [
+            -15.65,
+            -465.88
+          ],
+          [
+            -20.09,
+            -486.14
+          ],
+          [
+            -27.65,
+            -511.91
+          ],
+          [
+            -34.3,
+            -533.7
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1298040472,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -34.3,
+            -533.7
+          ],
+          [
+            -37.96,
+            -547.31
+          ],
+          [
+            -42.9,
+            -568.48
+          ],
+          [
+            -44.94,
+            -586.21
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1298040482,
+        "name": "中山东一路",
+        "lanes": "3",
+        "points": [
+          [
+            -31.36,
+            -293.62
+          ],
+          [
+            -37.05,
+            -265.1
+          ],
+          [
+            -43.68,
+            -224.07
+          ]
+        ]
+      }
+    ],
+    "nearbyStreets": [
+      {
+        "osmWayId": 10739790,
+        "name": "金陵东路",
+        "highway": "tertiary",
+        "points": [
+          [
+            242.33,
+            589.1
+          ],
+          [
+            227.79,
+            597.61
+          ],
+          [
+            210.38,
+            606.35
+          ],
+          [
+            156.85,
+            623.26
+          ],
+          [
+            97.05,
+            642.13
+          ]
+        ]
+      },
+      {
+        "osmWayId": 11632317,
+        "name": "",
+        "highway": "tertiary",
+        "points": [
+          [
+            -191.16,
+            646.52
+          ],
+          [
+            -196.54,
+            631.19
+          ],
+          [
+            -202.39,
+            618.73
+          ],
+          [
+            -207.81,
+            605.64
+          ]
+        ]
+      },
+      {
+        "osmWayId": 24576919,
+        "name": "九江路",
+        "highway": "tertiary",
+        "points": [
+          [
+            -213.8,
+            -10.48
+          ],
+          [
+            -279.44,
+            8.85
+          ],
+          [
+            -341.87,
+            28.57
+          ]
+        ]
+      },
+      {
+        "osmWayId": 53672070,
+        "name": "外滩隧道",
+        "highway": "primary",
+        "points": [
+          [
+            -229.94,
+            659.69
+          ],
+          [
+            -219.64,
+            648.29
+          ],
+          [
+            -213.66,
+            642.85
+          ],
+          [
+            -204.72,
+            636.41
+          ],
+          [
+            -196.54,
+            631.19
+          ],
+          [
+            -186.53,
+            626.87
+          ],
+          [
+            -175.5,
+            623.58
+          ],
+          [
+            -159.77,
+            618.65
+          ],
+          [
+            -145.39,
+            614.29
+          ],
+          [
+            -132.87,
+            610.17
+          ],
+          [
+            -120.34,
+            605.89
+          ],
+          [
+            -112.06,
+            602.49
+          ],
+          [
+            -102.57,
+            598.39
+          ],
+          [
+            -93.96,
+            593.64
+          ],
+          [
+            -78.32,
+            583.18
+          ],
+          [
+            -65.06,
+            574.54
+          ],
+          [
+            -51.69,
+            565.95
+          ],
+          [
+            -47.75,
+            562.96
+          ]
+        ]
+      },
+      {
+        "osmWayId": 53672092,
+        "name": "外滩隧道",
+        "highway": "primary",
+        "points": [
+          [
+            -47.75,
+            562.96
+          ],
+          [
+            -10.59,
+            536.23
+          ],
+          [
+            8.38,
+            524.54
+          ],
+          [
+            32.56,
+            510.26
+          ],
+          [
+            49.47,
+            500.19
+          ],
+          [
+            60.79,
+            494.72
+          ],
+          [
+            72.72,
+            488.51
+          ],
+          [
+            83.66,
+            483.12
+          ],
+          [
+            95.88,
+            477.84
+          ],
+          [
+            103.43,
+            473.84
+          ],
+          [
+            110.25,
+            469.76
+          ],
+          [
+            114.87,
+            465.73
+          ],
+          [
+            117.44,
+            461.86
+          ],
+          [
+            119.74,
+            457.04
+          ],
+          [
+            121.54,
+            451.73
+          ],
+          [
+            122.96,
+            446.61
+          ],
+          [
+            124.14,
+            439.16
+          ],
+          [
+            124.31,
+            429.45
+          ],
+          [
+            124.01,
+            415.49
+          ],
+          [
+            123.01,
+            405.63
+          ],
+          [
+            119.93,
+            390.17
+          ],
+          [
+            108.78,
+            350.62
+          ],
+          [
+            98.82,
+            318.76
+          ],
+          [
+            89.99,
+            294.44
+          ]
+        ]
+      },
+      {
+        "osmWayId": 53672110,
+        "name": "外滩隧道",
+        "highway": "primary",
+        "points": [
+          [
+            78.6,
+            309.21
+          ],
+          [
+            103.51,
+            375.52
+          ],
+          [
+            106.81,
+            387.54
+          ],
+          [
+            111.39,
+            404.55
+          ],
+          [
+            112.77,
+            422.04
+          ],
+          [
+            112.49,
+            429.78
+          ],
+          [
+            112.34,
+            436.87
+          ],
+          [
+            110.68,
+            445.94
+          ],
+          [
+            108.48,
+            452.86
+          ],
+          [
+            105.77,
+            457.69
+          ],
+          [
+            100.55,
+            463.21
+          ],
+          [
+            91.01,
+            468.23
+          ],
+          [
+            57.49,
+            484.2
+          ],
+          [
+            29.71,
+            499.86
+          ],
+          [
+            2.23,
+            516.68
+          ],
+          [
+            -20.21,
+            531.05
+          ],
+          [
+            -52.69,
+            556.41
+          ]
+        ]
+      },
+      {
+        "osmWayId": 71462587,
+        "name": "外滩隧道",
+        "highway": "primary",
+        "points": [
+          [
+            180.37,
+            473.07
+          ],
+          [
+            157.14,
+            434.24
+          ],
+          [
+            146.09,
+            414.06
+          ],
+          [
+            123.11,
+            366.29
+          ],
+          [
+            89.99,
+            294.44
+          ],
+          [
+            67.91,
+            246.3
+          ],
+          [
+            57.52,
+            223.41
+          ],
+          [
+            49.24,
+            203.5
+          ],
+          [
+            40.7,
+            181.36
+          ],
+          [
+            32.46,
+            156.89
+          ],
+          [
+            26.74,
+            136.83
+          ],
+          [
+            21.17,
+            115.86
+          ],
+          [
+            16.23,
+            94.03
+          ],
+          [
+            12.53,
+            73.83
+          ],
+          [
+            4.36,
+            17.31
+          ],
+          [
+            -0.44,
+            -20.86
+          ],
+          [
+            -8.95,
+            -84.24
+          ],
+          [
+            -11.63,
+            -110.23
+          ],
+          [
+            -13.52,
+            -133.81
+          ],
+          [
+            -14.78,
+            -159.07
+          ],
+          [
+            -15.45,
+            -193.06
+          ],
+          [
+            -14.56,
+            -213.52
+          ],
+          [
+            -13.82,
+            -231.76
+          ],
+          [
+            -9.73,
+            -261.08
+          ],
+          [
+            -0.88,
+            -311.79
+          ],
+          [
+            5.35,
+            -347.24
+          ],
+          [
+            9.63,
+            -369.76
+          ],
+          [
+            12.45,
+            -395.24
+          ],
+          [
+            13.23,
+            -409.61
+          ],
+          [
+            12.83,
+            -438.35
+          ],
+          [
+            12.49,
+            -444.79
+          ],
+          [
+            11.75,
+            -451.17
+          ],
+          [
+            8.9,
+            -467.95
+          ],
+          [
+            5.68,
+            -486.18
+          ],
+          [
+            -2.09,
+            -521.23
+          ],
+          [
+            -6.21,
+            -535.89
+          ],
+          [
+            -10.82,
+            -550.17
+          ],
+          [
+            -23.0,
+            -584.96
+          ],
+          [
+            -24.54,
+            -591.59
+          ],
+          [
+            -25.53,
+            -598.22
+          ],
+          [
+            -26.04,
+            -603.66
+          ],
+          [
+            -26.09,
+            -608.65
+          ],
+          [
+            -25.92,
+            -612.61
+          ],
+          [
+            -25.29,
+            -616.97
+          ],
+          [
+            3.39,
+            -712.54
+          ],
+          [
+            4.17,
+            -717.06
+          ],
+          [
+            4.05,
+            -720.97
+          ],
+          [
+            3.44,
+            -725.32
+          ],
+          [
+            1.7,
+            -737.16
+          ],
+          [
+            1.09,
+            -741.99
+          ],
+          [
+            1.15,
+            -747.28
+          ],
+          [
+            2.27,
+            -762.67
+          ],
+          [
+            5.21,
+            -778.2
+          ],
+          [
+            16.68,
+            -826.32
+          ],
+          [
+            23.69,
+            -858.61
+          ],
+          [
+            28.57,
+            -875.98
+          ]
+        ]
+      },
+      {
+        "osmWayId": 160151207,
+        "name": "延安东路",
+        "highway": "primary",
+        "points": [
+          [
+            128.18,
+            452.51
+          ],
+          [
+            120.19,
+            455.37
+          ],
+          [
+            117.54,
+            456.32
+          ],
+          [
+            105.83,
+            460.54
+          ],
+          [
+            96.61,
+            463.85
+          ],
+          [
+            91.75,
+            465.77
+          ]
+        ]
+      },
+      {
+        "osmWayId": 177575808,
+        "name": "外滩隧道",
+        "highway": "primary",
+        "points": [
+          [
+            17.89,
+            -876.86
+          ],
+          [
+            9.45,
+            -842.54
+          ],
+          [
+            -7.46,
+            -776.89
+          ],
+          [
+            -14.97,
+            -749.57
+          ],
+          [
+            -28.41,
+            -716.38
+          ],
+          [
+            -52.44,
+            -632.31
+          ],
+          [
+            -54.17,
+            -613.78
+          ],
+          [
+            -53.24,
+            -603.19
+          ],
+          [
+            -49.21,
+            -588.62
+          ],
+          [
+            -39.19,
+            -566.39
+          ],
+          [
+            -35.31,
+            -556.63
+          ],
+          [
+            -32.28,
+            -548.75
+          ],
+          [
+            -26.69,
+            -532.28
+          ],
+          [
+            -16.46,
+            -493.01
+          ],
+          [
+            -11.73,
+            -474.84
+          ],
+          [
+            -7.58,
+            -453.46
+          ],
+          [
+            -6.97,
+            -448.6
+          ],
+          [
+            -6.68,
+            -443.15
+          ],
+          [
+            -6.06,
+            -415.68
+          ],
+          [
+            -7.3,
+            -374.72
+          ],
+          [
+            -10.56,
+            -349.21
+          ],
+          [
+            -14.07,
+            -326.7
+          ],
+          [
+            -21.11,
+            -281.91
+          ],
+          [
+            -27.79,
+            -237.05
+          ],
+          [
+            -29.47,
+            -222.29
+          ],
+          [
+            -31.12,
+            -198.73
+          ],
+          [
+            -31.59,
+            -182.89
+          ],
+          [
+            -30.66,
+            -157.85
+          ],
+          [
+            -26.33,
+            -110.5
+          ],
+          [
+            -22.42,
+            -77.12
+          ],
+          [
+            -18.66,
+            -42.04
+          ],
+          [
+            -15.41,
+            -19.79
+          ],
+          [
+            -8.29,
+            40.87
+          ],
+          [
+            -0.83,
+            91.57
+          ],
+          [
+            2.47,
+            112.71
+          ],
+          [
+            6.84,
+            134.55
+          ],
+          [
+            10.69,
+            154.75
+          ],
+          [
+            16.45,
+            177.46
+          ],
+          [
+            23.31,
+            197.81
+          ],
+          [
+            34.25,
+            222.24
+          ],
+          [
+            43.2,
+            240.96
+          ],
+          [
+            55.97,
+            268.43
+          ],
+          [
+            78.6,
+            309.21
+          ]
+        ]
+      },
+      {
+        "osmWayId": 178441747,
+        "name": "广东路",
+        "highway": "tertiary",
+        "points": [
+          [
+            -763.27,
+            552.9
+          ],
+          [
+            -750.2,
+            554.79
+          ],
+          [
+            -738.17,
+            554.82
+          ],
+          [
+            -668.01,
+            541.05
+          ],
+          [
+            -660.92,
+            539.96
+          ],
+          [
+            -536.19,
+            519.05
+          ],
+          [
+            -459.15,
+            507.97
+          ],
+          [
+            -436.51,
+            504.99
+          ],
+          [
+            -412.19,
+            501.75
+          ],
+          [
+            -398.91,
+            499.01
+          ],
+          [
+            -330.46,
+            474.53
+          ],
+          [
+            -314.57,
+            468.64
+          ],
+          [
+            -251.63,
+            444.04
+          ],
+          [
+            -201.78,
+            418.12
+          ],
+          [
+            -186.1,
+            410.54
+          ],
+          [
+            -172.49,
+            405.21
+          ],
+          [
+            -103.65,
+            383.52
+          ],
+          [
+            56.25,
+            323.98
+          ],
+          [
+            67.2,
+            319.49
+          ],
+          [
+            74.7,
+            315.39
+          ]
+        ]
+      },
+      {
+        "osmWayId": 178489252,
+        "name": "外滩隧道",
+        "highway": "primary",
+        "points": [
+          [
+            -52.69,
+            556.41
+          ],
+          [
+            -57.6,
+            560.5
+          ],
+          [
+            -65.37,
+            567.04
+          ],
+          [
+            -72.56,
+            572.92
+          ],
+          [
+            -80.06,
+            578.61
+          ],
+          [
+            -89.05,
+            584.38
+          ],
+          [
+            -97.23,
+            589.54
+          ],
+          [
+            -105.76,
+            593.83
+          ],
+          [
+            -115.66,
+            598.11
+          ],
+          [
+            -129.83,
+            602.86
+          ],
+          [
+            -152.86,
+            610.35
+          ],
+          [
+            -183.53,
+            618.54
+          ],
+          [
+            -190.48,
+            619.52
+          ],
+          [
+            -197.35,
+            619.14
+          ],
+          [
+            -202.39,
+            618.73
+          ],
+          [
+            -208.27,
+            618.95
+          ],
+          [
+            -214.71,
+            619.73
+          ],
+          [
+            -224.31,
+            621.89
+          ],
+          [
+            -232.77,
+            625.36
+          ]
+        ]
+      },
+      {
+        "osmWayId": 238346293,
+        "name": "四川中路",
+        "highway": "tertiary",
+        "points": [
+          [
+            -213.8,
+            -10.48
+          ],
+          [
+            -218.88,
+            -26.88
+          ],
+          [
+            -222.51,
+            -35.8
+          ],
+          [
+            -229.79,
+            -50.89
+          ],
+          [
+            -239.68,
+            -70.06
+          ],
+          [
+            -243.53,
+            -78.04
+          ],
+          [
+            -256.8,
+            -109.62
+          ],
+          [
+            -264.02,
+            -127.37
+          ]
+        ]
+      },
+      {
+        "osmWayId": 478271873,
+        "name": "延安东路",
+        "highway": "primary",
+        "points": [
+          [
+            -15.06,
+            515.48
+          ],
+          [
+            -26.8,
+            521.76
+          ],
+          [
+            -48.04,
+            535.03
+          ],
+          [
+            -51.04,
+            537.05
+          ],
+          [
+            -68.64,
+            550.62
+          ],
+          [
+            -83.65,
+            560.78
+          ],
+          [
+            -96.05,
+            567.63
+          ],
+          [
+            -108.46,
+            573.51
+          ],
+          [
+            -135.0,
+            582.47
+          ],
+          [
+            -156.13,
+            589.28
+          ],
+          [
+            -178.15,
+            596.17
+          ],
+          [
+            -194.33,
+            600.95
+          ],
+          [
+            -207.81,
+            605.64
+          ],
+          [
+            -221.58,
+            614.96
+          ],
+          [
+            -232.77,
+            625.36
+          ],
+          [
+            -243.69,
+            634.53
+          ],
+          [
+            -266.07,
+            658.11
+          ]
+        ]
+      },
+      {
+        "osmWayId": 478271874,
+        "name": "延安东路",
+        "highway": "primary",
+        "points": [
+          [
+            100.39,
+            485.33
+          ],
+          [
+            124.88,
+            476.03
+          ],
+          [
+            136.9,
+            470.45
+          ]
+        ]
+      },
+      {
+        "osmWayId": 478271879,
+        "name": "延安东路",
+        "highway": "primary",
+        "points": [
+          [
+            -101.48,
+            617.6
+          ],
+          [
+            -80.16,
+            604.76
+          ],
+          [
+            -66.94,
+            594.14
+          ],
+          [
+            -48.11,
+            579.17
+          ],
+          [
+            -32.72,
+            565.79
+          ],
+          [
+            -28.37,
+            562.49
+          ],
+          [
+            -18.27,
+            553.75
+          ],
+          [
+            14.3,
+            531.59
+          ],
+          [
+            33.75,
+            517.63
+          ]
+        ]
+      },
+      {
+        "osmWayId": 900279890,
+        "name": "福州路",
+        "highway": "tertiary",
+        "points": [
+          [
+            -1.88,
+            187.92
+          ],
+          [
+            -14.04,
+            190.89
+          ],
+          [
+            -26.36,
+            193.92
+          ],
+          [
+            -48.38,
+            198.85
+          ],
+          [
+            -99.57,
+            210.95
+          ],
+          [
+            -151.23,
+            222.05
+          ],
+          [
+            -221.65,
+            236.86
+          ],
+          [
+            -246.49,
+            241.98
+          ],
+          [
+            -300.16,
+            253.99
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1201643769,
+        "name": "福州路",
+        "highway": "tertiary",
+        "points": [
+          [
+            5.05,
+            185.71
+          ],
+          [
+            -1.88,
+            187.92
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1255099062,
+        "name": "金陵东路",
+        "highway": "tertiary",
+        "points": [
+          [
+            97.05,
+            642.13
+          ],
+          [
+            15.23,
+            667.42
+          ],
+          [
+            -68.51,
+            697.0
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1255099063,
+        "name": "延安东路",
+        "highway": "primary",
+        "points": [
+          [
+            -205.67,
+            650.73
+          ],
+          [
+            -200.71,
+            649.23
+          ],
+          [
+            -191.16,
+            646.52
+          ],
+          [
+            -169.06,
+            641.1
+          ],
+          [
+            -148.82,
+            636.04
+          ],
+          [
+            -127.88,
+            628.74
+          ],
+          [
+            -109.53,
+            621.66
+          ],
+          [
+            -101.48,
+            617.6
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1327579127,
+        "name": "延安东路",
+        "highway": "primary",
+        "points": [
+          [
+            91.75,
+            465.77
+          ],
+          [
+            80.2,
+            469.98
+          ],
+          [
+            66.15,
+            475.22
+          ],
+          [
+            40.34,
+            486.69
+          ],
+          [
+            9.68,
+            502.26
+          ],
+          [
+            -15.06,
+            515.48
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1327579144,
+        "name": "延安东路",
+        "highway": "primary",
+        "points": [
+          [
+            33.75,
+            517.63
+          ],
+          [
+            55.89,
+            505.62
+          ],
+          [
+            71.15,
+            497.87
+          ],
+          [
+            85.35,
+            491.42
+          ],
+          [
+            100.39,
+            485.33
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1409120612,
+        "name": "外滩隧道",
+        "highway": "primary",
+        "points": [
+          [
+            78.6,
+            309.21
+          ],
+          [
+            113.28,
+            369.78
+          ],
+          [
+            132.18,
+            412.03
+          ],
+          [
+            147.71,
+            443.48
+          ],
+          [
+            165.42,
+            475.63
+          ],
+          [
+            199.15,
+            531.45
+          ]
+        ]
+      },
+      {
+        "osmWayId": 27498117,
+        "name": "外白渡桥",
+        "highway": "tertiary",
+        "points": [
+          [
+            -39.45,
+            -614.52
+          ],
+          [
+            -10.75,
+            -718.98
+          ]
+        ]
+      },
+      {
+        "osmWayId": 47270544,
+        "name": "南苏州路",
+        "highway": "tertiary",
+        "points": [
+          [
+            -440.98,
+            -668.81
+          ],
+          [
+            -382.6,
+            -679.88
+          ],
+          [
+            -329.69,
+            -687.91
+          ],
+          [
+            -306.45,
+            -692.1
+          ],
+          [
+            -292.97,
+            -693.59
+          ],
+          [
+            -284.48,
+            -694.68
+          ]
+        ]
+      },
+      {
+        "osmWayId": 144968539,
+        "name": "大名路",
+        "highway": "tertiary",
+        "points": [
+          [
+            -10.75,
+            -718.98
+          ],
+          [
+            -7.25,
+            -741.89
+          ]
+        ]
+      },
+      {
+        "osmWayId": 177594555,
+        "name": "南苏州路",
+        "highway": "tertiary",
+        "points": [
+          [
+            -90.24,
+            -585.46
+          ],
+          [
+            -85.49,
+            -578.87
+          ],
+          [
+            -68.67,
+            -555.57
+          ],
+          [
+            -56.1,
+            -538.24
+          ],
+          [
+            -47.63,
+            -529.9
+          ]
+        ]
+      },
+      {
+        "osmWayId": 177594557,
+        "name": "南苏州路",
+        "highway": "tertiary",
+        "points": [
+          [
+            -44.94,
+            -586.21
+          ],
+          [
+            -52.24,
+            -579.7
+          ],
+          [
+            -56.73,
+            -577.0
+          ],
+          [
+            -62.71,
+            -575.13
+          ],
+          [
+            -67.96,
+            -574.46
+          ],
+          [
+            -72.04,
+            -574.72
+          ],
+          [
+            -77.15,
+            -576.23
+          ],
+          [
+            -81.61,
+            -578.68
+          ],
+          [
+            -83.23,
+            -579.96
+          ],
+          [
+            -90.24,
+            -585.46
+          ]
+        ]
+      },
+      {
+        "osmWayId": 226657313,
+        "name": "北京东路",
+        "highway": "secondary",
+        "points": [
+          [
+            -355.07,
+            -373.51
+          ],
+          [
+            -347.33,
+            -376.28
+          ],
+          [
+            -297.39,
+            -376.89
+          ],
+          [
+            -287.66,
+            -376.81
+          ],
+          [
+            -208.2,
+            -376.02
+          ],
+          [
+            -133.41,
+            -375.38
+          ],
+          [
+            -34.21,
+            -373.17
+          ],
+          [
+            -18.49,
+            -372.57
+          ]
+        ]
+      },
+      {
+        "osmWayId": 469632300,
+        "name": "南苏州路",
+        "highway": "tertiary",
+        "points": [
+          [
+            -284.48,
+            -694.68
+          ],
+          [
+            -276.29,
+            -695.25
+          ],
+          [
+            -267.41,
+            -694.91
+          ],
+          [
+            -257.88,
+            -692.11
+          ],
+          [
+            -247.21,
+            -688.15
+          ],
+          [
+            -218.48,
+            -677.42
+          ],
+          [
+            -206.6,
+            -672.4
+          ],
+          [
+            -174.82,
+            -658.97
+          ],
+          [
+            -146.84,
+            -645.26
+          ],
+          [
+            -133.99,
+            -637.2
+          ],
+          [
+            -121.79,
+            -626.36
+          ],
+          [
+            -111.27,
+            -613.29
+          ],
+          [
+            -90.24,
+            -585.46
+          ]
+        ]
+      },
+      {
+        "osmWayId": 469632301,
+        "name": "大名路",
+        "highway": "tertiary",
+        "points": [
+          [
+            -7.25,
+            -741.89
+          ],
+          [
+            -0.86,
+            -778.6
+          ],
+          [
+            16.14,
+            -858.21
+          ]
+        ]
+      },
+      {
+        "osmWayId": 1298040463,
+        "name": "北京东路",
+        "highway": "secondary",
+        "points": [
+          [
+            -18.49,
+            -372.57
+          ],
+          [
+            -10.82,
+            -371.87
+          ]
+        ]
+      }
+    ],
+    "huangpuRiver": {
+      "puxiShoreline": [
+        [
+          [
+            258.44,
+            567.38
+          ],
+          [
+            248.07,
+            556.01
+          ],
+          [
+            235.88,
+            542.83
+          ],
+          [
+            259.25,
+            527.11
+          ],
+          [
+            254.49,
+            521.84
+          ],
+          [
+            242.59,
+            502.14
+          ],
+          [
+            239.18,
+            497.71
+          ],
+          [
+            229.38,
+            484.36
+          ],
+          [
+            220.4,
+            470.94
+          ],
+          [
+            214.42,
+            461.99
+          ],
+          [
+            205.44,
+            448.56
+          ],
+          [
+            196.47,
+            435.14
+          ],
+          [
+            188.84,
+            421.54
+          ],
+          [
+            183.75,
+            412.47
+          ],
+          [
+            176.12,
+            398.87
+          ],
+          [
+            171.03,
+            389.8
+          ],
+          [
+            163.39,
+            376.19
+          ],
+          [
+            155.76,
+            362.59
+          ],
+          [
+            150.67,
+            353.52
+          ],
+          [
+            143.04,
+            339.92
+          ],
+          [
+            136.6,
+            326.33
+          ],
+          [
+            132.31,
+            317.27
+          ],
+          [
+            125.87,
+            303.68
+          ],
+          [
+            119.43,
+            290.09
+          ],
+          [
+            115.14,
+            281.03
+          ],
+          [
+            108.95,
+            266.57
+          ],
+          [
+            104.82,
+            256.93
+          ],
+          [
+            98.63,
+            242.47
+          ],
+          [
+            94.5,
+            232.83
+          ],
+          [
+            88.31,
+            218.37
+          ],
+          [
+            84.18,
+            208.73
+          ],
+          [
+            78.63,
+            194.09
+          ],
+          [
+            75.14,
+            184.26
+          ],
+          [
+            69.91,
+            169.52
+          ],
+          [
+            66.42,
+            159.7
+          ],
+          [
+            62.93,
+            149.88
+          ],
+          [
+            57.7,
+            135.14
+          ],
+          [
+            55.2,
+            124.75
+          ],
+          [
+            51.45,
+            109.17
+          ],
+          [
+            48.95,
+            98.78
+          ],
+          [
+            46.46,
+            88.4
+          ],
+          [
+            42.71,
+            72.82
+          ],
+          [
+            40.21,
+            62.43
+          ],
+          [
+            38.95,
+            51.89
+          ],
+          [
+            37.69,
+            41.36
+          ],
+          [
+            35.8,
+            25.55
+          ],
+          [
+            34.54,
+            15.01
+          ],
+          [
+            33.28,
+            4.47
+          ],
+          [
+            32.02,
+            -6.06
+          ],
+          [
+            30.47,
+            -21.74
+          ],
+          [
+            29.89,
+            -32.03
+          ],
+          [
+            29.3,
+            -42.32
+          ],
+          [
+            28.43,
+            -57.76
+          ],
+          [
+            27.85,
+            -68.04
+          ],
+          [
+            27.27,
+            -78.33
+          ],
+          [
+            26.4,
+            -93.77
+          ],
+          [
+            25.82,
+            -104.06
+          ],
+          [
+            25.99,
+            -124.55
+          ],
+          [
+            26.3,
+            -134.79
+          ],
+          [
+            26.61,
+            -145.03
+          ],
+          [
+            27.07,
+            -160.38
+          ],
+          [
+            27.63,
+            -171.15
+          ],
+          [
+            28.2,
+            -181.92
+          ],
+          [
+            28.76,
+            -192.7
+          ],
+          [
+            29.61,
+            -208.85
+          ],
+          [
+            30.34,
+            -219.69
+          ],
+          [
+            31.24,
+            -230.59
+          ],
+          [
+            32.14,
+            -241.48
+          ],
+          [
+            33.04,
+            -252.38
+          ],
+          [
+            35.15,
+            -266.86
+          ],
+          [
+            36.67,
+            -277.27
+          ],
+          [
+            38.95,
+            -292.89
+          ],
+          [
+            40.47,
+            -303.3
+          ],
+          [
+            41.99,
+            -313.71
+          ],
+          [
+            45.82,
+            -329.34
+          ],
+          [
+            48.38,
+            -339.76
+          ],
+          [
+            50.93,
+            -350.19
+          ],
+          [
+            54.77,
+            -365.82
+          ],
+          [
+            57.32,
+            -376.24
+          ],
+          [
+            59.51,
+            -386.75
+          ],
+          [
+            61.7,
+            -397.27
+          ],
+          [
+            66.48,
+            -413.96
+          ],
+          [
+            69.66,
+            -425.09
+          ],
+          [
+            72.72,
+            -434.75
+          ],
+          [
+            77.3,
+            -449.25
+          ],
+          [
+            80.35,
+            -458.91
+          ],
+          [
+            84.94,
+            -473.41
+          ],
+          [
+            87.99,
+            -483.08
+          ],
+          [
+            91.05,
+            -492.74
+          ],
+          [
+            92.96,
+            -508.57
+          ],
+          [
+            86.19,
+            -511.39
+          ],
+          [
+            109.98,
+            -532.01
+          ],
+          [
+            115.93,
+            -542.93
+          ],
+          [
+            117.32,
+            -550.92
+          ],
+          [
+            116.55,
+            -558.67
+          ],
+          [
+            108.47,
+            -572.17
+          ],
+          [
+            50.07,
+            -584.73
+          ],
+          [
+            24.58,
+            -595.58
+          ],
+          [
+            -3.97,
+            -607.9
+          ]
+        ]
+      ],
+      "pudongShoreline": [
+        [
+          [
+            881.1,
+            -543.98
+          ],
+          [
+            844.05,
+            -529.73
+          ],
+          [
+            799.2,
+            -508.12
+          ],
+          [
+            765.94,
+            -488.7
+          ],
+          [
+            756.6,
+            -483.34
+          ],
+          [
+            722.59,
+            -463.89
+          ],
+          [
+            721.15,
+            -466.37
+          ],
+          [
+            696.01,
+            -452.53
+          ],
+          [
+            668.01,
+            -433.91
+          ],
+          [
+            638.01,
+            -412.62
+          ],
+          [
+            605.42,
+            -385.48
+          ],
+          [
+            600.63,
+            -381.64
+          ],
+          [
+            598.71,
+            -380.11
+          ],
+          [
+            591.45,
+            -380.73
+          ],
+          [
+            575.8,
+            -365.85
+          ],
+          [
+            551.85,
+            -342.56
+          ],
+          [
+            534.05,
+            -325.39
+          ],
+          [
+            517.64,
+            -296.53
+          ],
+          [
+            485.78,
+            -224.84
+          ],
+          [
+            477.65,
+            -226.87
+          ],
+          [
+            460.46,
+            -181.21
+          ],
+          [
+            456.14,
+            -182.07
+          ],
+          [
+            451.04,
+            -161.98
+          ],
+          [
+            447.23,
+            -137.94
+          ],
+          [
+            451.64,
+            -136.79
+          ],
+          [
+            449.3,
+            -116.05
+          ],
+          [
+            447.75,
+            -79.37
+          ],
+          [
+            450.29,
+            -37.44
+          ],
+          [
+            459.88,
+            10.26
+          ],
+          [
+            457.71,
+            14.2
+          ],
+          [
+            462.64,
+            35.9
+          ],
+          [
+            475.51,
+            64.2
+          ],
+          [
+            498.01,
+            54.62
+          ],
+          [
+            509.65,
+            79.4
+          ],
+          [
+            478.81,
+            96.66
+          ],
+          [
+            483.86,
+            104.6
+          ],
+          [
+            510.28,
+            90.94
+          ],
+          [
+            515.08,
+            100.78
+          ],
+          [
+            507.41,
+            104.55
+          ],
+          [
+            530.43,
+            151.04
+          ],
+          [
+            534.88,
+            148.86
+          ],
+          [
+            542.94,
+            144.89
+          ],
+          [
+            556.68,
+            174.14
+          ],
+          [
+            548.32,
+            165.91
+          ],
+          [
+            535.63,
+            174.8
+          ],
+          [
+            528.64,
+            179.69
+          ],
+          [
+            628.78,
+            304.35
+          ],
+          [
+            651.52,
+            284.49
+          ],
+          [
+            693.64,
+            325.94
+          ],
+          [
+            699.37,
+            338.02
+          ],
+          [
+            711.34,
+            345.32
+          ],
+          [
+            746.62,
+            381.05
+          ],
+          [
+            793.05,
+            427.09
+          ],
+          [
+            798.22,
+            422.36
+          ],
+          [
+            804.12,
+            416.35
+          ],
+          [
+            817.7,
+            428.54
+          ],
+          [
+            824.19,
+            434.95
+          ],
+          [
+            816.58,
+            442.66
+          ],
+          [
+            811.87,
+            438.63
+          ],
+          [
+            803.78,
+            446.59
+          ],
+          [
+            811.1,
+            453.57
+          ],
+          [
+            831.46,
+            432.39
+          ],
+          [
+            847.91,
+            448.56
+          ]
+        ]
+      ],
+      "waterLevelY": -2.2
+    }
+  },
+  "pudongLujiazuiReserved": {
+    "note": "第二阶段陆家嘴天际线预留坐标基准，已与浦西共享同一米制原点，可直接渲染占位或替换为精细塔楼。",
+    "binjiangAvenue": [
+      {
+        "osmWayId": 165166862,
+        "name": "滨江大道",
+        "points": [
+          [
+            914.23,
+            -519.69
+          ],
+          [
+            906.83,
+            -518.35
+          ],
+          [
+            899.41,
+            -515.73
+          ],
+          [
+            857.19,
+            -492.11
+          ],
+          [
+            849.63,
+            -488.0
+          ],
+          [
+            839.67,
+            -482.59
+          ],
+          [
+            807.75,
+            -470.21
+          ],
+          [
+            763.26,
+            -441.59
+          ],
+          [
+            724.87,
+            -416.88
+          ],
+          [
+            686.78,
+            -387.7
+          ],
+          [
+            641.47,
+            -349.77
+          ],
+          [
+            633.54,
+            -343.17
+          ],
+          [
+            581.47,
+            -302.74
+          ],
+          [
+            544.69,
+            -269.66
+          ],
+          [
+            522.11,
+            -246.12
+          ],
+          [
+            515.4,
+            -238.15
+          ],
+          [
+            511.79,
+            -231.33
+          ],
+          [
+            508.24,
+            -218.26
+          ],
+          [
+            502.86,
+            -192.6
+          ],
+          [
+            500.0,
+            -178.82
+          ],
+          [
+            492.56,
+            -142.12
+          ],
+          [
+            489.21,
+            -123.74
+          ],
+          [
+            488.67,
+            -111.43
+          ],
+          [
+            489.29,
+            -102.02
+          ],
+          [
+            490.62,
+            -91.16
+          ],
+          [
+            492.3,
+            -80.29
+          ],
+          [
+            494.29,
+            -71.45
+          ],
+          [
+            496.96,
+            -62.26
+          ],
+          [
+            514.91,
+            -17.46
+          ],
+          [
+            522.01,
+            -0.73
+          ],
+          [
+            536.62,
+            36.44
+          ],
+          [
+            540.49,
+            48.75
+          ],
+          [
+            548.65,
+            74.67
+          ],
+          [
+            555.4,
+            84.15
+          ],
+          [
+            559.74,
+            90.24
+          ],
+          [
+            574.44,
+            104.62
+          ]
+        ]
+      },
+      {
+        "osmWayId": 40779542,
+        "name": "陆家嘴绿地",
+        "points": [
+          [
+            1325.53,
+            -74.84
+          ],
+          [
+            1335.29,
+            -114.41
+          ],
+          [
+            1349.0,
+            -144.29
+          ],
+          [
+            1374.3,
+            -175.51
+          ],
+          [
+            1407.33,
+            -205.96
+          ],
+          [
+            1499.59,
+            -283.68
+          ],
+          [
+            1511.44,
+            -292.73
+          ],
+          [
+            1517.64,
+            -293.65
+          ],
+          [
+            1523.17,
+            -291.22
+          ],
+          [
+            1528.92,
+            -285.42
+          ],
+          [
+            1587.11,
+            -199.56
+          ],
+          [
+            1601.58,
+            -178.81
+          ],
+          [
+            1613.05,
+            -160.33
+          ],
+          [
+            1657.57,
+            -75.17
+          ],
+          [
+            1699.22,
+            25.18
+          ],
+          [
+            1696.76,
+            40.49
+          ],
+          [
+            1682.39,
+            50.07
+          ],
+          [
+            1598.47,
+            66.41
+          ],
+          [
+            1593.44,
+            66.97
+          ],
+          [
+            1559.92,
+            73.11
+          ],
+          [
+            1543.01,
+            72.86
+          ],
+          [
+            1335.68,
+            -18.55
+          ],
+          [
+            1323.22,
+            -27.85
+          ],
+          [
+            1321.23,
+            -42.86
+          ],
+          [
+            1325.53,
+            -74.84
+          ]
+        ]
+      },
+      {
+        "osmWayId": 47280147,
+        "name": "柳园公园",
+        "points": [
+          [
+            1564.43,
+            147.14
+          ],
+          [
+            1494.55,
+            116.24
+          ],
+          [
+            1566.36,
+            115.31
+          ],
+          [
+            1586.01,
+            113.95
+          ],
+          [
+            1605.65,
+            112.0
+          ],
+          [
+            1625.63,
+            109.3
+          ],
+          [
+            1646.19,
+            105.43
+          ],
+          [
+            1712.9,
+            84.98
+          ],
+          [
+            1718.37,
+            86.25
+          ],
+          [
+            1726.59,
+            89.38
+          ],
+          [
+            1731.93,
+            96.73
+          ],
+          [
+            1737.02,
+            112.09
+          ],
+          [
+            1751.85,
+            186.24
+          ],
+          [
+            1751.36,
+            196.99
+          ],
+          [
+            1746.42,
+            204.09
+          ],
+          [
+            1736.43,
+            205.5
+          ],
+          [
+            1564.43,
+            147.14
+          ]
+        ]
+      },
+      {
+        "osmWayId": 165367182,
+        "name": "",
+        "points": [
+          [
+            1310.84,
+            262.95
+          ],
+          [
+            1297.78,
+            196.14
+          ],
+          [
+            1292.68,
+            164.03
+          ],
+          [
+            1291.15,
+            149.87
+          ],
+          [
+            1291.38,
+            134.97
+          ],
+          [
+            1292.6,
+            122.79
+          ],
+          [
+            1294.31,
+            110.61
+          ],
+          [
+            1295.54,
+            103.77
+          ],
+          [
+            1297.51,
+            97.67
+          ],
+          [
+            1301.66,
+            91.89
+          ],
+          [
+            1304.35,
+            89.74
+          ],
+          [
+            1308.05,
+            87.85
+          ],
+          [
+            1312.74,
+            87.39
+          ],
+          [
+            1317.93,
+            88.18
+          ],
+          [
+            1323.49,
+            89.83
+          ],
+          [
+            1328.56,
+            91.73
+          ],
+          [
+            1366.15,
+            108.08
+          ],
+          [
+            1367.28,
+            149.19
+          ],
+          [
+            1368.65,
+            197.31
+          ],
+          [
+            1371.26,
+            295.72
+          ],
+          [
+            1347.22,
+            293.16
+          ],
+          [
+            1338.49,
+            291.21
+          ],
+          [
+            1332.0,
+            288.27
+          ],
+          [
+            1324.73,
+            283.41
+          ],
+          [
+            1319.63,
+            278.3
+          ],
+          [
+            1315.53,
+            272.72
+          ],
+          [
+            1312.68,
+            268.2
+          ],
+          [
+            1310.84,
+            262.95
+          ]
+        ]
+      },
+      {
+        "osmWayId": 495006339,
+        "name": "滨江大道",
+        "points": [
+          [
+            840.37,
+            390.99
+          ],
+          [
+            847.46,
+            397.67
+          ]
+        ]
+      },
+      {
+        "osmWayId": 10211591,
+        "name": "滨江大道",
+        "points": [
+          [
+            1472.42,
+            -708.98
+          ],
+          [
+            1469.22,
+            -707.53
+          ],
+          [
+            1463.53,
+            -705.69
+          ],
+          [
+            1444.11,
+            -700.15
+          ],
+          [
+            1430.87,
+            -696.37
+          ],
+          [
+            1397.16,
+            -685.93
+          ],
+          [
+            1328.77,
+            -664.77
+          ]
+        ]
+      },
+      {
+        "osmWayId": 40779516,
+        "name": "滨江大道",
+        "points": [
+          [
+            991.05,
+            -545.42
+          ],
+          [
+            990.45,
+            -549.27
+          ],
+          [
+            987.65,
+            -568.81
+          ],
+          [
+            998.4,
+            -578.17
+          ],
+          [
+            1010.75,
+            -585.47
+          ]
+        ]
+      },
+      {
+        "osmWayId": 47280263,
+        "name": "东方明珠公园",
+        "points": [
+          [
+            759.77,
+            -433.05
+          ],
+          [
+            843.51,
+            -360.84
+          ],
+          [
+            849.9,
+            -366.47
+          ],
+          [
+            857.65,
+            -370.09
+          ],
+          [
+            864.55,
+            -373.05
+          ],
+          [
+            872.12,
+            -374.67
+          ],
+          [
+            881.0,
+            -375.72
+          ],
+          [
+            889.7,
+            -376.1
+          ],
+          [
+            899.12,
+            -375.6
+          ],
+          [
+            907.69,
+            -374.77
+          ],
+          [
+            944.0,
+            -369.52
+          ],
+          [
+            954.0,
+            -365.01
+          ],
+          [
+            962.24,
+            -359.91
+          ],
+          [
+            973.18,
+            -345.08
+          ],
+          [
+            981.76,
+            -326.2
+          ],
+          [
+            988.63,
+            -311.38
+          ],
+          [
+            991.07,
+            -307.45
+          ],
+          [
+            994.55,
+            -304.56
+          ],
+          [
+            998.9,
+            -303.84
+          ],
+          [
+            1003.1,
+            -305.32
+          ],
+          [
+            1041.59,
+            -339.95
+          ],
+          [
+            1010.41,
+            -378.8
+          ],
+          [
+            1069.25,
+            -426.67
+          ],
+          [
+            1061.13,
+            -436.53
+          ],
+          [
+            1009.84,
+            -498.91
+          ],
+          [
+            956.85,
+            -456.45
+          ],
+          [
+            911.35,
+            -513.09
+          ],
+          [
+            905.63,
+            -512.13
+          ],
+          [
+            899.71,
+            -509.81
+          ],
+          [
+            842.69,
+            -478.31
+          ],
+          [
+            809.52,
+            -465.45
+          ],
+          [
+            759.77,
+            -433.05
+          ]
+        ]
+      },
+      {
+        "osmWayId": 164971471,
+        "name": "",
+        "points": [
+          [
+            1331.94,
+            -470.37
+          ],
+          [
+            1391.83,
+            -394.17
+          ],
+          [
+            1441.3,
+            -431.74
+          ],
+          [
+            1394.41,
+            -503.2
+          ],
+          [
+            1385.86,
+            -508.56
+          ],
+          [
+            1381.79,
+            -508.41
+          ],
+          [
+            1331.94,
+            -470.37
+          ]
+        ]
+      },
+      {
+        "osmWayId": 165985307,
+        "name": "滨江大道",
+        "points": [
+          [
+            1328.77,
+            -664.77
+          ],
+          [
+            1307.45,
+            -657.62
+          ],
+          [
+            1239.15,
+            -634.7
+          ],
+          [
+            1226.54,
+            -629.79
+          ],
+          [
+            1212.4,
+            -621.78
+          ],
+          [
+            1154.49,
+            -578.91
+          ],
+          [
+            1106.22,
+            -543.06
+          ],
+          [
+            1103.75,
+            -541.52
+          ],
+          [
+            1096.04,
+            -536.72
+          ],
+          [
+            1085.51,
+            -534.47
+          ],
+          [
+            1076.37,
+            -539.1
+          ],
+          [
+            1068.27,
+            -545.79
+          ],
+          [
+            1059.31,
+            -549.91
+          ],
+          [
+            1049.65,
+            -553.35
+          ],
+          [
+            1031.77,
+            -555.73
+          ],
+          [
+            1023.47,
+            -555.79
+          ],
+          [
+            1014.88,
+            -554.66
+          ],
+          [
+            991.05,
+            -545.42
+          ],
+          [
+            970.64,
+            -535.43
+          ],
+          [
+            941.25,
+            -522.55
+          ],
+          [
+            914.23,
+            -519.69
+          ]
+        ]
+      },
+      {
+        "osmWayId": 166110032,
+        "name": "滨江大道",
+        "points": [
+          [
+            1472.42,
+            -708.98
+          ],
+          [
+            1489.67,
+            -714.58
+          ],
+          [
+            1533.75,
+            -727.8
+          ],
+          [
+            1537.69,
+            -728.97
+          ],
+          [
+            1562.95,
+            -735.35
+          ],
+          [
+            1570.0,
+            -737.13
+          ],
+          [
+            1630.49,
+            -751.71
+          ],
+          [
+            1658.44,
+            -758.44
+          ],
+          [
+            1720.48,
+            -773.07
+          ]
+        ]
+      },
+      {
+        "osmWayId": 744539221,
+        "name": "",
+        "points": [
+          [
+            608.69,
+            -177.49
+          ],
+          [
+            606.02,
+            -173.51
+          ],
+          [
+            606.02,
+            -170.19
+          ],
+          [
+            606.91,
+            -165.76
+          ],
+          [
+            612.02,
+            -158.02
+          ],
+          [
+            624.08,
+            -137.03
+          ],
+          [
+            648.91,
+            -93.82
+          ],
+          [
+            652.69,
+            -91.38
+          ],
+          [
+            661.8,
+            -90.51
+          ],
+          [
+            666.24,
+            -92.49
+          ],
+          [
+            681.36,
+            -101.57
+          ],
+          [
+            691.81,
+            -115.3
+          ],
+          [
+            697.36,
+            -120.83
+          ],
+          [
+            703.36,
+            -126.81
+          ],
+          [
+            728.92,
+            -140.97
+          ],
+          [
+            732.25,
+            -134.32
+          ],
+          [
+            712.25,
+            -123.48
+          ],
+          [
+            704.7,
+            -118.39
+          ],
+          [
+            698.92,
+            -111.53
+          ],
+          [
+            701.58,
+            -112.42
+          ],
+          [
+            797.37,
+            -170.19
+          ],
+          [
+            802.48,
+            -175.28
+          ],
+          [
+            803.49,
+            -180.59
+          ],
+          [
+            803.16,
+            -183.46
+          ],
+          [
+            794.82,
+            -175.72
+          ],
+          [
+            791.71,
+            -176.5
+          ],
+          [
+            778.59,
+            -188.79
+          ],
+          [
+            786.15,
+            -198.19
+          ],
+          [
+            733.4,
+            -241.53
+          ],
+          [
+            731.18,
+            -242.4
+          ],
+          [
+            724.73,
+            -242.3
+          ],
+          [
+            720.52,
+            -241.42
+          ],
+          [
+            608.69,
+            -177.49
+          ]
+        ]
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "pudong_oriental_pearl",
+        "nameCn": "东方明珠广播电视塔",
+        "nameEn": "Oriental Pearl Tower",
+        "refFolder": "references/03_pudong_lujiazui_skyline/01_东方明珠_Oriental_Pearl_Tower",
+        "osm": {
+          "type": "way",
+          "id": 40778038
+        },
+        "height": 468.0,
+        "heightSource": "measured",
+        "center": [
+          881.56,
+          -287.57
+        ],
+        "footprint": [
+          [
+            823.59,
+            -280.09
+          ],
+          [
+            823.92,
+            -281.04
+          ],
+          [
+            824.54,
+            -281.83
+          ],
+          [
+            825.38,
+            -282.38
+          ],
+          [
+            826.75,
+            -282.7
+          ],
+          [
+            828.22,
+            -282.71
+          ],
+          [
+            829.14,
+            -282.31
+          ],
+          [
+            829.33,
+            -282.13
+          ],
+          [
+            829.72,
+            -282.63
+          ],
+          [
+            830.57,
+            -283.18
+          ],
+          [
+            831.94,
+            -283.49
+          ],
+          [
+            833.41,
+            -283.5
+          ],
+          [
+            834.33,
+            -283.11
+          ],
+          [
+            834.57,
+            -282.88
+          ],
+          [
+            834.96,
+            -283.39
+          ],
+          [
+            835.8,
+            -283.95
+          ],
+          [
+            837.18,
+            -284.26
+          ],
+          [
+            838.63,
+            -284.27
+          ],
+          [
+            839.56,
+            -283.86
+          ],
+          [
+            839.81,
+            -283.63
+          ],
+          [
+            840.19,
+            -284.13
+          ],
+          [
+            841.03,
+            -284.68
+          ],
+          [
+            842.41,
+            -284.99
+          ],
+          [
+            843.87,
+            -285.0
+          ],
+          [
+            844.79,
+            -284.59
+          ],
+          [
+            845.07,
+            -284.34
+          ],
+          [
+            845.49,
+            -284.88
+          ],
+          [
+            846.33,
+            -285.42
+          ],
+          [
+            847.7,
+            -285.74
+          ],
+          [
+            849.17,
+            -285.74
+          ],
+          [
+            850.09,
+            -285.35
+          ],
+          [
+            850.34,
+            -285.12
+          ],
+          [
+            850.77,
+            -285.68
+          ],
+          [
+            851.61,
+            -286.22
+          ],
+          [
+            852.99,
+            -286.54
+          ],
+          [
+            854.44,
+            -286.54
+          ],
+          [
+            855.37,
+            -286.14
+          ],
+          [
+            855.57,
+            -285.97
+          ],
+          [
+            855.96,
+            -286.45
+          ],
+          [
+            856.79,
+            -287.0
+          ],
+          [
+            857.01,
+            -287.05
+          ],
+          [
+            857.03,
+            -287.19
+          ],
+          [
+            858.03,
+            -294.6
+          ],
+          [
+            861.63,
+            -301.77
+          ],
+          [
+            867.37,
+            -307.39
+          ],
+          [
+            874.64,
+            -310.84
+          ],
+          [
+            882.63,
+            -311.77
+          ],
+          [
+            887.57,
+            -310.69
+          ],
+          [
+            887.6,
+            -310.68
+          ],
+          [
+            887.95,
+            -311.28
+          ],
+          [
+            888.76,
+            -311.87
+          ],
+          [
+            889.13,
+            -311.98
+          ],
+          [
+            888.88,
+            -312.6
+          ],
+          [
+            888.83,
+            -313.61
+          ],
+          [
+            889.25,
+            -314.95
+          ],
+          [
+            889.99,
+            -316.2
+          ],
+          [
+            890.81,
+            -316.79
+          ],
+          [
+            891.12,
+            -316.89
+          ],
+          [
+            890.87,
+            -317.53
+          ],
+          [
+            890.82,
+            -318.54
+          ],
+          [
+            891.24,
+            -319.88
+          ],
+          [
+            891.98,
+            -321.14
+          ],
+          [
+            892.8,
+            -321.72
+          ],
+          [
+            893.06,
+            -321.8
+          ],
+          [
+            892.83,
+            -322.38
+          ],
+          [
+            892.78,
+            -323.39
+          ],
+          [
+            893.2,
+            -324.72
+          ],
+          [
+            893.94,
+            -325.98
+          ],
+          [
+            894.76,
+            -326.57
+          ],
+          [
+            895.06,
+            -326.66
+          ],
+          [
+            894.82,
+            -327.24
+          ],
+          [
+            894.77,
+            -328.24
+          ],
+          [
+            895.19,
+            -329.58
+          ],
+          [
+            895.93,
+            -330.85
+          ],
+          [
+            896.75,
+            -331.44
+          ],
+          [
+            897.05,
+            -331.52
+          ],
+          [
+            896.82,
+            -332.13
+          ],
+          [
+            896.77,
+            -333.13
+          ],
+          [
+            897.2,
+            -334.47
+          ],
+          [
+            897.93,
+            -335.74
+          ],
+          [
+            898.75,
+            -336.33
+          ],
+          [
+            899.03,
+            -336.41
+          ],
+          [
+            898.8,
+            -337.0
+          ],
+          [
+            898.75,
+            -338.01
+          ],
+          [
+            899.17,
+            -339.34
+          ],
+          [
+            899.91,
+            -340.6
+          ],
+          [
+            900.73,
+            -341.19
+          ],
+          [
+            901.69,
+            -341.48
+          ],
+          [
+            902.7,
+            -341.45
+          ],
+          [
+            903.64,
+            -341.09
+          ],
+          [
+            904.41,
+            -340.45
+          ],
+          [
+            904.93,
+            -339.58
+          ],
+          [
+            905.14,
+            -338.61
+          ],
+          [
+            905.03,
+            -337.61
+          ],
+          [
+            904.43,
+            -336.27
+          ],
+          [
+            903.58,
+            -335.18
+          ],
+          [
+            902.89,
+            -334.83
+          ],
+          [
+            902.95,
+            -334.72
+          ],
+          [
+            903.17,
+            -333.74
+          ],
+          [
+            903.05,
+            -332.74
+          ],
+          [
+            902.46,
+            -331.4
+          ],
+          [
+            901.6,
+            -330.3
+          ],
+          [
+            900.88,
+            -329.95
+          ],
+          [
+            900.96,
+            -329.83
+          ],
+          [
+            901.17,
+            -328.84
+          ],
+          [
+            901.05,
+            -327.84
+          ],
+          [
+            900.45,
+            -326.5
+          ],
+          [
+            899.6,
+            -325.42
+          ],
+          [
+            898.9,
+            -325.07
+          ],
+          [
+            898.97,
+            -324.96
+          ],
+          [
+            899.18,
+            -323.98
+          ],
+          [
+            899.06,
+            -322.99
+          ],
+          [
+            898.46,
+            -321.65
+          ],
+          [
+            897.62,
+            -320.55
+          ],
+          [
+            896.94,
+            -320.22
+          ],
+          [
+            897.01,
+            -320.12
+          ],
+          [
+            897.22,
+            -319.14
+          ],
+          [
+            897.1,
+            -318.14
+          ],
+          [
+            896.5,
+            -316.8
+          ],
+          [
+            895.65,
+            -315.71
+          ],
+          [
+            894.92,
+            -315.35
+          ],
+          [
+            895.02,
+            -315.18
+          ],
+          [
+            895.23,
+            -314.21
+          ],
+          [
+            895.11,
+            -313.21
+          ],
+          [
+            894.51,
+            -311.87
+          ],
+          [
+            893.67,
+            -310.78
+          ],
+          [
+            892.89,
+            -310.39
+          ],
+          [
+            892.97,
+            -310.26
+          ],
+          [
+            893.19,
+            -309.28
+          ],
+          [
+            893.09,
+            -308.47
+          ],
+          [
+            893.39,
+            -308.3
+          ],
+          [
+            897.38,
+            -305.88
+          ],
+          [
+            902.52,
+            -299.73
+          ],
+          [
+            905.38,
+            -292.22
+          ],
+          [
+            905.64,
+            -284.2
+          ],
+          [
+            903.27,
+            -276.54
+          ],
+          [
+            899.72,
+            -271.67
+          ],
+          [
+            899.68,
+            -271.62
+          ],
+          [
+            900.19,
+            -270.58
+          ],
+          [
+            900.2,
+            -269.83
+          ],
+          [
+            900.32,
+            -269.85
+          ],
+          [
+            901.3,
+            -269.61
+          ],
+          [
+            902.15,
+            -269.07
+          ],
+          [
+            903.11,
+            -267.95
+          ],
+          [
+            903.72,
+            -266.72
+          ],
+          [
+            903.73,
+            -265.9
+          ],
+          [
+            903.91,
+            -265.91
+          ],
+          [
+            904.89,
+            -265.68
+          ],
+          [
+            905.74,
+            -265.13
+          ],
+          [
+            906.7,
+            -264.01
+          ],
+          [
+            907.31,
+            -262.78
+          ],
+          [
+            907.32,
+            -261.93
+          ],
+          [
+            907.48,
+            -261.94
+          ],
+          [
+            908.46,
+            -261.7
+          ],
+          [
+            909.3,
+            -261.16
+          ],
+          [
+            910.26,
+            -260.04
+          ],
+          [
+            910.87,
+            -258.8
+          ],
+          [
+            910.88,
+            -257.99
+          ],
+          [
+            910.99,
+            -258.0
+          ],
+          [
+            911.97,
+            -257.77
+          ],
+          [
+            912.82,
+            -257.23
+          ],
+          [
+            913.78,
+            -256.11
+          ],
+          [
+            914.39,
+            -254.88
+          ],
+          [
+            914.4,
+            -254.08
+          ],
+          [
+            914.53,
+            -254.09
+          ],
+          [
+            915.51,
+            -253.86
+          ],
+          [
+            916.36,
+            -253.31
+          ],
+          [
+            917.31,
+            -252.19
+          ],
+          [
+            917.93,
+            -250.96
+          ],
+          [
+            917.94,
+            -250.22
+          ],
+          [
+            918.07,
+            -250.23
+          ],
+          [
+            919.05,
+            -250.0
+          ],
+          [
+            919.9,
+            -249.46
+          ],
+          [
+            920.85,
+            -248.34
+          ],
+          [
+            921.47,
+            -247.1
+          ],
+          [
+            921.48,
+            -246.1
+          ],
+          [
+            921.16,
+            -245.14
+          ],
+          [
+            920.55,
+            -244.34
+          ],
+          [
+            919.71,
+            -243.79
+          ],
+          [
+            918.74,
+            -243.53
+          ],
+          [
+            917.73,
+            -243.6
+          ],
+          [
+            916.8,
+            -244.0
+          ],
+          [
+            915.78,
+            -244.97
+          ],
+          [
+            914.97,
+            -246.17
+          ],
+          [
+            914.79,
+            -247.16
+          ],
+          [
+            914.82,
+            -247.42
+          ],
+          [
+            914.19,
+            -247.46
+          ],
+          [
+            913.26,
+            -247.86
+          ],
+          [
+            912.23,
+            -248.81
+          ],
+          [
+            911.42,
+            -250.03
+          ],
+          [
+            911.25,
+            -251.02
+          ],
+          [
+            911.29,
+            -251.33
+          ],
+          [
+            910.65,
+            -251.37
+          ],
+          [
+            909.72,
+            -251.77
+          ],
+          [
+            908.69,
+            -252.73
+          ],
+          [
+            907.89,
+            -253.95
+          ],
+          [
+            907.7,
+            -254.93
+          ],
+          [
+            907.75,
+            -255.27
+          ],
+          [
+            907.13,
+            -255.31
+          ],
+          [
+            906.21,
+            -255.7
+          ],
+          [
+            905.18,
+            -256.66
+          ],
+          [
+            904.37,
+            -257.87
+          ],
+          [
+            904.19,
+            -258.86
+          ],
+          [
+            904.25,
+            -259.23
+          ],
+          [
+            903.57,
+            -259.28
+          ],
+          [
+            902.65,
+            -259.68
+          ],
+          [
+            901.62,
+            -260.64
+          ],
+          [
+            900.8,
+            -261.85
+          ],
+          [
+            900.63,
+            -262.84
+          ],
+          [
+            900.68,
+            -263.17
+          ],
+          [
+            899.98,
+            -263.21
+          ],
+          [
+            899.05,
+            -263.61
+          ],
+          [
+            898.02,
+            -264.57
+          ],
+          [
+            897.22,
+            -265.79
+          ],
+          [
+            897.03,
+            -266.77
+          ],
+          [
+            897.07,
+            -267.04
+          ],
+          [
+            896.45,
+            -267.08
+          ],
+          [
+            895.53,
+            -267.47
+          ],
+          [
+            895.24,
+            -267.75
+          ],
+          [
+            895.15,
+            -267.69
+          ],
+          [
+            891.94,
+            -265.45
+          ],
+          [
+            884.2,
+            -263.25
+          ],
+          [
+            876.16,
+            -263.65
+          ],
+          [
+            868.69,
+            -266.62
+          ],
+          [
+            862.6,
+            -271.86
+          ],
+          [
+            858.53,
+            -278.79
+          ],
+          [
+            858.06,
+            -281.17
+          ],
+          [
+            858.04,
+            -281.25
+          ],
+          [
+            856.8,
+            -281.41
+          ],
+          [
+            856.17,
+            -281.82
+          ],
+          [
+            856.12,
+            -281.72
+          ],
+          [
+            855.37,
+            -281.03
+          ],
+          [
+            854.45,
+            -280.63
+          ],
+          [
+            853.0,
+            -280.46
+          ],
+          [
+            851.62,
+            -280.63
+          ],
+          [
+            850.93,
+            -281.09
+          ],
+          [
+            850.84,
+            -280.92
+          ],
+          [
+            850.1,
+            -280.25
+          ],
+          [
+            849.18,
+            -279.83
+          ],
+          [
+            847.71,
+            -279.67
+          ],
+          [
+            846.34,
+            -279.83
+          ],
+          [
+            845.62,
+            -280.31
+          ],
+          [
+            845.54,
+            -280.17
+          ],
+          [
+            844.8,
+            -279.49
+          ],
+          [
+            843.88,
+            -279.08
+          ],
+          [
+            842.42,
+            -278.91
+          ],
+          [
+            841.04,
+            -279.09
+          ],
+          [
+            840.36,
+            -279.52
+          ],
+          [
+            840.31,
+            -279.44
+          ],
+          [
+            839.57,
+            -278.76
+          ],
+          [
+            838.64,
+            -278.35
+          ],
+          [
+            837.19,
+            -278.18
+          ],
+          [
+            835.81,
+            -278.36
+          ],
+          [
+            835.14,
+            -278.79
+          ],
+          [
+            835.07,
+            -278.67
+          ],
+          [
+            834.33,
+            -277.99
+          ],
+          [
+            833.42,
+            -277.6
+          ],
+          [
+            831.95,
+            -277.42
+          ],
+          [
+            830.57,
+            -277.6
+          ],
+          [
+            829.95,
+            -277.99
+          ],
+          [
+            829.89,
+            -277.88
+          ],
+          [
+            829.15,
+            -277.2
+          ],
+          [
+            828.23,
+            -276.8
+          ],
+          [
+            826.76,
+            -276.62
+          ],
+          [
+            825.39,
+            -276.8
+          ],
+          [
+            824.55,
+            -277.35
+          ],
+          [
+            823.93,
+            -278.14
+          ],
+          [
+            823.59,
+            -279.09
+          ]
+        ],
+        "aabb": {
+          "minX": 823.59,
+          "maxX": 921.48,
+          "minZ": -341.48,
+          "maxZ": -243.53
+        },
+        "obb": {
+          "center": [
+            889.81,
+            -276.63
+          ],
+          "width": 88.77,
+          "depth": 101.78,
+          "rotationY": 2.2362
+        }
+      },
+      {
+        "id": "pudong_jinmao",
+        "nameCn": "金茂大厦",
+        "nameEn": "Jin Mao Tower",
+        "refFolder": "references/03_pudong_lujiazui_skyline/02_金茂大厦_Jin_Mao_Tower",
+        "osm": {
+          "type": "way",
+          "id": 376075961
+        },
+        "height": 420.5,
+        "heightSource": "measured",
+        "center": [
+          1466.34,
+          227.21
+        ],
+        "footprint": [
+          [
+            1434.59,
+            218.26
+          ],
+          [
+            1438.4,
+            218.24
+          ],
+          [
+            1438.36,
+            200.11
+          ],
+          [
+            1456.92,
+            200.05
+          ],
+          [
+            1456.91,
+            196.15
+          ],
+          [
+            1456.85,
+            180.03
+          ],
+          [
+            1474.87,
+            179.98
+          ],
+          [
+            1474.92,
+            196.1
+          ],
+          [
+            1474.93,
+            200.05
+          ],
+          [
+            1492.43,
+            199.99
+          ],
+          [
+            1492.48,
+            218.14
+          ],
+          [
+            1495.45,
+            218.13
+          ],
+          [
+            1512.09,
+            218.08
+          ],
+          [
+            1512.14,
+            236.21
+          ],
+          [
+            1495.49,
+            236.26
+          ],
+          [
+            1492.49,
+            236.27
+          ],
+          [
+            1492.53,
+            254.02
+          ],
+          [
+            1475.0,
+            254.08
+          ],
+          [
+            1475.01,
+            257.98
+          ],
+          [
+            1475.07,
+            274.49
+          ],
+          [
+            1456.85,
+            274.55
+          ],
+          [
+            1456.79,
+            254.08
+          ],
+          [
+            1438.45,
+            254.13
+          ],
+          [
+            1438.4,
+            236.45
+          ],
+          [
+            1434.64,
+            236.46
+          ],
+          [
+            1423.18,
+            236.49
+          ],
+          [
+            1423.13,
+            218.29
+          ]
+        ],
+        "aabb": {
+          "minX": 1423.13,
+          "maxX": 1512.14,
+          "minZ": 179.98,
+          "maxZ": 274.55
+        },
+        "obb": {
+          "center": [
+            1467.63,
+            227.26
+          ],
+          "width": 94.52,
+          "depth": 88.96,
+          "rotationY": -1.568
+        }
+      },
+      {
+        "id": "pudong_swfc",
+        "nameCn": "上海环球金融中心",
+        "nameEn": "Shanghai World Financial Center",
+        "refFolder": "references/03_pudong_lujiazui_skyline/03_上海环球金融中心_SWFC",
+        "osm": {
+          "type": "way",
+          "id": 10691100
+        },
+        "height": 492.0,
+        "heightSource": "measured",
+        "center": [
+          1621.9,
+          301.93
+        ],
+        "footprint": [
+          [
+            1589.3,
+            274.81
+          ],
+          [
+            1602.46,
+            273.65
+          ],
+          [
+            1622.4,
+            271.9
+          ],
+          [
+            1638.0,
+            270.52
+          ],
+          [
+            1649.22,
+            269.53
+          ],
+          [
+            1650.22,
+            280.74
+          ],
+          [
+            1651.59,
+            296.16
+          ],
+          [
+            1654.51,
+            329.04
+          ],
+          [
+            1621.38,
+            331.97
+          ],
+          [
+            1606.61,
+            333.27
+          ],
+          [
+            1605.87,
+            333.33
+          ],
+          [
+            1594.59,
+            334.33
+          ],
+          [
+            1593.6,
+            323.2
+          ],
+          [
+            1592.22,
+            307.71
+          ]
+        ],
+        "aabb": {
+          "minX": 1589.3,
+          "maxX": 1654.51,
+          "minZ": 269.53,
+          "maxZ": 334.33
+        },
+        "obb": {
+          "center": [
+            1621.9,
+            301.93
+          ],
+          "width": 60.18,
+          "depth": 59.76,
+          "rotationY": -3.0534
+        }
+      },
+      {
+        "id": "pudong_shanghai_tower",
+        "nameCn": "上海中心大厦",
+        "nameEn": "Shanghai Tower",
+        "refFolder": "references/03_pudong_lujiazui_skyline/04_上海中心大厦_Shanghai_Tower",
+        "osm": {
+          "type": "way",
+          "id": 165792123
+        },
+        "height": 632.0,
+        "heightSource": "measured",
+        "center": [
+          1453.44,
+          415.25
+        ],
+        "footprint": [
+          [
+            1408.63,
+            408.94
+          ],
+          [
+            1414.16,
+            399.37
+          ],
+          [
+            1432.11,
+            378.53
+          ],
+          [
+            1445.18,
+            367.67
+          ],
+          [
+            1450.12,
+            364.17
+          ],
+          [
+            1452.63,
+            362.38
+          ],
+          [
+            1459.17,
+            360.43
+          ],
+          [
+            1465.45,
+            364.61
+          ],
+          [
+            1472.35,
+            373.01
+          ],
+          [
+            1482.14,
+            385.35
+          ],
+          [
+            1490.43,
+            400.52
+          ],
+          [
+            1497.06,
+            412.63
+          ],
+          [
+            1500.33,
+            418.58
+          ],
+          [
+            1502.55,
+            422.65
+          ],
+          [
+            1503.5,
+            427.67
+          ],
+          [
+            1504.4,
+            432.54
+          ],
+          [
+            1502.38,
+            438.47
+          ],
+          [
+            1498.56,
+            443.2
+          ],
+          [
+            1491.84,
+            446.47
+          ],
+          [
+            1485.05,
+            449.78
+          ],
+          [
+            1472.39,
+            453.18
+          ],
+          [
+            1465.57,
+            454.68
+          ],
+          [
+            1458.52,
+            455.67
+          ],
+          [
+            1442.53,
+            455.8
+          ],
+          [
+            1425.03,
+            452.39
+          ],
+          [
+            1413.03,
+            448.02
+          ],
+          [
+            1415.47,
+            440.8
+          ],
+          [
+            1408.84,
+            438.45
+          ],
+          [
+            1404.85,
+            428.87
+          ],
+          [
+            1401.75,
+            421.4
+          ]
+        ],
+        "aabb": {
+          "minX": 1401.75,
+          "maxX": 1504.4,
+          "minZ": 360.43,
+          "maxZ": 455.8
+        },
+        "obb": {
+          "center": [
+            1448.19,
+            417.79
+          ],
+          "width": 92.95,
+          "depth": 90.72,
+          "rotationY": -1.0699
+        }
+      },
+      {
+        "id": "pudong_ifc_north",
+        "nameCn": "上海国金中心二期",
+        "nameEn": "Two IFC",
+        "refFolder": "references/03_pudong_lujiazui_skyline/05_陆家嘴滨江天际线全景_Lujiazui_Skyline",
+        "osm": {
+          "type": "way",
+          "id": 423304682
+        },
+        "height": 259.9,
+        "heightSource": "measured",
+        "center": [
+          1123.13,
+          22.88
+        ],
+        "footprint": [
+          [
+            1093.4,
+            31.07
+          ],
+          [
+            1097.24,
+            17.25
+          ],
+          [
+            1106.71,
+            -0.64
+          ],
+          [
+            1117.71,
+            -7.2
+          ],
+          [
+            1134.16,
+            -0.2
+          ],
+          [
+            1153.43,
+            17.58
+          ],
+          [
+            1141.42,
+            46.48
+          ],
+          [
+            1126.56,
+            51.79
+          ],
+          [
+            1104.96,
+            40.95
+          ]
+        ],
+        "aabb": {
+          "minX": 1093.4,
+          "maxX": 1153.43,
+          "minZ": -7.2,
+          "maxZ": 51.79
+        },
+        "obb": {
+          "center": [
+            1123.98,
+            22.59
+          ],
+          "width": 52.6,
+          "depth": 49.88,
+          "rotationY": 2.6765
+        }
+      },
+      {
+        "id": "pudong_ifc_south_hsbc",
+        "nameCn": "上海国金中心一期（汇丰大厦）",
+        "nameEn": "One IFC / HSBC Building",
+        "refFolder": "references/03_pudong_lujiazui_skyline/05_陆家嘴滨江天际线全景_Lujiazui_Skyline",
+        "osm": {
+          "type": "way",
+          "id": 164968674
+        },
+        "height": 249.9,
+        "heightSource": "measured",
+        "center": [
+          1029.44,
+          79.44
+        ],
+        "footprint": [
+          [
+            1030.03,
+            104.24
+          ],
+          [
+            1008.42,
+            97.46
+          ],
+          [
+            1007.15,
+            64.4
+          ],
+          [
+            1014.81,
+            54.73
+          ],
+          [
+            1034.21,
+            54.21
+          ],
+          [
+            1052.26,
+            68.18
+          ],
+          [
+            1052.84,
+            86.77
+          ],
+          [
+            1046.47,
+            103.26
+          ]
+        ],
+        "aabb": {
+          "minX": 1007.15,
+          "maxX": 1052.84,
+          "minZ": 54.21,
+          "maxZ": 104.24
+        },
+        "obb": {
+          "center": [
+            1030.11,
+            79.25
+          ],
+          "width": 49.96,
+          "depth": 44.97,
+          "rotationY": -1.5396
+        }
+      },
+      {
+        "id": "pudong_aurora",
+        "nameCn": "震旦国际大楼",
+        "nameEn": "Aurora Plaza",
+        "refFolder": "references/03_pudong_lujiazui_skyline/05_陆家嘴滨江天际线全景_Lujiazui_Skyline",
+        "osm": {
+          "type": "way",
+          "id": 164970992
+        },
+        "height": 185.0,
+        "heightSource": "measured",
+        "center": [
+          882.06,
+          306.42
+        ],
+        "footprint": [
+          [
+            864.48,
+            331.1
+          ],
+          [
+            861.68,
+            326.01
+          ],
+          [
+            859.12,
+            319.92
+          ],
+          [
+            857.59,
+            311.52
+          ],
+          [
+            858.1,
+            303.38
+          ],
+          [
+            860.14,
+            295.25
+          ],
+          [
+            863.54,
+            287.64
+          ],
+          [
+            871.19,
+            278.75
+          ],
+          [
+            878.08,
+            285.02
+          ],
+          [
+            887.94,
+            285.29
+          ],
+          [
+            888.56,
+            278.79
+          ],
+          [
+            897.15,
+            279.61
+          ],
+          [
+            896.49,
+            286.41
+          ],
+          [
+            901.97,
+            286.93
+          ],
+          [
+            901.37,
+            293.16
+          ],
+          [
+            907.02,
+            293.71
+          ],
+          [
+            905.46,
+            309.96
+          ],
+          [
+            904.26,
+            322.38
+          ],
+          [
+            899.04,
+            321.88
+          ],
+          [
+            898.43,
+            328.23
+          ],
+          [
+            892.82,
+            327.7
+          ],
+          [
+            892.1,
+            335.16
+          ],
+          [
+            881.44,
+            334.14
+          ],
+          [
+            882.16,
+            326.66
+          ],
+          [
+            874.64,
+            325.94
+          ]
+        ],
+        "aabb": {
+          "minX": 857.59,
+          "maxX": 907.02,
+          "minZ": 278.75,
+          "maxZ": 335.16
+        },
+        "obb": {
+          "center": [
+            881.83,
+            306.16
+          ],
+          "width": 55.78,
+          "depth": 47.77,
+          "rotationY": -1.6665
+        }
+      },
+      {
+        "id": "pudong_citigroup",
+        "nameCn": "花旗集团大厦",
+        "nameEn": "Citigroup Tower",
+        "refFolder": "references/03_pudong_lujiazui_skyline/05_陆家嘴滨江天际线全景_Lujiazui_Skyline",
+        "osm": {
+          "type": "way",
+          "id": 520990202
+        },
+        "height": 180.0,
+        "heightSource": "measured",
+        "center": [
+          958.87,
+          357.97
+        ],
+        "footprint": [
+          [
+            894.06,
+            371.45
+          ],
+          [
+            980.1,
+            296.7
+          ],
+          [
+            1023.85,
+            342.73
+          ],
+          [
+            972.01,
+            389.54
+          ],
+          [
+            938.09,
+            419.98
+          ],
+          [
+            905.66,
+            384.12
+          ]
+        ],
+        "aabb": {
+          "minX": 894.06,
+          "maxX": 1023.85,
+          "minZ": 296.7,
+          "maxZ": 419.98
+        },
+        "obb": {
+          "center": [
+            959.03,
+            357.17
+          ],
+          "width": 115.78,
+          "depth": 65.53,
+          "rotationY": -2.4102
+        }
+      },
+      {
+        "id": "pudong_mirae",
+        "nameCn": "未来资产大厦",
+        "nameEn": "Mirae Asset Tower",
+        "refFolder": "references/03_pudong_lujiazui_skyline/05_陆家嘴滨江天际线全景_Lujiazui_Skyline",
+        "osm": {
+          "type": "way",
+          "id": 448242492
+        },
+        "height": 180.0,
+        "heightSource": "measured",
+        "center": [
+          923.04,
+          235.07
+        ],
+        "footprint": [
+          [
+            899.56,
+            239.78
+          ],
+          [
+            897.81,
+            233.96
+          ],
+          [
+            896.68,
+            229.79
+          ],
+          [
+            895.4,
+            223.01
+          ],
+          [
+            894.96,
+            215.92
+          ],
+          [
+            896.67,
+            211.06
+          ],
+          [
+            900.5,
+            208.51
+          ],
+          [
+            908.42,
+            205.21
+          ],
+          [
+            915.53,
+            203.23
+          ],
+          [
+            919.39,
+            202.16
+          ],
+          [
+            927.82,
+            200.63
+          ],
+          [
+            933.51,
+            203.2
+          ],
+          [
+            937.34,
+            208.8
+          ],
+          [
+            939.89,
+            215.66
+          ],
+          [
+            941.68,
+            224.05
+          ],
+          [
+            943.22,
+            232.44
+          ],
+          [
+            943.47,
+            237.27
+          ],
+          [
+            944.23,
+            241.08
+          ],
+          [
+            944.75,
+            244.13
+          ],
+          [
+            948.43,
+            246.69
+          ],
+          [
+            952.84,
+            247.67
+          ],
+          [
+            955.47,
+            250.5
+          ],
+          [
+            957.29,
+            253.4
+          ],
+          [
+            957.3,
+            256.07
+          ],
+          [
+            954.82,
+            258.59
+          ],
+          [
+            951.38,
+            258.89
+          ],
+          [
+            946.78,
+            258.89
+          ],
+          [
+            943.98,
+            259.39
+          ],
+          [
+            940.66,
+            261.43
+          ],
+          [
+            937.09,
+            263.46
+          ],
+          [
+            934.54,
+            264.99
+          ],
+          [
+            933.0,
+            267.53
+          ],
+          [
+            930.96,
+            270.08
+          ],
+          [
+            925.78,
+            272.08
+          ],
+          [
+            919.98,
+            271.09
+          ],
+          [
+            915.64,
+            267.27
+          ],
+          [
+            913.62,
+            261.17
+          ],
+          [
+            912.36,
+            257.03
+          ],
+          [
+            910.36,
+            254.9
+          ],
+          [
+            905.94,
+            250.24
+          ],
+          [
+            902.11,
+            245.92
+          ]
+        ],
+        "aabb": {
+          "minX": 894.96,
+          "maxX": 957.3,
+          "minZ": 200.63,
+          "maxZ": 272.08
+        },
+        "obb": {
+          "center": [
+            923.95,
+            235.87
+          ],
+          "width": 48.06,
+          "depth": 68.55,
+          "rotationY": 0.3948
+        }
+      },
+      {
+        "id": "pudong_superbrand",
+        "nameCn": "正大广场",
+        "nameEn": "Super Brand Mall",
+        "refFolder": "references/03_pudong_lujiazui_skyline/05_陆家嘴滨江天际线全景_Lujiazui_Skyline",
+        "osm": {
+          "type": "way",
+          "id": 40779113
+        },
+        "height": 48.0,
+        "heightSource": "architectural_estimate",
+        "center": [
+          836.93,
+          66.58
+        ],
+        "footprint": [
+          [
+            901.66,
+            89.64
+          ],
+          [
+            750.13,
+            165.81
+          ],
+          [
+            725.62,
+            116.48
+          ],
+          [
+            727.92,
+            114.95
+          ],
+          [
+            724.45,
+            109.95
+          ],
+          [
+            721.11,
+            103.52
+          ],
+          [
+            718.85,
+            94.0
+          ],
+          [
+            714.39,
+            93.85
+          ],
+          [
+            713.11,
+            90.54
+          ],
+          [
+            712.09,
+            84.95
+          ],
+          [
+            713.11,
+            76.05
+          ],
+          [
+            718.47,
+            68.17
+          ],
+          [
+            730.99,
+            60.54
+          ],
+          [
+            741.59,
+            58.16
+          ],
+          [
+            756.84,
+            56.17
+          ],
+          [
+            769.5,
+            59.82
+          ],
+          [
+            775.48,
+            63.66
+          ],
+          [
+            778.63,
+            58.63
+          ],
+          [
+            769.42,
+            41.69
+          ],
+          [
+            860.03,
+            -3.7
+          ],
+          [
+            909.49,
+            -28.49
+          ],
+          [
+            926.71,
+            -16.46
+          ],
+          [
+            946.26,
+            -2.79
+          ],
+          [
+            947.9,
+            85.07
+          ]
+        ],
+        "aabb": {
+          "minX": 712.09,
+          "maxX": 947.9,
+          "minZ": -28.49,
+          "maxZ": 165.81
+        },
+        "obb": {
+          "center": [
+            842.93,
+            70.91
+          ],
+          "width": 118.79,
+          "depth": 250.66,
+          "rotationY": 2.0319
+        }
+      }
+    ]
+  }
+}

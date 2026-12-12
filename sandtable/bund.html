@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>上海外滩—陆家嘴—世博总沙盘 · 1:1 米制</title>
+    <style>
+      :root {
+        --ink: #2c2c2a;
+        --ink-soft: #6b6a66;
+        --ink-faint: #9a9892;
+        --line: rgba(44, 44, 42, 0.14);
+        --surface: rgba(255, 255, 255, 0.82);
+        --active: #4a5a66;
+      }
+
+      * { box-sizing: border-box; }
+
+      html, body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #e9eef1;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        color: var(--ink);
+      }
+
+      #viewport {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+        touch-action: none;
+      }
+
+      .hud-top-right {
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        z-index: 10;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 8px;
+        max-width: 66vw;
+        pointer-events: none;
+      }
+
+      .mood-bar,
+      .view-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 6px;
+        padding: 6px;
+        border-radius: 12px;
+        background: rgba(248, 250, 252, 0.84);
+        border: 1px solid var(--line);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 4px 16px rgba(24, 34, 44, 0.08);
+        user-select: none;
+        pointer-events: auto;
+        transition: background-color 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+      }
+
+      .mood-bar button,
+      .view-bar button {
+        appearance: none;
+        border: 0;
+        padding: 7px 14px;
+        border-radius: 8px;
+        font-size: 13px;
+        font-family: inherit;
+        color: var(--ink-soft);
+        background: transparent;
+        cursor: pointer;
+        transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+      }
+
+      .mood-bar button:hover,
+      .view-bar button:hover { background: rgba(44, 44, 42, 0.07); }
+      .view-bar button.is-active { background: var(--active); color: #fff; }
+      .mood-bar button.is-active[data-mood="day"] { background: #3b6f9c; color: #fff; }
+      .mood-bar button.is-active[data-mood="sunset"] { background: #c26a2d; color: #fff; }
+      .mood-bar button.is-active[data-mood="night"] { background: #1c2f52; color: #fff; }
+
+      .hint {
+        position: absolute;
+        left: 20px;
+        bottom: 20px;
+        z-index: 10;
+        padding: 10px 16px;
+        border-radius: 12px;
+        background: rgba(248, 250, 252, 0.84);
+        border: 1px solid var(--line);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 4px 16px rgba(24, 34, 44, 0.1);
+        font-size: 12px;
+        line-height: 1.7;
+        color: var(--ink-soft);
+        user-select: none;
+        transition: background-color 0.28s ease, border-color 0.28s ease, color 0.28s ease, box-shadow 0.28s ease;
+      }
+
+      .hint strong {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink);
+        margin-bottom: 2px;
+        transition: color 0.28s ease;
+      }
+
+      .hint .meta { color: var(--ink-soft); opacity: 0.85; transition: color 0.28s ease; }
+
+      .compass {
+        position: absolute;
+        right: 22px;
+        bottom: 20px;
+        z-index: 10;
+        width: 56px;
+        height: 56px;
+        user-select: none;
+        opacity: 0.86;
+      }
+
+      .compass circle {
+        fill: rgba(255, 255, 255, 0.72);
+        stroke: rgba(44, 44, 42, 0.14);
+        transition: fill 0.28s ease, stroke 0.28s ease;
+      }
+
+      .compass text {
+        font-size: 9px;
+        fill: var(--ink-soft);
+        font-family: inherit;
+        transition: fill 0.28s ease;
+      }
+
+      /* 璀璨夜景：深色半透明毛玻璃自适应（切回白昼/日落自动恢复浅色） */
+      body[data-mood="night"] {
+        background: #0a1324;
+      }
+
+      body[data-mood="night"] .mood-bar,
+      body[data-mood="night"] .view-bar,
+      body[data-mood="night"] .hint {
+        background: rgba(15, 23, 42, 0.72);
+        border-color: rgba(148, 184, 224, 0.24);
+        box-shadow: 0 8px 24px rgba(2, 6, 18, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+        color: rgba(226, 232, 240, 0.88);
+      }
+
+      body[data-mood="night"] .mood-bar button,
+      body[data-mood="night"] .view-bar button {
+        color: rgba(203, 213, 225, 0.88);
+      }
+
+      body[data-mood="night"] .mood-bar button:hover,
+      body[data-mood="night"] .view-bar button:hover {
+        background: rgba(148, 163, 184, 0.18);
+        color: #f8fafc;
+      }
+
+      body[data-mood="night"] .view-bar button.is-active {
+        background: rgba(56, 132, 208, 0.8);
+        color: #ffffff;
+        box-shadow: 0 0 0 1px rgba(147, 197, 253, 0.36);
+      }
+
+      body[data-mood="night"] .mood-bar button.is-active[data-mood="night"] {
+        background: linear-gradient(135deg, #27508e, #1d3a6b);
+        color: #f8fafc;
+        box-shadow: 0 0 0 1px rgba(147, 197, 253, 0.42);
+      }
+
+      body[data-mood="night"] .hint strong {
+        color: #f1f5f9;
+      }
+
+      body[data-mood="night"] .hint .meta {
+        color: rgba(148, 163, 184, 0.9);
+      }
+
+      body[data-mood="night"] .compass circle {
+        fill: rgba(15, 23, 42, 0.72);
+        stroke: rgba(148, 184, 224, 0.28);
+      }
+
+      body[data-mood="night"] .compass text {
+        fill: #cbd5e1;
+      }
+
+      #boot {
+        position: absolute;
+        inset: 0;
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #e9eef1;
+        font-size: 13px;
+        color: var(--ink-soft);
+        letter-spacing: 0.04em;
+        transition: opacity 0.35s ease;
+        pointer-events: none;
+      }
+
+      #boot.is-done { opacity: 0; }
+
+      /* 宏观片区导览标签（总览全景 / 正俯视 / 相机距离 > 2600m 时显示） */
+      .macro-labels {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+        z-index: 4;
+        opacity: 1;
+        transition: opacity 0.24s ease;
+      }
+
+      .macro-labels.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .macro-label {
+        position: absolute;
+        left: 0;
+        top: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        pointer-events: auto;
+        cursor: pointer;
+        border: 0;
+        padding: 0;
+        background: transparent;
+        font-family: inherit;
+        transform-origin: center bottom;
+        will-change: transform;
+        user-select: none;
+      }
+
+      .macro-label-card {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 7px 14px 7px 11px;
+        border-radius: 10px;
+        background: rgba(252, 251, 248, 0.92);
+        border: 1px solid rgba(40, 48, 58, 0.16);
+        box-shadow: 0 6px 20px rgba(18, 28, 42, 0.16), 0 1px 3px rgba(18, 28, 42, 0.08);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.24s ease;
+      }
+
+      .macro-label:hover .macro-label-card {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 26px rgba(18, 28, 42, 0.24);
+        border-color: rgba(45, 95, 145, 0.45);
+        background: rgba(255, 255, 255, 0.98);
+      }
+
+      .macro-label-bar {
+        width: 4px;
+        height: 26px;
+        border-radius: 2px;
+        flex-shrink: 0;
+      }
+
+      .macro-label-text {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        line-height: 1.25;
+      }
+
+      .macro-label-title {
+        font-size: 14px;
+        font-weight: 600;
+        color: #1e252c;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+      }
+
+      .macro-label-sub {
+        font-size: 10.5px;
+        font-weight: 500;
+        color: #6b727c;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+      }
+
+      .macro-label-arrow {
+        font-size: 15px;
+        color: #8b95a1;
+        margin-left: 2px;
+        transition: transform 0.18s ease, color 0.18s ease;
+      }
+
+      .macro-label:hover .macro-label-arrow {
+        transform: translateX(2px);
+        color: #2b5c8a;
+      }
+
+      .macro-label-stem {
+        width: 1.5px;
+        height: 16px;
+        opacity: 0.85;
+      }
+
+      .macro-label-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        border: 2px solid rgba(255, 255, 255, 0.95);
+        box-shadow: 0 1px 4px rgba(15, 23, 42, 0.35);
+      }
+
+      body[data-mood="night"] .macro-label-card {
+        background: rgba(15, 24, 42, 0.84);
+        border-color: rgba(148, 188, 232, 0.34);
+        box-shadow: 0 8px 24px rgba(2, 6, 18, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      }
+
+      body[data-mood="night"] .macro-label:hover .macro-label-card {
+        background: rgba(22, 36, 62, 0.94);
+        border-color: rgba(147, 197, 253, 0.62);
+      }
+
+      body[data-mood="night"] .macro-label-title {
+        color: #f1f5f9;
+      }
+
+      body[data-mood="night"] .macro-label-sub {
+        color: #94a9c4;
+      }
+
+      body[data-mood="night"] .macro-label-arrow {
+        color: #7c97b8;
+      }
+
+      body[data-mood="night"] .macro-label:hover .macro-label-arrow {
+        color: #93c5fd;
+      }
+
+      body[data-mood="night"] .macro-label-dot {
+        border-color: rgba(15, 24, 42, 0.95);
+        box-shadow: 0 0 8px rgba(147, 197, 253, 0.55);
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="viewport"></canvas>
+
+    <div class="macro-labels" id="macro-labels" aria-label="片区导览标签"></div>
+
+    <div class="hud-top-right">
+      <div class="mood-bar" id="mood-bar" aria-label="氛围时段切换"></div>
+      <div class="view-bar" id="view-bar" aria-label="预设视角"></div>
+    </div>
+
+    <div class="hint">
+      <strong>上海外滩—陆家嘴—世博总沙盘 · 1:1 米制</strong>
+      <span id="hint-meta">正在统计…</span><br />
+      <span class="meta">左键拖拽旋转 · 滚轮缩放 · 右键平移</span>
+    </div>
+
+    <svg class="compass" viewBox="0 0 44 44" aria-label="指北针">
+      <circle cx="22" cy="22" r="19" />
+      <g id="compass-needle">
+        <path d="M22 7 L26 22 L22 20 L18 22 Z" fill="#8d5b4c" />
+        <path d="M22 37 L18 22 L22 24 L26 22 Z" fill="#b9b4aa" />
+        <text x="22" y="18" text-anchor="middle">N</text>
+      </g>
+    </svg>
+
+    <div id="boot">正在生成沙盘…</div>
+
+    <script type="module" src="/src/bund-main.js"></script>
+    <script type="module">
+      // 构建完成后再撤掉遮罩，避免拍到一半的空白帧
+      const tick = () => {
+        if (window.sandtable && window.sandtable.ready) {
+          document.querySelector('#boot').classList.add('is-done');
+          return;
+        }
+        requestAnimationFrame(tick);
+      };
+      tick();
+    </script>
+  </body>
+</html>

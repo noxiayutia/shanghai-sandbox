@@ -1,0 +1,1352 @@
+[
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "01_亚细亚大楼_Asia_Building",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    30,
+    20,
+    0.993
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    32,
+    29,
+    1.465
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    24,
+    25,
+    1.37
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    3840,
+    2560
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3000,
+    2003
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2560
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "02_上海总会大楼_Shanghai_Club",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    30,
+    16,
+    1.122
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    27,
+    11,
+    1.065
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    33,
+    9,
+    0.667
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    3840,
+    2444
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    2048,
+    1536
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2560
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "03_有利大楼_Union_Building",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    28,
+    12,
+    0.766
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    31,
+    25,
+    1.001
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    31,
+    33,
+    0.979
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    2880
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3456,
+    5184
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "05_日清大楼_Nissin_Building",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    39,
+    17,
+    0.848
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    29,
+    42,
+    1.543
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    36,
+    35,
+    1.567
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    2304,
+    3072
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    2336,
+    3504
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "06_中国通商银行大楼_Commercial_Bank",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    28,
+    14,
+    0.882
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    26,
+    26,
+    1.298
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    30,
+    32,
+    1.305
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    3840,
+    2560
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    2552
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2560
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "07_大北电报大楼_Great_Northern_Telegraph",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    33,
+    40,
+    0.979
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    35,
+    46,
+    1.03
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    26,
+    8,
+    0.659
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    3840,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    2560
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3000,
+    2003
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "09_招商局大楼_China_Merchants_Building",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    31,
+    45,
+    1.525
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    28,
+    15,
+    0.697
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    27,
+    42,
+    1.563
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    3840,
+    2560
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3504,
+    2336
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3000,
+    2300
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "12_汇丰银行大楼_HSBC_Building",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    30,
+    11,
+    0.688
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    22,
+    13,
+    1.43
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    18,
+    20,
+    1.274
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    3840,
+    2171
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    2560
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2552
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "13_海关大楼_Customs_House",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    25,
+    12,
+    0.886
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    31,
+    44,
+    1.305
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    34,
+    42,
+    1.312
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    2721,
+    3881
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    1920,
+    2880
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    2736,
+    1824
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "14_交通银行大楼_Bank_of_Communications",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    29,
+    16,
+    1.315
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    30,
+    39,
+    1.311
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    35,
+    41,
+    1.326
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    2880
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    2080,
+    3376
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "15_华俄道胜银行大楼_Russo_Chinese_Bank",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    39,
+    30,
+    0.7
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    29,
+    44,
+    1.422
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    28,
+    36,
+    1.497
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    3840,
+    2560
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    2552
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2560
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "16_台湾银行大楼_Bank_of_Taiwan",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    35,
+    27,
+    1.053
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    36,
+    29,
+    0.626
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    29,
+    28,
+    0.758
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    2552
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    2304,
+    1728
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "17_字林大楼_North_China_Daily_News",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    23,
+    15,
+    0.616
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    26,
+    36,
+    1.213
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    31,
+    43,
+    1.057
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3072,
+    2304
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    2336,
+    3504
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "18_麦加利银行大楼_Chartered_Bank",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    20,
+    20,
+    0.612
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    22,
+    24,
+    1.049
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    22,
+    8,
+    1.151
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    3840,
+    2560
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    2738
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3694,
+    3264
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "19_汇中饭店_Palace_Hotel",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    38,
+    24,
+    0.736
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    33,
+    22,
+    0.707
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    35,
+    24,
+    0.989
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2560
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    1920,
+    2880
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2880
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "20_沙逊大厦_Peace_Hotel_Sassoon_House",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    41,
+    36,
+    1.124
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    28,
+    23,
+    0.958
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    33,
+    43,
+    1.066
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    1920,
+    2880
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    1921,
+    2560
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "23_中国银行大楼_Bank_of_China",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    25,
+    26,
+    1.088
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    43,
+    34,
+    1.17
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    22,
+    14,
+    1.169
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3147,
+    5595
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    2592,
+    3872
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "24_横滨正金银行大楼_Yokohama_Specie_Bank",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    28,
+    21,
+    0.718
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    32,
+    34,
+    0.616
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    36,
+    37,
+    0.754
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    6503
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2552
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "26_扬子大楼_Yangtze_Insurance",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    21,
+    19,
+    0.811
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    31,
+    34,
+    0.889
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    32,
+    45,
+    0.915
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    2200,
+    4186
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2560
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "27_怡和洋行大楼_Jardine_Matheson",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    27,
+    10,
+    0.652
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    26,
+    31,
+    0.764
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    25,
+    27,
+    1.016
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    3840,
+    2560
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    2740
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3264,
+    4912
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "28_格林邮船大楼_Glen_Line_Building",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    33,
+    29,
+    0.599
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    32,
+    19,
+    0.909
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    31,
+    20,
+    0.784
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    1920,
+    2560
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2743
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "29_东方汇理银行大楼_Banque_de_lIndochine",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    30,
+    24,
+    1.007
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    36,
+    26,
+    0.632
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    30,
+    16,
+    0.811
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1920,
+    2880
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    2304,
+    3456
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2451
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "32_上海半岛酒店_Peninsula_Shanghai",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    31,
+    12,
+    0.988
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    27,
+    25,
+    0.917
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    28,
+    17,
+    1.03
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    1024,
+    617
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3840,
+    2552
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    768,
+    1024
+   ]
+  ]
+ },
+ {
+  "group": "01_puxi_bund_buildings",
+  "folder": "33_原英国总领事馆_Former_British_Consulate",
+  "n": 3,
+  "pairs": [
+   [
+    "01_front_facade.jpg",
+    "02_perspective_3quarter.jpg",
+    27,
+    30,
+    0.841
+   ],
+   [
+    "01_front_facade.jpg",
+    "03_detail_or_alt_view.jpg",
+    34,
+    18,
+    1.345
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    "03_detail_or_alt_view.jpg",
+    27,
+    22,
+    0.884
+   ]
+  ],
+  "dims": [
+   [
+    "01_front_facade.jpg",
+    3152,
+    1926
+   ],
+   [
+    "02_perspective_3quarter.jpg",
+    3000,
+    1992
+   ],
+   [
+    "03_detail_or_alt_view.jpg",
+    3840,
+    2367
+   ]
+  ]
+ },
+ {
+  "group": "02_waterfront_promenade",
+  "folder": "01_外滩气象信号台_Gutzlaff_Signal_Tower",
+  "n": 3,
+  "pairs": [
+   [
+    "01_overview.jpg",
+    "02_perspective.jpg",
+    32,
+    40,
+    0.92
+   ],
+   [
+    "01_overview.jpg",
+    "03_detail.jpg",
+    33,
+    31,
+    0.548
+   ],
+   [
+    "02_perspective.jpg",
+    "03_detail.jpg",
+    35,
+    41,
+    0.998
+   ]
+  ],
+  "dims": [
+   [
+    "01_overview.jpg",
+    1920,
+    2560
+   ],
+   [
+    "02_perspective.jpg",
+    3840,
+    2880
+   ],
+   [
+    "03_detail.jpg",
+    3840,
+    2636
+   ]
+  ]
+ },
+ {
+  "group": "02_waterfront_promenade",
+  "folder": "02_外滩金融牛_Bund_Bull",
+  "n": 3,
+  "pairs": [
+   [
+    "01_overview.jpg",
+    "02_perspective.jpg",
+    32,
+    31,
+    0.805
+   ],
+   [
+    "01_overview.jpg",
+    "03_detail.jpg",
+    27,
+    15,
+    0.691
+   ],
+   [
+    "02_perspective.jpg",
+    "03_detail.jpg",
+    33,
+    28,
+    0.756
+   ]
+  ],
+  "dims": [
+   [
+    "01_overview.jpg",
+    3840,
+    2560
+   ],
+   [
+    "02_perspective.jpg",
+    3000,
+    2003
+   ],
+   [
+    "03_detail.jpg",
+    2592,
+    3872
+   ]
+  ]
+ },
+ {
+  "group": "02_waterfront_promenade",
+  "folder": "03_外滩亲水观景平台_Bund_Promenade",
+  "n": 3,
+  "pairs": [
+   [
+    "01_overview.jpg",
+    "02_perspective.jpg",
+    42,
+    15,
+    0.782
+   ],
+   [
+    "01_overview.jpg",
+    "03_detail.jpg",
+    41,
+    7,
+    0.932
+   ],
+   [
+    "02_perspective.jpg",
+    "03_detail.jpg",
+    29,
+    8,
+    0.932
+   ]
+  ],
+  "dims": [
+   [
+    "01_overview.jpg",
+    3000,
+    2003
+   ],
+   [
+    "02_perspective.jpg",
+    3840,
+    2560
+   ],
+   [
+    "03_detail.jpg",
+    3264,
+    2448
+   ]
+  ]
+ },
+ {
+  "group": "02_waterfront_promenade",
+  "folder": "04_陈毅广场_Chen_Yi_Square",
+  "n": 3,
+  "pairs": [
+   [
+    "01_overview.jpg",
+    "02_perspective.jpg",
+    38,
+    35,
+    1.016
+   ],
+   [
+    "01_overview.jpg",
+    "03_detail.jpg",
+    29,
+    20,
+    0.877
+   ],
+   [
+    "02_perspective.jpg",
+    "03_detail.jpg",
+    33,
+    37,
+    0.813
+   ]
+  ],
+  "dims": [
+   [
+    "01_overview.jpg",
+    3840,
+    2880
+   ],
+   [
+    "02_perspective.jpg",
+    1920,
+    2560
+   ],
+   [
+    "03_detail.jpg",
+    3840,
+    2560
+   ]
+  ]
+ },
+ {
+  "group": "02_waterfront_promenade",
+  "folder": "05_人民英雄纪念塔_Monument_Peoples_Heroes",
+  "n": 3,
+  "pairs": [
+   [
+    "01_overview.jpg",
+    "02_perspective.jpg",
+    39,
+    32,
+    0.993
+   ],
+   [
+    "01_overview.jpg",
+    "03_detail.jpg",
+    30,
+    23,
+    1.132
+   ],
+   [
+    "02_perspective.jpg",
+    "03_detail.jpg",
+    21,
+    25,
+    0.987
+   ]
+  ],
+  "dims": [
+   [
+    "01_overview.jpg",
+    3000,
+    2003
+   ],
+   [
+    "02_perspective.jpg",
+    1920,
+    2560
+   ],
+   [
+    "03_detail.jpg",
+    3264,
+    2448
+   ]
+  ]
+ },
+ {
+  "group": "02_waterfront_promenade",
+  "folder": "06_外白渡桥_Waibaidu_Bridge",
+  "n": 3,
+  "pairs": [
+   [
+    "01_overview.jpg",
+    "02_perspective.jpg",
+    35,
+    37,
+    1.084
+   ],
+   [
+    "01_overview.jpg",
+    "03_detail.jpg",
+    42,
+    11,
+    0.938
+   ],
+   [
+    "02_perspective.jpg",
+    "03_detail.jpg",
+    29,
+    32,
+    0.918
+   ]
+  ],
+  "dims": [
+   [
+    "01_overview.jpg",
+    3840,
+    2560
+   ],
+   [
+    "02_perspective.jpg",
+    3264,
+    2448
+   ],
+   [
+    "03_detail.jpg",
+    3840,
+    2163
+   ]
+  ]
+ }
+]

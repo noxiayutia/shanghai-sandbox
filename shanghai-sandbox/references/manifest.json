@@ -1,0 +1,225 @@
+{
+  "00_site": {
+    "name": "全场总布局参考",
+    "source": "references/00_master_layout",
+    "count": 3,
+    "files": [
+      {
+        "file": "01_bund_master_layout_aerial.jpg",
+        "bytes": 2751693
+      },
+      {
+        "file": "02_bund_master_layout_panorama.jpg",
+        "bytes": 437074
+      },
+      {
+        "file": "03_bund_building_legend.jpg",
+        "bytes": 279243
+      }
+    ]
+  },
+  "customs": {
+    "name": "上海海关大楼",
+    "source": "references/01_puxi_bund_buildings/13_海关大楼_Customs_House",
+    "count": 3,
+    "files": [
+      {
+        "file": "01_front_facade.jpg",
+        "bytes": 2240341
+      },
+      {
+        "file": "02_perspective_3quarter.jpg",
+        "bytes": 1341817
+      },
+      {
+        "file": "03_detail_or_alt_view.jpg",
+        "bytes": 1046224
+      }
+    ]
+  },
+  "hsbc": {
+    "name": "汇丰银行大楼",
+    "source": "references/01_puxi_bund_buildings/12_汇丰银行大楼_HSBC_Building",
+    "count": 3,
+    "files": [
+      {
+        "file": "01_front_facade.jpg",
+        "bytes": 2065089
+      },
+      {
+        "file": "02_perspective_3quarter.jpg",
+        "bytes": 2268543
+      },
+      {
+        "file": "03_detail_or_alt_view.jpg",
+        "bytes": 1215328
+      }
+    ]
+  },
+  "peace": {
+    "name": "沙逊大厦（和平饭店北楼）",
+    "source": "references/01_puxi_bund_buildings/20_沙逊大厦_Peace_Hotel_Sassoon_House",
+    "count": 3,
+    "files": [
+      {
+        "file": "01_front_facade.jpg",
+        "bytes": 1241720
+      },
+      {
+        "file": "02_perspective_3quarter.jpg",
+        "bytes": 1201389
+      },
+      {
+        "file": "03_detail_or_alt_view.jpg",
+        "bytes": 1734577
+      }
+    ]
+  },
+  "broadway": {
+    "name": "上海大厦（原百老汇大厦）",
+    "source": "references/02_waterfront_promenade/06_外白渡桥_Waibaidu_Bridge（含上海大厦实拍 03_detail.jpg）",
+    "count": 1,
+    "files": [
+      {
+        "file": "01_上海大厦_外白渡桥detail实拍.jpg",
+        "bytes": 2111786
+      }
+    ]
+  },
+  "waibaidu": {
+    "name": "外白渡桥",
+    "source": "references/02_waterfront_promenade/06_外白渡桥_Waibaidu_Bridge",
+    "count": 3,
+    "files": [
+      {
+        "file": "01_overview.jpg",
+        "bytes": 1896591
+      },
+      {
+        "file": "02_perspective.jpg",
+        "bytes": 2436664
+      },
+      {
+        "file": "03_detail.jpg",
+        "bytes": 2111786
+      }
+    ]
+  },
+  "monument": {
+    "name": "上海市人民英雄纪念塔",
+    "source": "references/02_waterfront_promenade/05_人民英雄纪念塔_Monument_Peoples_Heroes",
+    "count": 3,
+    "files": [
+      {
+        "file": "01_overview.jpg",
+        "bytes": 1531285
+      },
+      {
+        "file": "02_perspective.jpg",
+        "bytes": 697212
+      },
+      {
+        "file": "03_detail.jpg",
+        "bytes": 1573445
+      }
+    ]
+  },
+  "oriental-pearl": {
+    "name": "东方明珠广播电视塔",
+    "source": "references/03_pudong_lujiazui_skyline/01_东方明珠_Oriental_Pearl_Tower",
+    "count": 2,
+    "files": [
+      {
+        "file": "06_东方明珠_正立面与标高示意图.jpg",
+        "bytes": 73658
+      },
+      {
+        "file": "07_东方明珠_浦东东侧高空俯视与底座.jpg",
+        "bytes": 262341
+      }
+    ]
+  },
+  "jin-mao": {
+    "name": "金茂大厦",
+    "source": "references/03_pudong_lujiazui_skyline/02_金茂大厦_Jin_Mao_Tower",
+    "count": 2,
+    "files": [
+      {
+        "file": "04_金茂大厦_正立面与分层平面切片.jpg",
+        "bytes": 215732
+      },
+      {
+        "file": "05_金茂大厦_高空俯视退台与塔尖.jpg",
+        "bytes": 168713
+      }
+    ]
+  },
+  "swfc": {
+    "name": "上海环球金融中心",
+    "source": "references/03_pudong_lujiazui_skyline/03_上海环球金融中心_SWFC",
+    "count": 1,
+    "files": [
+      {
+        "file": "03_上海环球金融中心_正斜侧三视图.jpg",
+        "bytes": 430968
+      }
+    ]
+  },
+  "shanghai-tower": {
+    "name": "上海中心大厦",
+    "source": "references/03_pudong_lujiazui_skyline/04_上海中心大厦_Shanghai_Tower",
+    "count": 2,
+    "files": [
+      {
+        "file": "01_上海中心大厦_鸟瞰与9区立面标高.png",
+        "bytes": 124256
+      },
+      {
+        "file": "02_上海中心大厦_仰视侧立面与截面旋转.jpg",
+        "bytes": 56251
+      }
+    ]
+  },
+  "art-palace": {
+    "name": "中华艺术宫",
+    "source": "references/03_pudong_lujiazui_skyline/06_梅赛德斯、中华文化馆",
+    "count": 4,
+    "files": [
+      {
+        "file": "04_中华艺术宫_正立面平视实景.jpg",
+        "bytes": 1663662
+      },
+      {
+        "file": "05_中华艺术宫_45度斜视透视.jpg",
+        "bytes": 139798
+      },
+      {
+        "file": "06_中华艺术宫_高空鸟瞰顶视布局.jpg",
+        "bytes": 29713
+      },
+      {
+        "file": "07_中华艺术宫_仰视底部斗拱细节.jpg",
+        "bytes": 68274
+      }
+    ]
+  },
+  "arena": {
+    "name": "梅赛德斯-奔驰文化中心",
+    "source": "references/03_pudong_lujiazui_skyline/06_梅赛德斯、中华文化馆",
+    "count": 3,
+    "files": [
+      {
+        "file": "01_梅赛德斯奔驰文化中心_高空俯视航拍.jpg",
+        "bytes": 267449
+      },
+      {
+        "file": "02_梅赛德斯奔驰文化中心_广场正立面平视.jpg",
+        "bytes": 3996368
+      },
+      {
+        "file": "03_梅赛德斯奔驰文化中心_仰视腹面与雨棚.jpg",
+        "bytes": 290047
+      }
+    ]
+  }
+}

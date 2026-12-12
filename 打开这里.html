@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="data:," />
+<title>上海微缩沙盘 · 交付包 2026-12-10</title>
+<style>
+  :root {
+    --paper: #f6f4ef;
+    --card: #fffefb;
+    --ink: #2c2c2a;
+    --ink-soft: #6b6a66;
+    --ink-faint: #9b988f;
+    --line: #e3ded4;
+    --line-soft: #eee9e0;
+    --brick: #8d5b4c;
+    --brick-soft: #f0e6e1;
+    --teal: #4a5a66;
+    --ok: #4f6b52;
+    --radius: 14px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    background-image:
+      radial-gradient(circle at 18% 0%, rgba(141, 91, 76, 0.045), transparent 42%),
+      radial-gradient(circle at 88% 12%, rgba(74, 90, 102, 0.05), transparent 40%);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+
+  /* ---------- 头部 ---------- */
+  header { padding: 76px 0 52px; }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    color: var(--brick);
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+
+  .eyebrow::before {
+    content: "";
+    width: 26px;
+    height: 1px;
+    background: var(--brick);
+    opacity: 0.5;
+  }
+
+  h1 {
+    margin: 0 0 18px;
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.16;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+
+  .lede {
+    margin: 0;
+    max-width: 42em;
+    font-size: 17px;
+    line-height: 1.85;
+    color: var(--ink-soft);
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 28px;
+  }
+
+  .chip {
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    color: var(--ink-soft);
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .btn-primary {
+    background: var(--ink);
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(44, 44, 42, 0.14);
+  }
+
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(44, 44, 42, 0.18); }
+
+  .btn-ghost {
+    background: rgba(255, 255, 255, 0.7);
+    border-color: var(--line);
+    color: var(--ink);
+  }
+
+  .btn-ghost:hover { background: #fff; transform: translateY(-1px); }
+
+  /* ---------- 区块 ---------- */
+  section { padding: 44px 0; }
+
+  .sep { height: 1px; background: var(--line-soft); }
+
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 26px;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+  }
+
+  .sec-num {
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-faint);
+    letter-spacing: 0.1em;
+  }
+
+  .sec-note {
+    margin-left: auto;
+    font-size: 13px;
+    color: var(--ink-faint);
+  }
+
+  /* ---------- 页面卡片 ---------- */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    text-decoration: none;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: #d6cfc2;
+    box-shadow: 0 14px 34px rgba(44, 44, 42, 0.1);
+  }
+
+  .thumb {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #e9eef1;
+    border-bottom: 1px solid var(--line-soft);
+  }
+
+  .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+  }
+
+  .card:hover .thumb img { transform: scale(1.025); }
+
+  .thumb .tag {
+    position: absolute;
+    left: 14px;
+    top: 14px;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+    background: rgba(255, 255, 255, 0.86);
+    border: 1px solid rgba(44, 44, 42, 0.08);
+    border-radius: 999px;
+    padding: 3px 10px;
+  }
+
+  .card-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
+
+  .card-title {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 6px;
+  }
+
+  .card-desc {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.75;
+    color: var(--ink-soft);
+  }
+
+  .card-foot {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px dashed var(--line);
+  }
+
+  .stats {
+    font-size: 12px;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.7;
+  }
+
+  .stats b { color: var(--ink); font-weight: 600; }
+
+  .open {
+    font-size: 13px;
+    color: var(--brick);
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  /* ---------- 打开方式 ---------- */
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .step {
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px 22px 20px;
+  }
+
+  .step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--brick-soft);
+    color: var(--brick);
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .step h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
+
+  .step p { margin: 0 0 12px; font-size: 13.5px; color: var(--ink-soft); line-height: 1.75; }
+
+  .step p:last-child { margin-bottom: 0; }
+
+  code, .mono {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Consolas, "Liberation Mono", monospace;
+    font-size: 12.5px;
+  }
+
+  .step code, .note code {
+    background: #f1ede4;
+    border: 1px solid var(--line-soft);
+    border-radius: 5px;
+    padding: 1px 6px;
+    color: #55473f;
+    display: inline-block;
+    margin: 2px 0;
+  }
+
+  pre {
+    margin: 0;
+    padding: 20px 22px;
+    background: #fbf9f4;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow-x: auto;
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Consolas, monospace;
+    font-size: 12.5px;
+    line-height: 1.85;
+    color: #4a4640;
+    tab-size: 2;
+  }
+
+  pre .hl { color: var(--brick); }
+
+  /* ---------- 状态 ---------- */
+  .status {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .panel {
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px 24px;
+  }
+
+  .panel h3 {
+    margin: 0 0 14px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: var(--ink-faint);
+    font-weight: 600;
+  }
+
+  ul.list { margin: 0; padding: 0; list-style: none; }
+
+  ul.list li {
+    position: relative;
+    padding-left: 24px;
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin-bottom: 9px;
+  }
+
+  ul.list li:last-child { margin-bottom: 0; }
+
+  ul.list li::before {
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 12px;
+  }
+
+  ul.done li::before { content: "✓"; color: var(--ok); }
+  ul.todo li::before { content: "○"; color: #c0b6a6; }
+
+  /* ---------- 约定 ---------- */
+  .rules {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .rule {
+    border-left: 2px solid var(--brick);
+    padding: 2px 0 2px 18px;
+  }
+
+  .rule h3 { margin: 0 0 6px; font-size: 14.5px; font-weight: 600; }
+
+  .rule p { margin: 0; font-size: 13.5px; color: var(--ink-soft); line-height: 1.75; }
+
+  .callout {
+    margin-top: 22px;
+    background: #fbf9f4;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 22px;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.8;
+  }
+
+  .callout b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- 提醒 ---------- */
+  .warn-list { margin: 0; padding: 0; list-style: none; counter-reset: w; }
+
+  .warn-list li {
+    counter-increment: w;
+    position: relative;
+    padding: 12px 0 12px 34px;
+    border-bottom: 1px solid var(--line-soft);
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.75;
+  }
+
+  .warn-list li:last-child { border-bottom: 0; }
+
+  .warn-list li::before {
+    content: counter(w);
+    position: absolute;
+    left: 0;
+    top: 13px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    color: var(--ink-faint);
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .warn-list b { color: var(--ink); font-weight: 600; }
+
+  footer {
+    margin-top: 40px;
+    padding: 30px 0 56px;
+    border-top: 1px solid var(--line-soft);
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    justify-content: space-between;
+  }
+
+  @media (max-width: 860px) {
+    header { padding: 52px 0 36px; }
+    .cards, .steps, .status, .rules { grid-template-columns: 1fr; }
+    .sec-head { flex-wrap: wrap; }
+    .sec-note { margin-left: 0; width: 100%; }
+    .wrap { padding: 0 20px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">上海微缩沙盘 · 交付包</div>
+    <h1>用 Three.js 盖一座<br />可以拖着看的上海</h1>
+    <p class="lede">
+      四个独立页面、一套 1:1 米制坐标：东方明珠与海关大楼两栋精模，加上外滩 4.68 km 全景骨架与外白渡桥河口两块沙盘。
+      所有几何都是代码程序化生成，没有外部模型与贴图文件。
+    </p>
+    <div class="chips">
+      <span class="chip">2026-12-10 打包</span>
+      <span class="chip">4 个页面</span>
+      <span class="chip">1 世界单位 = 1 米</span>
+      <span class="chip">Vite 5 · Three.js 0.170</span>
+    </div>
+    <div class="cta">
+      <a class="btn btn-primary" href="预览/03-外滩全景.html">打开外滩全景 →</a>
+      <a class="btn btn-ghost" href="#how">怎么打开</a>
+      <a class="btn btn-ghost" href="交接说明.html">交接说明</a>
+    </div>
+  </header>
+
+  <div class="sep"></div>
+
+  <section id="pages">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>四个页面</h2>
+      <span class="sec-note">都在 <span class="mono">预览/</span> 里，双击即开</span>
+    </div>
+
+    <div class="cards">
+
+      <a class="card" href="预览/01-东方明珠.html">
+        <div class="thumb">
+          <img src="img/tower.png" alt="东方明珠广播电视塔正面" />
+          <span class="tag">单体</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">东方明珠广播电视塔</h3>
+          <p class="card-desc">七段逐层搭：塔座台阶 → 三根立柱与斜撑 → 下球体 → 五颗小球 → 上球体 → 太空舱 → 天线。中段圈梁刻意做窄，才看得出珠子。</p>
+          <div class="card-foot">
+            <div class="stats"><b>49</b> mesh · <b>4,272</b> 面<br />高 <b>468</b> m · 4 个视角</div>
+            <span class="open">打开 →</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="card" href="预览/02-海关大楼.html">
+        <div class="thumb">
+          <img src="img/customs.png" alt="上海海关大楼正立面" />
+          <span class="tag">单体</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">上海海关大楼</h3>
+          <p class="card-desc">古典五段式：踏步 → 粗石基座（通透门廊）→ 九开间主体 → 齿饰檐口 → 钟楼与金顶。四面钟是四个独立平面各自朝外，不会镜像。</p>
+          <div class="card-foot">
+            <div class="stats"><b>409</b> mesh · <b>3,667</b> 面<br />高 <b>81.5</b> m · 4 个视角</div>
+            <span class="open">打开 →</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="card" href="预览/03-外滩全景.html">
+        <div class="thumb">
+          <img src="img/bund.png" alt="外滩全景斜俯视" />
+          <span class="tag">沙盘</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">外滩全景骨架</h3>
+          <p class="card-desc">一江两岸 4.68 km：55 栋建筑 + 2 座跨河桥 + 692 株树。地形是解析函数 <span class="mono">heightAt(x, z)</span>，不是一块挖了条河的平板。</p>
+          <div class="card-foot">
+            <div class="stats"><b>958</b> mesh · <b>164,827</b> 面<br />2160 × 4680 m · 9 个视角</div>
+            <span class="open">打开 →</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="card" href="预览/04-外白渡桥河口.html">
+        <div class="thumb">
+          <img src="img/waibaidu.png" alt="外白渡桥河口全景" />
+          <span class="tag">沙盘</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">外白渡桥河口</h3>
+          <p class="card-desc">苏州河汇入黄浦江这一口：71 栋建筑 + 3 座跨河桥（外白渡 / 乍浦路 / 四川路），84 块垫层把每栋楼、每个桥墩都压在地上。</p>
+          <div class="card-foot">
+            <div class="stats"><b>952</b> mesh · <b>163,301</b> 面<br />2280 × 2200 m · 6 个视角</div>
+            <span class="open">打开 →</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <section id="how">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>怎么打开</h2>
+      <span class="sec-note">按需要挑一种，不用全做</span>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>只想看效果</h3>
+        <p>双击 <span class="mono">预览/</span> 里的任意一个 HTML。单文件、离线、不用装 Node、不用起服务，Chrome / Edge 都行。</p>
+        <p>右上角切视角，左键拖拽旋转、滚轮缩放、右键平移。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>要改代码</h3>
+        <p>装 Node.js 18 以上，进入 <span class="mono">项目源码/</span>：</p>
+        <p><code>npm install</code><br /><code>npm run dev</code></p>
+        <p>浏览器开 <span class="mono">http://127.0.0.1:5173</span>。Windows 也可以直接双击 <span class="mono">启动开发服务器.bat</span>。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>改完再发人</h3>
+        <p>在 <span class="mono">项目源码/</span> 里跑：</p>
+        <p><code>npm run build:offline</code></p>
+        <p>重新产出四个单文件 HTML 到 <span class="mono">dist-offline/</span>，拿去替换 <span class="mono">预览/</span> 即可。</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <b>为什么不能直接双击 <span class="mono">dist/</span>？</b>
+      常规构建（<span class="mono">npm run build</span>）产出的是 ES module，浏览器在 <span class="mono">file://</span> 下会拦掉模块加载。
+      所以这个包里的 <span class="mono">预览/</span> 是按照 <span class="mono">tools/build-offline.mjs</span> 把 three.js 和场景代码全部内联进单个 HTML 的版本——牺牲一点体积，换「双击就能看」。
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <section id="status">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>现在做到哪了</h2>
+      <span class="sec-note">截至 2026-12-04 的代码状态</span>
+    </div>
+
+    <div class="status">
+      <div class="panel">
+        <h3>已完成</h3>
+        <ul class="list done">
+          <li>两栋精模（东方明珠 / 海关大楼）按图纸尺寸建成并验收</li>
+          <li>外滩 4.68 km 全景骨架：55 栋 + 2 座桥 + 692 株树</li>
+          <li>外白渡桥河口：71 栋 + 3 座桥 + 84 块垫层</li>
+          <li>解析地形 <span class="mono">heightAt(x, z)</span>：浦西台地、河槽、浦东缓坡</li>
+          <li>每栋建筑与桥墩的水平垫层，全部 <span class="mono">seated</span> 校验通过</li>
+          <li>自动构建报告 <span class="mono">reports/*.md</span>：净距、垫层、树种、mesh 全量</li>
+          <li>视角预设 + 0.9 s 缓动过渡 + 指北针 + 实时统计</li>
+          <li>单文件离线预览版</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>还没做</h3>
+        <ul class="list todo">
+          <li>和平饭店、汇丰银行、中国银行按实拍换成正式模型</li>
+          <li>上海中心补 120° 扭转、环球金融中心补顶部开口</li>
+          <li>外白渡桥桥头堡 / 引桥 / 木栈道细部</li>
+          <li>苏州河北岸历史建筑按实拍替换</li>
+          <li>河口滩地与苏州河河宽实测</li>
+          <li>窗口、齿饰改 <span class="mono">InstancedMesh</span>，压 draw call（海关 409 mesh 偏多）</li>
+          <li>远景 LOD 与合并策略</li>
+          <li>长期目标：把外滩页与河口页并成一张总沙盘</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <section id="rules">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>接手前必须知道的四件事</h2>
+      <span class="sec-note">破了这四条，后面会很难改</span>
+    </div>
+
+    <div class="rules">
+      <div class="rule">
+        <h3>模型文件不碰场景</h3>
+        <p><span class="mono">models/*.js</span> 只产出几何体，不含相机、灯光、OrbitControls。两栋精模才能被直接塞进任意沙盘，不被自带的光照绑架。</p>
+      </div>
+      <div class="rule">
+        <h3>每个页面自带场景入口</h3>
+        <p><span class="mono">src/*-main.js</span> 各自 new 一套渲染器与控制器，页与页之间不共享状态。代价是几行重复代码，换来四个页面独立演进。</p>
+      </div>
+      <div class="rule">
+        <h3>尺寸只认 SPEC</h3>
+        <p>两个单体顶部各导出一个常量（<span class="mono">TOWER_SPEC</span> / <span class="mono">CUSTOMS_SPEC</span>），改比例只动这一处，别在建模函数里散落魔法数字。</p>
+      </div>
+      <div class="rule">
+        <h3>摆位只有一个来源</h3>
+        <p>谁在哪、多大、多高、朝哪边，全在 <span class="mono">config/bund-layout.js</span> 与 <span class="mono">config/waibaidu-layout.js</span>。建模函数里不写坐标，连 <span class="mono">heightAt()</span> 的剖面参数也读它。</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <b>唯一的硬性验收规则：每栋建筑脚下必须有水平垫层。</b><br />
+      <span class="mono">padTop = 脚下 5×5 采样最高点 + 0.05 m</span>（保证不埋）；
+      <span class="mono">padBottom = 最低点 − 1.2 m</span>（保证不悬空，桥墩 −1.4 m）；
+      判定 <span class="mono">padTop ≥ 每一个角点 &amp;&amp; padBottom ≤ 每一个角点</span>。
+      外滩页 55/55、河口页 71 栋建筑 + 13 个墩台全部通过。改地形或改建筑之后，第一件事是重跑这个校验。
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <section id="files">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>包里都有什么</h2>
+    </div>
+
+<pre>上海微缩沙盘-交付-20261210/
+├── <span class="hl">打开这里.html</span>            你正在看的这一页
+├── 交接说明.html              同一份说明的网页版
+├── 交接说明.md                纯文本版，方便进仓库 / 站会用
+├── 预览/                      单文件版，双击即开，无需安装
+│   ├── 01-东方明珠.html
+│   ├── 02-海关大楼.html
+│   ├── 03-外滩全景.html
+│   └── 04-外白渡桥河口.html
+├── img/                       本页的四张缩略图
+└── 项目源码/                  完整工程，npm install 后可开发
+    ├── README.md              最详细的一份文档（含全部偏差清单）
+    ├── 启动开发服务器.bat      Windows 一键起本地服务
+    ├── config/                ★ 两份布局配置，摆位的唯一来源
+    ├── models/                两栋精模的几何工厂
+    ├── src/                   地形 / 建筑 / 桥 / 树 / 报告 / 场景入口
+    ├── reports/               自动生成的构建报告（勿手改）
+    ├── screenshots/           18 张验收截图
+    └── tools/build-offline.mjs  重新生成单文件版</pre>
+  </section>
+
+  <div class="sep"></div>
+
+  <section id="caveats">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <h2>别把这些数字当实测</h2>
+      <span class="sec-note">完整清单见 README「已知偏差」</span>
+    </div>
+
+    <ul class="warn-list">
+      <li><b>占位体量只有四项对得上。</b>外滩 53 栋、河口 69 栋里，除两栋精模外都只保证位置、朝向、占地、高度；细部一律没做。其中标了 <span class="mono">sourceId: 'estimate-only'</span> 的（24 栋 / 38 栋）是纯肌理填充，不对应任何具体建筑。</li>
+      <li><b>外滩街墙的面宽与进深是反推的。</b>除海关大楼外 19 栋历史建筑，按门牌顺序 + 层高反推，允许 ±15%；配置里的 <span class="mono">geo</span> 只交代街区归属，与坐标偏差可达 80 m，不要拿来反推位置。</li>
+      <li><b>河口页的街墙被拉长过。</b>为了让 2.28 × 2.20 km 的方图同时装下河口、完整街墙和陆家嘴，向南拉伸了约 1.8×，相邻建筑间距比实地大，别用它反推门牌距离。</li>
+      <li><b>河宽与桥型有估算成分。</b>苏州河桥位 70 m 无实测依据，只保证 106.7 m 的桥长跨得过去；南浦大桥按双塔双索面画，实际单索面还是双索面两说并存；乍浦路桥、四川路桥只核对了桥名、位置与「混凝土梁桥」型制。</li>
+      <li><b>东方明珠上球体跟公开数据。</b>取 263 m（总高 56%），从照片量下来更像 60%。海关大楼门额题字「江海關」按 1927 年原形制推定，参考图分辨率不足以逐字辨认。</li>
+    </ul>
+  </section>
+
+  <div class="sep"></div>
+
+  <section id="check">
+    <div class="sec-head">
+      <span class="sec-num">07</span>
+      <h2>怎么确认自己没改坏</h2>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <h3>看页面</h3>
+        <p>右上角视角按钮能点、切视角有 0.9 s 缓动；左下角统计里的栋数、株数、公里数与 <span class="mono">reports/</span> 对得上；右下角指北针跟着相机转。</p>
+      </div>
+      <div class="step">
+        <h3>看控制台</h3>
+        <p>四个页面都挂了 <span class="mono">window.sandtable</span>：<span class="mono">ready</span> 为 true 即首帧已渲染，<span class="mono">report</span> 是完整审计数据，<span class="mono">getBounds()</span> 给精确包围盒。</p>
+      </div>
+      <div class="step">
+        <h3>重跑报告</h3>
+        <p>页面起来后执行 <span class="mono">window.sandtable.markdown()</span>，把返回值写回 <span class="mono">reports/*-layout.md</span>。垫层、净距、树种任何一项变了都会体现在差异里。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>上海微缩沙盘 · 交付包 · 2026-12-10</span>
+    <span>Three.js 0.170.0 · Vite 5.4.21 · Node 22 构建 · 全部几何程序化生成</span>
+  </footer>
+
+</div>
+
+</body>
+</html>

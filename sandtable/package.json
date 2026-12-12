@@ -1,0 +1,19 @@
+{
+  "name": "shanghai-miniature-sandtable",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "上海微缩沙盘 —— Three.js 可交互地标沙盘",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:offline": "node tools/build-offline.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  }
+}

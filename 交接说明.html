@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="data:," />
+<title>交接说明 · 上海微缩沙盘</title>
+<style>
+  :root {
+    --paper: #f6f4ef; --card: #fffefb; --ink: #2c2c2a; --ink-soft: #5f5d58;
+    --ink-faint: #9b988f; --line: #e3ded4; --line-soft: #eee9e0; --brick: #8d5b4c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper);
+    background-image: radial-gradient(circle at 15% 0%, rgba(141,91,76,.05), transparent 40%);
+    color: var(--ink); font-size: 15px; line-height: 1.88;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 56px 28px 80px; }
+  .back { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--brick); text-decoration: none; margin-bottom: 34px; }
+  .back:hover { text-decoration: underline; }
+  h1 { font-size: 34px; line-height: 1.3; margin: 0 0 26px; letter-spacing: -.01em; }
+  h2 {
+    font-size: 19px; margin: 52px 0 16px; padding-top: 22px;
+    border-top: 1px solid var(--line-soft); letter-spacing: -.005em;
+  }
+  p { margin: 0 0 16px; color: var(--ink-soft); }
+  b { color: var(--ink); font-weight: 600; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12.8px;
+    background: #f1ede4; border: 1px solid var(--line-soft); border-radius: 5px;
+    padding: 1px 5px; color: #55473f; white-space: nowrap;
+  }
+  pre {
+    background: #fbf9f4; border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 22px; overflow-x: auto; margin: 0 0 20px;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 12.6px; line-height: 1.82; color: #4a4640;
+  }
+  pre code { background: none; border: 0; padding: 0; white-space: pre; color: inherit; }
+  blockquote {
+    margin: 0 0 20px; padding: 16px 22px; background: #fbf9f4;
+    border: 1px solid var(--line); border-left: 2px solid var(--brick);
+    border-radius: 10px; color: var(--ink-soft); font-size: 14px;
+  }
+  blockquote p { margin: 0; }
+  ul, ol { margin: 0 0 18px; padding-left: 22px; color: var(--ink-soft); }
+  li { margin-bottom: 7px; }
+  li.task { list-style: none; position: relative; }
+  li.task::before { content: "○"; position: absolute; left: -20px; color: #c0b6a6; font-size: 12px; }
+  h3 { font-size: 15.5px; margin: 26px 0 10px; letter-spacing: 0; }
+  hr { border: 0; border-top: 1px solid var(--line-soft); margin: 36px 0; }
+  .tw { overflow-x: auto; margin-bottom: 22px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13.6px; }
+  th, td { text-align: left; padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line-soft); vertical-align: top; color: var(--ink-soft); }
+  th { color: var(--ink-faint); font-weight: 600; font-size: 12.5px; letter-spacing: .04em; border-bottom: 1px solid var(--line); }
+  a { color: var(--brick); }
+  footer { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line-soft); font-size: 12.5px; color: var(--ink-faint); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="打开这里.html">← 回到交付包首页</a>
+<h1>上海微缩沙盘 · 交接说明</h1>
+<p>打包时间：2026-12-10　｜　代码状态：2026-12-04　｜　交接范围：全部源码 + 可双击预览版</p>
+<hr />
+<h2>0. 一句话</h2>
+<p>一个 Vite 5 + Three.js 0.170 的多页静态项目：四个页面各自独立，几何全部由代码程序化生成，<b>没有任何外部模型文件、贴图或字体依赖</b>（钟面刻度、指北针、路名都是 canvas 画的）。所以整个工程只有源码，没有素材包。</p>
+<p>单位统一：<b>1 世界单位 = 1 米</b>，Y 轴向上，单体最低点 y = 0。</p>
+<hr />
+<h2>1. 先跑起来</h2>
+<div class="tw"><table><thead><tr><th>目的</th><th>做法</th></tr></thead><tbody><tr><td>只想看效果</td><td>双击 <code>预览/</code> 里任意 HTML。单文件、离线、不装 Node 也能开</td></tr><tr><td>要改代码</td><td>Node ≥ 18 → 进 <code>项目源码/</code> → <code>npm install</code> → <code>npm run dev</code> → http://127.0.0.1:5173</td></tr><tr><td>Windows 懒人版</td><td>双击 <code>项目源码/启动开发服务器.bat</code>（会自动装依赖再起服务）</td></tr><tr><td>改完给人看</td><td><code>npm run build:offline</code> → 产出四个单文件 HTML 到 <code>dist-offline/</code></td></tr><tr><td>正式构建</td><td><code>npm run build</code> → <code>dist/</code>，需要静态服务器（<code>npm run preview</code>）</td></tr></tbody></table></div>
+<blockquote><b><code>dist/</code> 不能直接双击。</b> 常规构建是 ES module，浏览器在 <code>file://</code> 下会拦模块加载。<code>预览/</code> 那份是 <code>tools/build-offline.mjs</code> 把 three.js 与场景代码内联进单个 HTML 的版本，所以能双击。</blockquote>
+<p>依赖很轻：运行时只有 <code>three</code>，构建期只有 <code>vite</code>，<code>esbuild</code> 随 vite 自带（<code>build-offline.mjs</code> 直接用它，不用另装）。</p>
+<hr />
+<h2>2. 四个页面</h2>
+<div class="tw"><table><thead><tr><th>文件</th><th>内容</th><th>规模</th><th>视角数</th></tr></thead><tbody><tr><td><code>index.html</code></td><td>东方明珠广播电视塔</td><td>49 mesh / 4,272 面 / 高 468 m</td><td>4</td></tr><tr><td><code>customs.html</code></td><td>上海海关大楼</td><td>409 mesh / 3,667 面 / 高 81.5 m</td><td>4</td></tr><tr><td><code>bund.html</code></td><td>外滩全景骨架，2160 × 4680 m</td><td>55 栋 + 2 桥 + 692 株树 / 958 mesh / 164,827 面</td><td>9</td></tr><tr><td><code>waibaidu-bridge.html</code></td><td>外白渡桥河口，2280 × 2200 m</td><td>71 栋 + 3 桥 + 767 株树 / 952 mesh / 163,301 面</td><td>6</td></tr></tbody></table></div>
+<p>页面间<b>不共享任何场景状态</b>，同一个海关大楼在 <code>bund</code> 是 <code>(0, 0)</code>、在河口页是 <code>(-41, 715)</code>，因为两页原点不同（见第 5 节）。</p>
+<hr />
+<h2>3. 读代码的顺序</h2>
+<p>别从 <code>*-main.js</code> 开始读，那里只是渲染器与相机。按这个顺序走一遍，一小时能摸清全貌：</p>
+<pre>config/bund-layout.js        谁在哪、多大、多高、朝哪边（唯一摆位来源，纯数据）
+      ↓
+src/bund-field.js            heightAt(x, z) —— 高程函数，唯一的落地标高来源
+      ↓
+src/bund-plan.js             把上面两个算成：垫层顶/底、四角标高、净距、树位（纯数学）
+      ↓
+src/bund-terrain.js          地形扫掠、水面、道路、步道、绿地、四周切面
+src/bund-buildings.js        建筑落位、占位体量、垫层、接地阴影
+src/bund-bridges.js          外白渡桥（调 models/ 工厂）、南浦大桥
+src/bund-trees.js            树（InstancedMesh，7 树种 18 批）
+      ↓
+src/bund-main.js             渲染器 / 相机 / 灯光 / 视角过渡 / window.sandtable
+src/bund-report.js           把 plan 结果写成 Markdown → reports/bund-layout.md</pre>
+<p>河口页是同构的 <code>waibaidu-*</code> 一套，逐文件对照着看即可。差别只有三处：原点、苏州河、桥的细部（引道 / 双黄线 / 木栈道 / 栏杆）。</p>
+<p><b><code>config/</code> 是纯数据，不 import three。</b> 改摆位不需要懂渲染，改完刷新页面就行，报告里的净距与垫层会自动重算。</p>
+<blockquote>顺带修正一处文档遗漏：<code>models/</code> 下其实有<b>三个</b>工厂，README 的目录树只列了两个。第三个是 <code>models/waibaidu-bridge.js</code>（<code>createWaibaiduBridge()</code>，从 <code>waibaidu-bridges.js</code> 的验收几何移植出来的可复用版本），被 <code>src/bund-bridges.js</code> 使用。</blockquote>
+<hr />
+<h2>4. 四条不能破的约定</h2>
+<ol>
+<li><b>模型文件不碰场景。</b> <code>models/*.js</code> 只产几何，不含相机、灯光、OrbitControls。这样两栋精模可以直接塞进任意沙盘，不被自带光照绑架。</li>
+<li><b>每个页面自带场景入口。</b> <code>src/*-main.js</code> 各 new 一套渲染器与控制器，不共享状态。几行重复代码换四个页面独立演进。</li>
+<li><b>尺寸只认 SPEC。</b> <code>TOWER_SPEC</code> / <code>CUSTOMS_SPEC</code> 各在模型文件顶部，改比例只动这一处。</li>
+<li><b>摆位只有一个来源。</b> <code>config/bund-layout.js</code> / <code>config/waibaidu-layout.js</code>。建模函数里不允许再写坐标，连 <code>heightAt()</code> 的剖面参数也读它。</li>
+</ol>
+<h3>唯一的硬性验收规则：水平垫层</h3>
+<pre>padTop    = 脚下 5×5 采样最高点 + 0.05 m      → 保证不埋
+padBottom = 最低点 − 1.2 m（桥墩 −1.4 m）      → 保证不悬空
+seated    = padTop &gt;= 每一个角点 &amp;&amp; padBottom &lt;= 每一个角点</pre>
+<p>现状：外滩 55/55、河口 71 栋建筑 + 13 个墩台全部 <code>seated = true</code>。 <b>改地形或改建筑之后，第一件事是重跑这个校验</b>，结果会直接落到 <code>reports/*.md</code> 里。</p>
+<hr />
+<h2>5. 坐标与单位</h2>
+<div class="tw"><table><thead><tr><th>项</th><th>约定</th></tr></thead><tbody><tr><td>单位</td><td>1 世界单位 = 1 m</td></tr><tr><td>上方向</td><td>+Y</td></tr><tr><td>单体正立面</td><td>局部 +Z</td></tr><tr><td>单体最低点</td><td>y = 0，台基/塔座中心在 XZ 原点</td></tr><tr><td>经纬度投影</td><td>等距圆柱：1° 纬差 = 110,950 m，1° 经差 = 95,178.6 m</td></tr></tbody></table></div>
+<p>沙盘场地坐标（两页轴向相同：<b>+X 东、+Z 南、−Z 北</b>）：</p>
+<div class="tw"><table><thead><tr><th>页面</th><th>原点（经纬度）</th><th>范围</th></tr></thead><tbody><tr><td>外滩页</td><td>海关大楼台基中心（31.2394 N, 121.4903 E）</td><td>x −620 ~ 1540、z −940 ~ 3740</td></tr><tr><td>河口页</td><td>外白渡桥桥轴 × 苏州河中心线（31.2445 N, 121.4903 E）</td><td>x −720 ~ 1560、z −780 ~ 1420</td></tr></tbody></table></div>
+<blockquote>算包围盒要用 <code>new THREE.Box3().setFromObject(obj, true)</code>，第二个参数 <code>precise</code> 不能省。默认 AABB 变换会把倾斜圆柱撑大——东方明珠最早算出 <code>min.y = -0.81</code>，其实几何没低于地面。</blockquote>
+<hr />
+<h2>6. 调试接口（四个页面都有）</h2>
+<pre>window.sandtable.setView('top', { instant: true });  // 立即切视角，不走进渡动画
+window.sandtable.getBounds();                        // 精确包围盒
+window.sandtable.getCameraState();                   // 相机位姿 + fov + up
+window.sandtable.report;                             // 完整审计数据
+window.sandtable.markdown();                         // 构建报告全文（写回 reports/*.md）
+window.sandtable.ready;                              // 首帧已渲染</pre>
+<p><b>怎么确认没改坏：</b></p>
+<ol>
+<li>页面能拖、视角按钮能切（0.9 s 缓动，连 fov 与 up 一起过渡）；</li>
+<li>左下角统计（栋数 / 株数 / 公里数）与 <code>reports/</code> 对得上；</li>
+<li>右下角指北针跟着相机实时转；</li>
+<li>控制台无报错，<code>window.sandtable.ready === true</code>。</li>
+</ol>
+<hr />
+<h2>7. 当前进度</h2>
+<p><b>已完成</b></p>
+<ul>
+<li>两栋精模（东方明珠、海关大楼）建成并验收</li>
+<li>外滩 4.68 km 全景骨架：55 栋 + 2 桥 + 692 株树，最小净距 4.00 m，0 重叠</li>
+<li>外白渡桥河口：71 栋 + 3 桥，84 块垫层全部接地，桥面与建筑最小 11.65 m</li>
+<li>解析地形（浦西台地 / 河槽 / 浦东缓坡 / 苏州河支槽 / 河口滩地 / 四周切面）</li>
+<li>自动构建报告 <code>reports/*.md</code>（勿手改，重跑生成）</li>
+<li>视角预设、缓动过渡、指北针、实时统计、单文件离线版</li>
+</ul>
+<p><b>待办</b>（与 README 末节一致）</p>
+<ul>
+<li class="task">和平饭店、汇丰银行、中国银行按实拍替换成正式模型</li>
+<li class="task">上海中心补 120° 扭转、环球金融中心补顶部开口</li>
+<li class="task">外白渡桥桥头堡 / 引桥 / 木栈道细部</li>
+<li class="task">苏州河北岸历史建筑按实拍替换</li>
+<li class="task">河口滩地与苏州河河宽实测</li>
+<li class="task">窗口、齿饰改 <code>InstancedMesh</code>，压 draw call（海关 409 mesh 仍偏多）</li>
+<li class="task">远景 LOD 与合并策略</li>
+<li class="task">长期目标：外滩页与河口页并成一张总沙盘（项目立项时的最终目标，尚未动工）</li>
+</ul>
+<hr />
+<h2>8. 已知偏差（别当实测数据用）</h2>
+<ol>
+<li><b>占位体量只有四项对得上</b>：位置、朝向、占地、高度。外滩 53 栋 / 河口 69 栋占位体里，标 <code>sourceId: 'estimate-only'</code> 的（24 / 38 栋）是纯肌理填充，不对应任何具体建筑。</li>
+<li><b>外滩街墙面宽与进深按「门牌顺序 + 层高」反推</b>，允许 ±15%；配置里的 <code>geo</code> 只交代街区归属，与 <code>at</code> 偏差可达 80 m。</li>
+<li><b>河口页外滩街墙向南拉伸约 1.8×</b>，为的是方图里同时装下河口、街墙与陆家嘴；间距不可反推门牌距离。</li>
+<li><b>苏州河桥位河宽 70 m 无实测</b>，只保证 106.7 m 桥长跨得过去；南浦大桥按双塔双索面画，实际型式两说并存；乍浦路桥、四川路桥只核对了桥名、位置与「混凝土梁桥」型制。</li>
+<li><b>东方明珠上球体取公开数据 263 m</b>（总高 56%），照片量下来更像 60%；海关大楼门额题字「江海關」按 1927 年原形制推定。</li>
+</ol>
+<p>完整清单：<code>项目源码/README.md</code>「已知偏差」、<code>reports/bund-layout.md</code> 第 7 节、<code>reports/waibaidu-layout.md</code> 第 8 节，以及两份配置末尾的 <code>UNVERIFIED</code> 数组。</p>
+<hr />
+<h2>9. 踩过的坑（省点时间）</h2>
+<ol>
+<li><b>扫掠网格两个三角形必须共用同一条对角线</b>：写成 <code>(a,c,b)+(b,d,c)</code> 会出蝴蝶结，渲染成满屏锯齿空洞。正确是 <code>(a,c,b)+(a,d,c)</code>。</li>
+<li><b>沿 x 方向的水面绕序要反过来</b>：苏州河水面行是 x、列是 z，照抄地形扫掠的 <code>(a,c,b)/(a,d,c)</code> 法线朝下，整条河从上方看直接消失；要写 <code>(a,b,c)/(a,c,d)</code>。</li>
+<li><b><code>metalness</code> 别给高</b>：没有环境贴图时高 metalness 直接渲染成纯黑（海关铜门给 0.78 时是一堵黑洞）。</li>
+<li><b>线脚别按「前脸位置」写 z</b>：居中放置的线脚盒写成 <code>halfD - 0.3</code> 又配完整进深，会伸到建筑外面。</li>
+<li><b>四面钟不能用双面材质或一张图贴四面</b>：做 4 个独立 Plane，各自 <code>rotation.y = face × π/2</code> 朝外，绕竖轴旋转才不会镜像。</li>
+<li><b>正俯视要换 up 向量</b>：垂直向下时 up 有歧义。外滩页用「东为上」+ fov 24 把 4.68 km 长条横过来；河口页「北为上」+ fov 30。</li>
+<li><b>岸壁别做太缓</b>：5 m 深 / 4 m 宽时地形与 −3 m 江面的交线在粗网格上是一排锯齿，改成 1 m 内下到 −3.8 m 才干净。</li>
+<li><b>沿 z 的区间统一「小 → 大」写</b>：写反了循环直接不执行（河口北岸步道变成两点直线、垂柳 0 株）。</li>
+<li><b>建完再看一眼包围盒</b>：<code>NaN</code> 通常来自 <code>entry.w</code> 这种取不到字段的写法（占地尺寸在 <code>entry.footprint</code> 里）。</li>
+<li><b>往 HTML 里内联压缩后的 JS，替换要用函数形式</b>：<code>String.replace(pattern, str)</code> 会把代码里的 <code>$\</code><code>、</code>$&amp;<code> 当成替换模式，把 HTML 片段插进 JS，报 </code>Unexpected token '&lt;'<code>。</code>tools/build-offline.mjs` 里已经这么写了。</li>
+</ol>
+<hr />
+<h2>10. 环境</h2>
+<div class="tw"><table><thead><tr><th>项</th><th>版本</th></tr></thead><tbody><tr><td>Node</td><td>22.22.2（构建时）· 最低 18</td></tr><tr><td>three</td><td>0.170.0</td></tr><tr><td>vite</td><td>5.4.21</td></tr><tr><td>浏览器</td><td>Chrome / Edge 现代版本即可，需支持 WebGL2</td></tr></tbody></table></div>
+<p>截图是用 headless Edge + swiftshader 拍的，脚本不在工程里（避免污染交付依赖）。要复现机位：<code>setView(name, { instant: true })</code> 后等一帧再截。</p>
+  <footer>本页由 <code>交接说明.md</code> 生成；要改内容请改那份 md，再重新生成。</footer>
+</div>
+</body>
+</html>

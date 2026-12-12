@@ -1,0 +1,18 @@
+{
+  "name": "shanghai-sandbox",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "上海精细化建筑单体库 —— 一栋一模型、一栋一预览页",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node tools/copy-references.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  }
+}

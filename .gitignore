@@ -1,0 +1,22 @@
+# 依赖与构建产物
+node_modules/
+dist/
+dist-offline/
+分享版/
+
+# 二进制素材与交付包（体积大、可由工程重新生成或按需获取）
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.zip
+*.7z
+tools/thumbs/
+
+# 本地日志与临时文件
+.workbuddy/
+*.err
+*.log
+.DS_Store
+Thumbs.db

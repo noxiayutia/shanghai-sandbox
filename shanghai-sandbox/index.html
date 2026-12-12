@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>上海精细化建筑单体库 · 总览</title>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="masthead">
+        <div>
+          <div class="kicker">Shanghai · Refined Building Library</div>
+          <h1>上海精细化建筑单体库</h1>
+          <p>
+            从主工程 <code>sandtable</code> 里挑出已做过精细化的建筑与桥梁，按「一栋一模型文件、一栋一预览页」重新归拢，
+            参考图从 <code>references</code> 按建筑归位。全部几何仍由 JS 程序化生成，1 世界单位 = 1 米，可整栋并回 7.55 km 总沙盘。
+          </p>
+        </div>
+        <div class="stats" id="stats"></div>
+      </header>
+
+      <main id="gallery"></main>
+
+      <footer>
+        <div id="site-note"></div>
+        <div>
+          布局数字唯一来源 <code>config/shanghai-layout.js</code> · 几何工厂 <code>models/*.js</code> ·
+          参考图 <code>references/manifest.json</code>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/index-main.js"></script>
+  </body>
+</html>
